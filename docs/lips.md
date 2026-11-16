@@ -1,3 +1,7 @@
+---
+format: md
+---
+
 # Lido Improvement Proposals
 
 Lido Improvement Proposals (LIPs) describe standards for the Lido platform, including core protocol specifications, client APIs, and contract standards.

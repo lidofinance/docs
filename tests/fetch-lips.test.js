@@ -140,11 +140,17 @@ test('maps status aliases to canonical sections', () => {
 
 test('escapes table content', () => {
   assert.equal(escapeTableCell('first | second\nthird'), 'first &#124; second third')
+  assert.equal(escapeTableCell('<img src=x> {1+1}'), '&lt;img src=x> &#123;1+1&#125;')
 })
 
 test('renders discussion links', () => {
   assert.equal(renderDiscussionLinks(''), 'None')
   assert.equal(renderDiscussionLinks('null'), 'None')
+  assert.equal(renderDiscussionLinks('javascript:alert(1)'), 'None')
+  assert.equal(
+    renderDiscussionLinks('javascript:alert(1), https://one.example/?a=){1+1}<b>'),
+    '[Link](https://one.example/?a=%29%7B1+1%7D%3Cb%3E)',
+  )
   assert.equal(renderDiscussionLinks('https://one.example'), '[Link](https://one.example)')
   assert.equal(
     renderDiscussionLinks('https://one.example, https://two.example'),
@@ -238,4 +244,19 @@ test('groups LIPs by status and sorts them newest first', () => {
   assert.ok(content.indexOf('[3]') < content.indexOf('[1]'))
   assert.ok(content.indexOf('## WIP') < content.indexOf('## Approved'))
   assert.doesNotMatch(content, /## Proposed/)
+})
+
+test('renders upstream markup in a row as literal text', () => {
+  const table = renderTable([
+    {
+      number: 1,
+      link: 'https://example.com/lip-1.md',
+      title: '<img onerror=x> {1+1}',
+      author: '<b>',
+      discussion: 'javascript:alert(1)',
+    },
+  ])
+
+  assert.doesNotMatch(table, /[<{}]/)
+  assert.doesNotMatch(table, /javascript:/)
 })

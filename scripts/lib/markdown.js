@@ -99,6 +99,50 @@ function convertGithubAlerts(markdown) {
   return output.join('')
 }
 
+const MDX_ENTITIES = { '<': '&lt;', '{': '&#123;', '}': '&#125;' }
+const INLINE_CODE_PATTERN = /(`+[^`\n]*`+)/
+const GENERATED_FRONT_MATTER = '---\nformat: md\n---\n\n'
+
+// Text fetched from other repositories must not reach the MDX compiler as JSX or an expression.
+function escapeMdxText(value = '') {
+  return String(value).replace(/[<{}]/g, (character) => MDX_ENTITIES[character])
+}
+
+function escapeMdx(markdown) {
+  const lines = splitMarkdownLines(markdown)
+  const output = []
+  let openFence = null
+
+  for (const rawLine of lines) {
+    const line = parseMarkdownLine(rawLine)
+
+    if (openFence) {
+      output.push(rawLine)
+      if (closesFence(line.content, openFence)) openFence = null
+      continue
+    }
+
+    openFence = findOpeningFence(line.content)
+    if (openFence) {
+      output.push(rawLine)
+      continue
+    }
+
+    const escaped = line.content
+      .split(INLINE_CODE_PATTERN)
+      .map((part, index) => (index % 2 === 1 ? part : escapeMdxText(part)))
+      .join('')
+    output.push(escaped + line.newline)
+  }
+
+  return output.join('')
+}
+
+// Generated pages compile as CommonMark, so upstream `import`/`export` lines stay text.
+function withMarkdownFormat(content) {
+  return GENERATED_FRONT_MATTER + content
+}
+
 function isEscaped(value, index) {
   let backslashes = 0
   for (let cursor = index - 1; cursor >= 0 && value[cursor] === '\\'; cursor -= 1) backslashes += 1
@@ -186,4 +230,13 @@ function* scanMarkdownTables(lines) {
   }
 }
 
-module.exports = { convertGithubAlerts, parseMarkdownTable, rebuildTableRow, scanMarkdownTables, splitTableRow }
+module.exports = {
+  convertGithubAlerts,
+  escapeMdx,
+  escapeMdxText,
+  parseMarkdownTable,
+  rebuildTableRow,
+  scanMarkdownTables,
+  splitTableRow,
+  withMarkdownFormat,
+}
