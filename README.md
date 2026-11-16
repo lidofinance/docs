@@ -85,12 +85,6 @@ This command generates static content into the `build` directory and can be serv
 
 Build and deployment happen automatically when a pull request is merged to the `main` branch or someone pushes to the `main` branch directly.
 
-To build the documentation locally and push the built version to the `gh-pages` branch, use the following command:
-
-```console
-GIT_USER=<Your GitHub username> USE_SSH=true npm run deploy
-```
-
 ## AI-friendly outputs
 
 The build produces three artifacts for AI agents and assistants:
