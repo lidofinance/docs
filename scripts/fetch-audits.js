@@ -4,7 +4,7 @@ const fs = require('node:fs')
 const path = require('node:path')
 
 const { fetchText } = require('./lib/http')
-const { convertGithubAlerts } = require('./lib/markdown')
+const { convertGithubAlerts, escapeMdx, withMarkdownFormat } = require('./lib/markdown')
 const { printCounts } = require('./lib/output')
 const { runTask } = require('./lib/tasks')
 const { resolveRedirect } = require('../config/redirects')
@@ -17,7 +17,7 @@ const DOCS_LINK = /(\]\()https:\/\/docs\.lido\.fi(\/[^)]*)?(\))/g
 const SKIPPED_SECTION = '## Lido Earn'
 
 function preprocessMarkdown(markdown) {
-  return convertGithubAlerts(markdown)
+  return escapeMdx(convertGithubAlerts(markdown))
     .replace(RELATIVE_PDF_LINK, (_, opening, relativePath, closing) => {
       return opening + AUDITS_REPOSITORY_URL + relativePath + closing
     })
@@ -91,7 +91,7 @@ async function run() {
   const { content, counts } = sortAuditsAndCount(preprocessed)
 
   fs.mkdirSync(path.dirname(OUTPUT_PATH), { recursive: true })
-  fs.writeFileSync(OUTPUT_PATH, content, 'utf8')
+  fs.writeFileSync(OUTPUT_PATH, withMarkdownFormat(content), 'utf8')
 
   printCounts(counts)
   console.log('\n👌 Audits list written →', OUTPUT_PATH)
