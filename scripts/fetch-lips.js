@@ -73,7 +73,7 @@ function parseLipNumber(rawValue) {
 }
 
 function normalizeStatus(rawStatus = '') {
-  return STATUS_MAP[String(rawStatus).trim().toLowerCase()] || 'WIP'
+  return STATUS_MAP[String(rawStatus).trim().toLowerCase()] || null
 }
 
 function escapeTableCell(value = '') {
@@ -133,9 +133,15 @@ function parseLip(fileName, markdown) {
   const number = parseLipNumber(metadata.lip)
   if (number === null) return null
 
+  let status = normalizeStatus(metadata.status)
+  if (status === null) {
+    console.warn(`⚠️  unknown status ${JSON.stringify(metadata.status ?? '')}, listing under WIP:`, fileName)
+    status = 'WIP'
+  }
+
   return {
     number,
-    status: normalizeStatus(metadata.status),
+    status,
     title: metadata.title || '',
     author: metadata.author || '',
     discussion: metadata['discussions-to'] || metadata.discussion || '',

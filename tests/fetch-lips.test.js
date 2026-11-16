@@ -130,7 +130,9 @@ test('maps status aliases to canonical sections', () => {
     withdrawn: 'Withdrawn',
     deferred: 'Deferred',
     deprecated: 'Moribund',
-    unknown: 'WIP',
+    unknown: null,
+    finall: null,
+    '': null,
   }
 
   for (const [raw, expected] of Object.entries(cases)) {
@@ -244,6 +246,21 @@ test('groups LIPs by status and sorts them newest first', () => {
   assert.ok(content.indexOf('[3]') < content.indexOf('[1]'))
   assert.ok(content.indexOf('## WIP') < content.indexOf('## Approved'))
   assert.doesNotMatch(content, /## Proposed/)
+})
+
+test('warns about a LIP with an unknown status and lists it under WIP', () => {
+  const warn = console.warn
+  const warnings = []
+  console.warn = (...args) => warnings.push(args.join(' '))
+  try {
+    const lip = parseLip('lip-1.md', '---\nlip: 1\nstatus: finall\ntitle: Example\n---\n')
+
+    assert.equal(lip.status, 'WIP')
+    assert.equal(warnings.length, 1)
+    assert.match(warnings[0], /unknown status "finall".*lip-1\.md/)
+  } finally {
+    console.warn = warn
+  }
 })
 
 test('renders upstream markup in a row as literal text', () => {
