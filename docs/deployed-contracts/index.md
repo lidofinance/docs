@@ -548,6 +548,7 @@ The Aave V2 market is being deprecated. Do not use these contracts for new integ
 
 - Gas Supply Committee: [`0x5181d5D56Af4f823b96FE05f062D7a09761a5a53`](https://etherscan.io/address/0x5181d5D56Af4f823b96FE05f062D7a09761a5a53)
 - Lido Subgraph NFT owner: [`0x14CeF290c79fc84FDDfDf4129Ba335972aAc7F41`](https://etherscan.io/address/0x14CeF290c79fc84FDDfDf4129Ba335972aAc7F41)
+- Lido Automation Owner: `0x23AC4BF8ca7345eE533B12705aF40F69060D9b5b` - [Ethereum](https://app.safe.global/settings/setup?safe=eth:0x23AC4BF8ca7345eE533B12705aF40F69060D9b5b), [Arbitrum](https://app.safe.global/settings/setup?safe=arb1:0x23AC4BF8ca7345eE533B12705aF40F69060D9b5b), [Base](https://app.safe.global/settings/setup?safe=base:0x23AC4BF8ca7345eE533B12705aF40F69060D9b5b), [Optimism](https://app.safe.global/settings/setup?safe=oeth:0x23AC4BF8ca7345eE533B12705aF40F69060D9b5b), [Linea](https://app.safe.global/settings/setup?safe=linea:0x23AC4BF8ca7345eE533B12705aF40F69060D9b5b)
 
 ### 🛑 Emergency Brakes Multisigs {#emergency-brakes-multisigs}
 
