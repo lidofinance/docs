@@ -65,8 +65,10 @@ This page lists production contract addresses on mainnets, including Ethereum an
 
 ### 🔗 Consolidation Stack {#consolidation-stack}
 
-- Consolidation Migrator: [`0x9Dc70b5A4f4F5E4AF9058C983D560564F031f1D7`](https://etherscan.io/address/0x9Dc70b5A4f4F5E4AF9058C983D560564F031f1D7) (proxy)
-  - Consolidation Migrator: [`0x6Fb4c152F092373dD71f0C07C83c1E77406599aB`](https://etherscan.io/address/0x6Fb4c152F092373dD71f0C07C83c1E77406599aB) (impl)
+- Consolidation Migrator (CMv1 → CMv2): [`0x9Dc70b5A4f4F5E4AF9058C983D560564F031f1D7`](https://etherscan.io/address/0x9Dc70b5A4f4F5E4AF9058C983D560564F031f1D7) (proxy)
+  - Consolidation Migrator (CMv1 → CMv2): [`0x6Fb4c152F092373dD71f0C07C83c1E77406599aB`](https://etherscan.io/address/0x6Fb4c152F092373dD71f0C07C83c1E77406599aB) (impl)
+- \[[proposed](https://research.lido.fi/t/future-of-the-curated-module-cmv2-landscape/10929/50)\] Consolidation Migrator (CMv2 → CMv2): [`0xc8a7F4917cA03FDCD24a5E11A48Ab448318976e7`](https://etherscan.io/address/0xc8a7F4917cA03FDCD24a5E11A48Ab448318976e7) (proxy)
+  - \[[proposed](https://research.lido.fi/t/future-of-the-curated-module-cmv2-landscape/10929/50)\] Consolidation Migrator (CMv2 → CMv2): [`0x5D2DDD6817180c2135b4652503bD555c2d3Bb392`](https://etherscan.io/address/0x5D2DDD6817180c2135b4652503bD555c2d3Bb392) (impl)
 - Consolidation Bus: [`0xd907CE33B4Be423823d1CFFe80BD147E8b8554C8`](https://etherscan.io/address/0xd907CE33B4Be423823d1CFFe80BD147E8b8554C8) (proxy)
   - Consolidation Bus: [`0xFfDe8Acab9D7037f29198Ad03ad6d05bac8B0a2E`](https://etherscan.io/address/0xFfDe8Acab9D7037f29198Ad03ad6d05bac8B0a2E) (impl)
 - Consolidation Gateway: [`0x17be979344f2c2cC806229a532D92f8742C10462`](https://etherscan.io/address/0x17be979344f2c2cC806229a532D92f8742C10462)
@@ -272,7 +274,8 @@ Each pausable contract below is covered by the CircuitBreaker, with a designated
   - CuratedGate (Intra-Operator DVT Cluster Plus Gate): [`0x773933F9db8964A17d62fb808f2EC7A2de4247CC`](https://etherscan.io/address/0x773933F9db8964A17d62fb808f2EC7A2de4247CC) (proxy)
   - CuratedGate implementation (for all gates): [`0x3cb948FD454ad6b20DE67633f25DcbDbEaa0e849`](https://etherscan.io/address/0x3cb948FD454ad6b20DE67633f25DcbDbEaa0e849)
 - CuratedModule: [`0xDa5F930cE326EB5205085D66c72A4E79d60cB8C1`](https://etherscan.io/address/0xDa5F930cE326EB5205085D66c72A4E79d60cB8C1) (proxy)
-  - CuratedModule: [`0x959fC67FE53c8A6C7a1AEd73430Aa07a36eD9337`](https://etherscan.io/address/0x959fC67FE53c8A6C7a1AEd73430Aa07a36eD9337) (impl)
+  - \[[proposed to be replaced](https://research.lido.fi/t/future-of-the-curated-module-cmv2-landscape/10929/49)\] CuratedModule: [`0x959fC67FE53c8A6C7a1AEd73430Aa07a36eD9337`](https://etherscan.io/address/0x959fC67FE53c8A6C7a1AEd73430Aa07a36eD9337) (impl)
+  - \[[proposed](https://research.lido.fi/t/future-of-the-curated-module-cmv2-landscape/10929/49)\] CuratedModule: [`0x02bEFd784c6C382a021774472563671Ae23980C0`](https://etherscan.io/address/0x02bEFd784c6C382a021774472563671Ae23980C0) (impl)
 - MetaRegistry: [`0xA64b339eebD3dC3De848298B6a140955932901d8`](https://etherscan.io/address/0xA64b339eebD3dC3De848298B6a140955932901d8) (proxy)
   - MetaRegistry: [`0x6d852907463496622bb5FE5bc55cc30C4682E10e`](https://etherscan.io/address/0x6d852907463496622bb5FE5bc55cc30C4682E10e) (impl)
 - Accounting: [`0x2F91e3A8C5d6593bf4F8403fCfeCcd62dF59f6F6`](https://etherscan.io/address/0x2F91e3A8C5d6593bf4F8403fCfeCcd62dF59f6F6) (proxy)
@@ -281,7 +284,8 @@ Each pausable contract below is covered by the CircuitBreaker, with a designated
   - ParametersRegistry: [`0xfF419BbBC5f44d46547079922a88d691886d192a`](https://etherscan.io/address/0xfF419BbBC5f44d46547079922a88d691886d192a) (impl)
 - FeeDistributor: [`0x367d23c756599c20DCc8D6943F4976E8F88D60d7`](https://etherscan.io/address/0x367d23c756599c20DCc8D6943F4976E8F88D60d7) (proxy)
   - FeeDistributor: [`0x7C8FEE1dcC95Df60fC9b5BE7603c28Eb3af16753`](https://etherscan.io/address/0x7C8FEE1dcC95Df60fC9b5BE7603c28Eb3af16753) (impl)
-- Verifier: [`0xC392F457960f1B13Ebaf1aa6C065479dD507E1E3`](https://etherscan.io/address/0xC392F457960f1B13Ebaf1aa6C065479dD507E1E3)
+- \[[proposed to be replaced](https://research.lido.fi/t/future-of-the-curated-module-cmv2-landscape/10929/51)\] Verifier: [`0xC392F457960f1B13Ebaf1aa6C065479dD507E1E3`](https://etherscan.io/address/0xC392F457960f1B13Ebaf1aa6C065479dD507E1E3)
+- \[[proposed](https://research.lido.fi/t/future-of-the-curated-module-cmv2-landscape/10929/51)\] CuratedVerifier: [`0x8c9C8c8C91D6de09D256264B33E7C54794feb033`](https://etherscan.io/address/0x8c9C8c8C91D6de09D256264B33E7C54794feb033)
 - FeeOracle:
   - FeeOracle: [`0x8EeFCdbD984c30E472BcbF545783D051CB5114e5`](https://etherscan.io/address/0x8EeFCdbD984c30E472BcbF545783D051CB5114e5) (proxy)
     - FeeOracle: [`0x16804084408B6Caad10046F49aD421cBA56C0b5e`](https://etherscan.io/address/0x16804084408B6Caad10046F49aD421cBA56C0b5e) (impl)
@@ -301,7 +305,8 @@ Each pausable contract below is covered by the CircuitBreaker, with a designated
   - NodeOperatorOps: [`0xDD42EE5D54A1822021782F3F455bb99fBC19499A`](https://etherscan.io/address/0xDD42EE5D54A1822021782F3F455bb99fBC19499A)
   - StakeTracker: [`0xbb6E4Db18182d45038F91B9F1195291c206fd8d2`](https://etherscan.io/address/0xbb6E4Db18182d45038F91B9F1195291c206fd8d2)
   - WithdrawnValidatorLib: [`0x3bf9674f062aF9BA94FdAe9Fcdf2D0001FFf0a3A`](https://etherscan.io/address/0x3bf9674f062aF9BA94FdAe9Fcdf2D0001FFf0a3A)
-  - CuratedDepositAllocator: [`0xa4fCD4dDa0e4a847142E3592C97c77d8B9B3Cf5F`](https://etherscan.io/address/0xa4fCD4dDa0e4a847142E3592C97c77d8B9B3Cf5F)
+  - \[[proposed to be replaced](https://research.lido.fi/t/future-of-the-curated-module-cmv2-landscape/10929/49)\] CuratedDepositAllocator: [`0xa4fCD4dDa0e4a847142E3592C97c77d8B9B3Cf5F`](https://etherscan.io/address/0xa4fCD4dDa0e4a847142E3592C97c77d8B9B3Cf5F)
+  - \[[proposed](https://research.lido.fi/t/future-of-the-curated-module-cmv2-landscape/10929/49)\] CuratedDepositAllocator: [`0x691e8BA3DBf3E2E33a8C5641B15d4d24F3837F37`](https://etherscan.io/address/0x691e8BA3DBf3E2E33a8C5641B15d4d24F3837F37)
 
 ## 💧 Liquidity Pools {#liquidity-pools}
 
@@ -663,6 +668,8 @@ The Aave V2 market is being deprecated. Do not use these contracts for new integ
 
 ### 🟡 Binance Smart Chain (BSC) {#binance-smart-chain-bsc}
 
+Note: Some addresses in the BSC lists repeat across Ethereum and BSC (the Axelar Transceiver proxy, the Transceiver Structs library used by the NTT Manager, and the BSC Wormhole Transceiver implementation, which shares its address with the Ethereum NTT Manager proxy); the linked explorer domain indicates the chain.
+
 ##### 🧱 Ethereum part {#ethereum-part-bsc}
 
 ###### 📡 a.DI governance forwarding {#adi-governance-forwarding-eth}
@@ -679,8 +686,10 @@ The Aave V2 market is being deprecated. Do not use these contracts for new integ
 
 - NTT Manager: [`0xb948a93827d68a82F6513Ad178964Da487fe2BD9`](https://etherscan.io/address/0xb948a93827d68a82F6513Ad178964Da487fe2BD9) (proxy)
 - NTT Manager: [`0xc6c1f091450b54af3280cfed790047431bc99bb1`](https://etherscan.io/address/0xc6c1f091450b54af3280cfed790047431bc99bb1) (impl)
-- Wormhole Transceiver: [`0xA1ACC1e6edaB281Febd91E3515093F1DE81F25c0`](https://etherscan.io/address/0xA1ACC1e6edaB281Febd91E3515093F1DE81F25c0)
-- Axelar Transceiver: [`0x723AEAD29acee7E9281C32D11eA4ed0070c41B13`](https://etherscan.io/address/0x723AEAD29acee7E9281C32D11eA4ed0070c41B13)
+- Wormhole Transceiver: [`0xA1ACC1e6edaB281Febd91E3515093F1DE81F25c0`](https://etherscan.io/address/0xA1ACC1e6edaB281Febd91E3515093F1DE81F25c0) (proxy)
+- Wormhole Transceiver: [`0x3CE1230F39302e62b67Bbf2316558F79C25424A2`](https://etherscan.io/address/0x3CE1230F39302e62b67Bbf2316558F79C25424A2) (impl)
+- Axelar Transceiver: [`0x723AEAD29acee7E9281C32D11eA4ed0070c41B13`](https://etherscan.io/address/0x723AEAD29acee7E9281C32D11eA4ed0070c41B13) (proxy)
+- Axelar Transceiver: [`0x87fc4B27385Bb4E69A40027931229d74EF4d1943`](https://etherscan.io/address/0x87fc4B27385Bb4E69A40027931229d74EF4d1943) (impl)
 - Transceiver Structs (used by NTT Manager and Wormhole Transceiver): [`0xf0396a8077eda579f657B5E6F3c3F5e8EE81972b`](https://etherscan.io/address/0xf0396a8077eda579f657B5E6F3c3F5e8EE81972b)
 - Transceiver Structs (used by Axelar Transceiver): [`0xa12bc993d8144404a8c8c812816048275a066ced`](https://etherscan.io/address/0xa12bc993d8144404a8c8c812816048275a066ced)
 
@@ -703,8 +712,10 @@ The Aave V2 market is being deprecated. Do not use these contracts for new integ
 - WstEthL2Token: [`0x451d447776778870bdfe76d031689703aba73ee5`](https://bscscan.com/address/0x451d447776778870bdfe76d031689703aba73ee5) (impl)
 - NTT Manager: [`0x6981F5621691CBfE3DdD524dE71076b79F0A0278`](https://bscscan.com/address/0x6981F5621691CBfE3DdD524dE71076b79F0A0278) (proxy)
 - NTT Manager: [`0xe82c2a5846cfb6d8683d6b636719e7aa61486838`](https://bscscan.com/address/0xe82c2a5846cfb6d8683d6b636719e7aa61486838) (impl)
-- Wormhole Transceiver: [`0xbe3F7e06872E0dF6CD7FF35B7aa4Bb1446DC9986`](https://bscscan.com/address/0xbe3F7e06872E0dF6CD7FF35B7aa4Bb1446DC9986)
-- Axelar Transceiver: [`0x723AEAD29acee7E9281C32D11eA4ed0070c41B13`](https://bscscan.com/address/0x723AEAD29acee7E9281C32D11eA4ed0070c41B13)
+- Wormhole Transceiver: [`0xbe3F7e06872E0dF6CD7FF35B7aa4Bb1446DC9986`](https://bscscan.com/address/0xbe3F7e06872E0dF6CD7FF35B7aa4Bb1446DC9986) (proxy)
+- Wormhole Transceiver: [`0xb948a93827d68a82F6513Ad178964Da487fe2BD9`](https://bscscan.com/address/0xb948a93827d68a82F6513Ad178964Da487fe2BD9) (impl)
+- Axelar Transceiver: [`0x723AEAD29acee7E9281C32D11eA4ed0070c41B13`](https://bscscan.com/address/0x723AEAD29acee7E9281C32D11eA4ed0070c41B13) (proxy)
+- Axelar Transceiver: [`0xA1eBb6A4b856dF8bf6c3aCa88a9115a9ab3b2E02`](https://bscscan.com/address/0xA1eBb6A4b856dF8bf6c3aCa88a9115a9ab3b2E02) (impl)
 - Transceiver Structs (used by NTT Manager and Wormhole Transceiver): [`0xf0396a8077eda579f657B5E6F3c3F5e8EE81972b`](https://bscscan.com/address/0xf0396a8077eda579f657B5E6F3c3F5e8EE81972b)
 - Transceiver Structs (used by Axelar Transceiver): [`0x27a3daf3b243104e9b0afae6b56026a416b852c9`](https://bscscan.com/address/0x27a3daf3b243104e9b0afae6b56026a416b852c9)
 
