@@ -205,7 +205,7 @@ Deployed, not in operation.
 
 Roles governing the vaults. Actor addresses are shared between chains where they are deployed. The **Quorum** column shows Ethereum Safe configurations; owner sets and thresholds may differ on other chains. On Base, Plasma, Mantle, Robinhood and Monad, Active Vault Admin is 3/6 and Oracle Updater is 3/7.
 
-On Monad, the Curator (earnUSDc, earnUSDe) Safe acts through the Curator Account, a MellowAccountV1 contract that the Safe owns.
+On Monad, the earnUSDc vault and SwapModule assign their curator roles directly to the Curator Safe. The Safe also owns the Curator Account, a MellowAccountV1 contract.
 
 On Arc, the Lido Pauser address has no deployed code.
 
