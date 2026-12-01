@@ -187,7 +187,7 @@ description: Deployment addresses for Lido Earn vaults and their supporting cont
 
 ### earnUSDe – Arc
 
-Deployed, not in operation. The subvault permissions are not configured yet.
+Deployed, not in operation.
 
 | Contract            | Address                                                                                                                    |
 | ------------------- | -------------------------------------------------------------------------------------------------------------------------- |
@@ -206,6 +206,8 @@ Deployed, not in operation. The subvault permissions are not configured yet.
 Roles governing the vaults. Actor addresses are shared between chains where they are deployed. The **Quorum** column shows Ethereum Safe configurations; owner sets and thresholds may differ on other chains. On Base, Plasma, Mantle, Robinhood and Monad, Active Vault Admin is 3/6 and Oracle Updater is 3/7.
 
 On Monad, the Curator (earnUSDc, earnUSDe) Safe acts through the Curator Account, a MellowAccountV1 contract that the Safe owns.
+
+On Arc, the Lido Pauser address has no deployed code.
 
 | Role                         | Multisig                                                                                                                         | Quorum |
 | ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------- | ------ |
