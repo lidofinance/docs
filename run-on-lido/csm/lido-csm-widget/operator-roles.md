@@ -18,7 +18,7 @@ The Manager can perform the following actions:
 * Add new validator keys
 * Compensate a reported [General Delayed Penalty](/run-on-lido/csm/penalties#how-penalties-and-charges-are-applied)
 * Delete validator keys that were not deposited yet
-* Claim rewards (rewards will be transferred to the Reward address)
+* Claim rewards (rewards will be transferred to the Rewards address)
 * Put depositable keys back into the deposit queue if they were skipped during the queue iteration
 * Propose a new `managerAddress`
 
@@ -32,12 +32,13 @@ You won't be able to change permissions or use certain claim methods if you can'
 You can work around this by using the Extended mode explained [here](#extended-mode). **Note**: you can only do this when creating the Node Operator.
 :::
 
-The Reward can do the following:
+The Rewards address can do the following:
 
 * Claim rewards
 * Propose a new Rewards address
 * Reset the Manager to make it equal to the current Rewards address
-* Configure the [rewards splitter](/run-on-lido/csm/lido-csm-widget/rewards-and-bonds#rewards-splitter)
+* Configure the [rewards splitter](/run-on-lido/csm/lido-csm-widget/rewards-and-bonds#rewards-splitter), unless the Node Operator uses [Extended mode](#extended-mode)
+* Claim an approved ICS or IDVTC [operator type](/run-on-lido/csm/lido-csm-widget/applying-for-ics-and-idvtc), unless the Node Operator uses [Extended mode](#extended-mode)
 
 Given the Rewards address is the recipient of funds, it is recommended to be set to a [cold wallet](https://www.coinbase.com/en-es/learn/wallet/hot-vs-cold-crypto-wallet-what-is-the-difference).
 
@@ -71,7 +72,7 @@ The other wallet will then have to sign a transaction accepting the request.
 The extended mode can only be set upon the creation of the Node Operator and can't be changed later.
 :::
 
-If you need to use a wallet that can't sign arbitrary transactions as the Rewards address (e.g., Obol clusters using Splitter contracts), you can select **Extended mode** which gives the Manager address the ability to change the Rewards address and configure the rewards splitter as well.
+If you need to use a wallet that can't sign arbitrary transactions as the Rewards address (e.g., Obol clusters using Splitter contracts), you can select **Extended mode**. It gives the Manager address the ability to change the Rewards address, and moves the rewards splitter configuration and operator type claims from the Rewards address to the Manager address.
 
 Find it at the bottom of the Lido CSM Widget during operator creation.
 

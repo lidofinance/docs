@@ -4,7 +4,7 @@ sidebar_position: 6
 
 # 🪪 Applying for ICS and IDVTC
 
-ICS (Identified Community Stakers) and IDVTC (Identified DVT Clusters) are 0x01 CSM operator types with more favorable bond and reward parameters than Default. See [Operator types and economics](/run-on-lido/csm/context-and-background#operator-profiles-and-economics) for the numbers.
+ICS (Identified Community Stakers) and IDVTC (Identified DVT Clusters) are 0x01 CSM operator types with more favorable bond and capital efficiency than Default. See [Operator types and economics](/run-on-lido/csm/context-and-background#operator-profiles-and-economics) for the numbers.
 
 You apply for both types in the CSM Widget. This page covers the application steps. The eligibility rules and the scoring system are on the Node Operator Portal, in the [ICS framework](https://operatorportal.lido.fi/modules/community-staking-module/ics) and the [IDVTC rules](https://operatorportal.lido.fi/modules/community-staking-module/identified-dvt-cluster-idvtc).
 
@@ -20,7 +20,7 @@ ICS is for home operators. Applications with addresses associated with professio
 
 ### Submit your application
 
-1. Connect the main address you want the ICS type for, and sign a message to prove ownership. If you already run a Node Operator, use its Manager Address as the main address. The main address doesn't need to hold every proof.
+1. Connect the main address you want the ICS type for, and sign a message to prove ownership. If you already run a Node Operator, use the address that owns it, which is the Rewards Address, or the Manager Address if the Node Operator was created in Extended mode. Only that address can claim the ICS type later. The main address doesn't need to hold every proof.
 2. Optionally, add up to 5 more addresses that hold your proofs. Some proofs, such as CSM Mainnet participation, are linked automatically. Others need a few extra steps first, described in [Link your proofs](#link-your-proofs).
 3. Optionally, verify your X and Discord accounts to earn Proof-of-Humanity points, by publishing a message from each account or signing in with it.
 4. Prove ownership of each additional address by signing a message, then submit the application.
@@ -57,7 +57,7 @@ Approved applications are added to the on-chain ICS list in periodic updates, wh
 ### Claim the ICS type
 
 - **If you don't have a Node Operator yet**, wait until your application is approved and included in a list update, then create your Node Operator with the address from your application. It gets the ICS type at creation.
-- **If you want to start before that, or already have a Node Operator**, create it or keep it as Default, and claim the ICS type from the **Operator Type** section of the widget once your application is approved and included in a list update.
+- **If you want to start before that, or already have a Node Operator**, create it or keep it as Default. The address from your application must be the Node Operator's owner, which is the Rewards Address, or the Manager Address in Extended mode. Once your application is approved and included in a list update, connect that address and [claim the ICS type](https://csm.lido.fi/type/ics-claim) in the **Operator Type** section of the widget.
 
 ## Apply for IDVTC
 
@@ -70,5 +70,7 @@ IDVTC is for DVT clusters of four operators who each have an approved ICS applic
 Check the [IDVTC rules](https://operatorportal.lido.fi/modules/community-staking-module/identified-dvt-cluster-idvtc) on the Node Operator Portal before applying.
 
 Apply with the [IDVTC application](https://csm.lido.fi/type/idvtc-apply) in the Lido CSM Widget. The application links the cluster to the ICS identity of each member through signatures from all four, and includes the output of your DKG ceremony as proof, `cluster-lock.json` for Obol or `proofs.json` for SSV.
+
+The main address in your application is the one that gets the IDVTC type. If you're upgrading an existing Node Operator, use its owner address, which is the Rewards Address, or the Manager Address in Extended mode. If you're creating a new one, use the address that will create it, usually a multisig controlled by the cluster. Once your application is approved, create the Node Operator from that address to get the type at creation, or [claim the IDVTC type](https://csm.lido.fi/type/idvtc-claim) for an existing one.
 
 An operator can hold only one Node Operator of the ICS type, and take part in only one IDVTC.

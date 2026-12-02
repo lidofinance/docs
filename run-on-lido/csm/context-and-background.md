@@ -42,13 +42,13 @@ See [Managing 0x01 and 0x02 Operators](/run-on-lido/csm/lido-csm-widget/managing
 
 ## Operator types and economics {#operator-profiles-and-economics}
 
-0x01 CSM provides different operator types for permissionless operators, verified independent operators, and verified DVT clusters. 0x02 CSM uses a single permissionless type.
+0x01 CSM provides different operator types for permissionless operators, Identified Community Stakers (ICS), and Identified DVT Clusters (IDVTC). 0x02 CSM uses a single permissionless type.
 
 | Module | Type | Who it is for | Bond | NO reward | DAO fee |
 | --- | --- | --- | --- | --- | --- |
 | `0x01` | Default | Any operator | First key: 2.4 ETH<br />Subsequent keys: 1.3 ETH | 3.5% | 6.5% |
-| `0x01` | ICS | Verified Independent Community Stakers | First key: 1.5 ETH<br />Subsequent keys: 1.3 ETH | 6% first 16 keys;<br />3.5% after | 4% first 16 keys;<br />6.5% after |
-| `0x01` | IDVTC | Verified DVT clusters of Independent Community Stakers | First key: 1.5 ETH<br />Subsequent keys: 0.5 ETH | 3.5% first 64 keys;<br />2% after | 6.5% first 64 keys;<br />8% after |
+| `0x01` | ICS | Identified Community Stakers: independent operators approved under the ICS framework | First key: 1.5 ETH<br />Subsequent keys: 1.3 ETH | 6% first 16 keys;<br />3.5% after | 4% first 16 keys;<br />6.5% after |
+| `0x01` | IDVTC | Identified DVT Clusters: DVT clusters of four ICS-approved operators | First key: 1.5 ETH<br />Subsequent keys: 0.5 ETH | 3.5% first 64 keys;<br />2% after | 6.5% first 64 keys;<br />8% after |
 | `0x02` | Default | Any operator | First key: 32 ETH<br />Subsequent keys: 30 ETH | 2% | 8% |
 
 ## Basic penalties and charges

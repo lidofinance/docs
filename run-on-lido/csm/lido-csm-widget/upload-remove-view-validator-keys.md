@@ -65,7 +65,7 @@ Transfer the `deposit_data-<timestamp>.json` file from the USB used in the valid
 </Tabs>
 
 * Finally, select `Submit`, sign the transaction with your connected wallet, and you are all set.
-* Now you just need to wait for the Lido CSM to deposit your validator keys (using your `deposit data file`). This is a first-in, first-out process so expect a queue when demand is high. More details on this process [here](#deposit-queue).
+* Now you just need to wait for the Lido CSM to deposit your validator keys (using your `deposit data file`). Keys are deposited through a queue, so expect a wait when demand is high. In 0x02 CSM, validators also receive top-ups after activation. See [Deposit queue](#deposit-queue) for details.
 
 :::warning
 **DO NOT DEPOSIT 32 ETH** using the deposit data file generated this way, as the Lido CSM will make a deposit for you.

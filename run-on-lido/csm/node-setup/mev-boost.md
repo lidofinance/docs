@@ -11,17 +11,21 @@ import TabItem from '@theme/TabItem';
 
 ### Relays
 
-Use only relays from the [vetted relay list](https://operatorportal.lido.fi/public/relay-maintenance-committee/mev-boost-relays). On Mainnet:
+Use only relays on the Lido MEV-Boost relay allowed list. The source of truth is the on-chain [MEV-Boost relay allowed list](/contracts/mev-boost-relays-allowed-list) contract on [Mainnet](https://etherscan.io/address/0xF95f069F9AD107938F6ba802a3da87892298610E) and [Hoodi](https://hoodi.etherscan.io/address/0x279d3A456212a1294DaEd0faEE98675a52E8A4Bf). The [vetted relay list](https://operatorportal.lido.fi/public/relay-maintenance-committee/mev-boost-relays) on the Node Operator Portal shows the same relays with more detail, with a separate view for each network.
+
+On Mainnet:
 
 - Use at least some relays tagged "must use some".
 - Relays tagged "may use" are also allowed.
 - Never use a relay that is not on the list.
 
-The same list is published on-chain in the MEV-Boost relay allowed list contract on [Mainnet](https://etherscan.io/address/0xF95f069F9AD107938F6ba802a3da87892298610E) and [Hoodi](https://hoodi.etherscan.io/address/0x279d3A456212a1294DaEd0faEE98675a52E8A4Bf). The relay lists in the examples on this page are for illustration only, so check them against the vetted list before using them.
+On Hoodi, use relays from the Hoodi list.
+
+The relay lists in the examples on this page are Mainnet lists for illustration only, so check them against the allowed list before using them.
 
 ### Builder boost factor
 
-Lido requires local and builder payloads to have equal weight, which means a builder boost factor of 100%. The required setting for each client is in the [APMs Allowed List](https://github.com/lidofinance/documents-and-policies/blob/main/APMs%20Allowed%20List.md), which Node Operators follow under the Lido on Ethereum [Standard Node Operator Protocol on Block Proposals](https://github.com/lidofinance/documents-and-policies/blob/main/Lido%20on%20Ethereum%20Standard%20Node%20Operator%20Protocol%20%E2%80%93%20Block%20Proposals.md). Several clients default to a different value, so check the setting for yours.
+Lido requires local and builder payloads to have equal weight, which means a builder boost factor of 100%. The required setting for each client is in the [APMs Allowed List](https://github.com/lidofinance/documents-and-policies/blob/main/APMs%20Allowed%20List.md), which Node Operators follow under the Lido on Ethereum [Standard Node Operator Protocol on Block Proposals](https://github.com/lidofinance/documents-and-policies/blob/main/Lido%20on%20Ethereum%20Standard%20Node%20Operator%20Protocol%20%E2%80%93%20Block%20Proposals.md). Several clients default to a different value, so set it explicitly for yours, even where the current default already matches, since defaults can change between releases.
 
 <Tabs>
   <TabItem value="teku" label="Teku">
@@ -40,17 +44,14 @@ See the [Prysm documentation](https://prysm.offchainlabs.com/docs/validators/mev
   </TabItem>
   <TabItem value="lighthouse" label="Lighthouse">
 
-On the validator client, `--builder-boost-factor` defaults to `100`, so no change is needed.
+On the validator client, set `--builder-boost-factor=100`. Lighthouse doesn't document a default for this flag, so set it explicitly.
 
 See the [Lighthouse documentation](https://lighthouse-book.sigmaprime.io/help_vc.html).
 
   </TabItem>
   <TabItem value="nimbus" label="Nimbus">
 
-The setting that applies depends on where your validator keys are.
-
-- **Keys in the beacon node:** set `--local-block-value-boost=0`. The default is `10`, so you need to change it.
-- **Keys in a separate validator client:** `--builder-boost-factor` defaults to `100`, so no change is needed.
+On the beacon node, set `--local-block-value-boost=0`. The default is `10`, so you need to change it. This applies whether your validator keys are in the beacon node or in a separate validator client.
 
 See the [Nimbus documentation](https://nimbus.guide/options.html).
 
@@ -90,7 +91,7 @@ If you selected `3. Lido CSM Staking Node` via the Terminal UI (TUI) and followe
 ```
 
 :::warning
-This default list includes `bloxroute.max-profit`, which is no longer on the vetted list. Remove it by editing the MEV-Boost configuration as described below, and check the remaining relays against the [relay requirements](#relays).
+This default list includes `bloxroute.max-profit`, which is no longer on the allowed list. Remove it by editing the MEV-Boost configuration as described below, and check the remaining relays against the [relay requirements](#relays).
 :::
 
 ### Adding MEV Boost Separately

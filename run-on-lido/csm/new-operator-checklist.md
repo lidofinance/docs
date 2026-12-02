@@ -22,14 +22,15 @@ Use this checklist to go from zero to a running CSM Node Operator. Each step lin
 
 ## Prepare your setup
 
-- [ ] Test your setup on Hoodi with the [CSM Widget for Hoodi](https://csm.testnet.fi/).
+Go through these steps on Hoodi first with the [CSM Widget for Hoodi](https://csm.testnet.fi/), then repeat them on Mainnet.
+
 - [ ] Set up your node. See [Node Setup](/run-on-lido/csm/node-setup/).
 - [ ] Generate validator keys with the credential type of your module. See [Generating Validator Keys](/run-on-lido/csm/generating-validator-keys/).
-- [ ] Set the [fee recipient](/run-on-lido/csm/troubleshooting/setting-the-fee-recipient-for-csm-validators) and set up [MEV-Boost](/run-on-lido/csm/node-setup/mev-boost) with relays from the vetted list.
-- [ ] Create your Node Operator, upload your keys, and provide the bond in the CSM Widget ([Mainnet](https://csm.lido.fi/), [Hoodi](https://csm.testnet.fi/)). See [Upload, remove, and view validator keys](/run-on-lido/csm/lido-csm-widget/upload-remove-view-validator-keys).
-- [ ] Use a hot wallet as the Manager Address and a cold wallet or multisig as the Rewards Address. See [Operator Roles](/run-on-lido/csm/lido-csm-widget/operator-roles).
+- [ ] Set the [fee recipient](/run-on-lido/csm/troubleshooting/setting-the-fee-recipient-for-csm-validators) and set up [MEV-Boost](/run-on-lido/csm/node-setup/mev-boost) with relays from the allowed list.
+- [ ] Choose your addresses before creating the Node Operator. Use a hot wallet as the Manager Address and a cold wallet or multisig as the Rewards Address. If the Rewards Address will be a contract that can't sign transactions, such as a splitter, enable Extended mode, which can only be set at creation. See [Operator Roles](/run-on-lido/csm/lido-csm-widget/operator-roles).
+- [ ] Create your Node Operator, upload your keys, and provide the bond in the CSM Widget ([Mainnet](https://csm.lido.fi/), [Hoodi](https://csm.testnet.fi/)). If your ICS or IDVTC application is approved, create it from the address in your application to get that type at creation. See [Upload, remove, and view validator keys](/run-on-lido/csm/lido-csm-widget/upload-remove-view-validator-keys).
 
 ## Subscribe to alerts (optional, strongly recommended)
 
-- [ ] Share your contact details with your Operator ID ([Mainnet](https://tally.so/r/nGJWgo), [testnet](https://forms.gle/8AVyeCLorTtrxaXo9)).
+- [ ] Share your contact details in the [Surveys](https://csm.lido.fi/surveys) section of the CSM Widget.
 - [ ] Subscribe to events through the CSM Sentinel bot for 0x01 CSM ([Mainnet](https://t.me/CSMSentinel_bot), [Hoodi](https://t.me/CSMSentinelHoodi_bot)) or 0x02 CSM ([Mainnet](https://t.me/CSM0x02Sentinel_bot), [Hoodi](https://t.me/CSM0x02SentinelHoodi_bot)), or set up [custom alerts](/run-on-lido/csm/alerts-and-monitoring/expert-custom-alerts).
