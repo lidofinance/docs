@@ -876,7 +876,7 @@ This committee has the same list of participants as Dual Governance Emergency Ac
 | --- | --- | --- | --- |
 | ajbeal | 0x5a409567bCa7459b3aC7e6E5a3F1a3C278071b71 | Sig Hash: 0x848f5174e88b653e9353f5a46c8dec871b2395a06be8b0b29c221c1ab4f43a8b5fc913c091d0389382879c49ff96750a86efd5806f7223797c31ca01868ec23c01 | https://x.com/ajbeal/status/1655876306771365888 |
 | eboadom | 0xA39a62304d8d43B35114ad7bd1258B0E50e139b3 | https://etherscan.io/verifySig/17877 | https://x.com/eboadom/status/1656002911854292993 |
-| michwill | 0xFe45baf0F18c207152A807c1b05926583CFE2e4b | Sig Hash: 0x44fc2bce69486ea826e1aaeb40878f9a8b038d5f0c8bd0ea9038fee7fca553005adfcd9d64172cacd2e7f1c11dc7e9b36c0f18916ed731e56ffa89feb95c8ae500 | https://x.com/newmichwill/status/1656597340780625920 |
+| drdr_zz | 0x2FDE5A00c293102Bb4d0C95744f8fA956f418ac3 | https://etherscan.io/verifySig/341449 | https://x.com/drdr_zz/status/2118693097718882735 |
 | TheDZhon | 0x59f8d74fe49d5ebeac069e3baf07eb4b614bd5a7 | https://etherscan.io/verifySig/40382 | https://x.com/e330acid/status/1778451429172080726 |
 | George | 0x912e21CdA3D7012146da4Df33309d860a9eb0bEb | https://etherscan.io/verifySig/17866 | https://x.com/george_avs/status/1655919930749976578 |
 | Gusakov_dv | 0xC80C089d5151A7456aaeb116174CB5A8EcC94fF9 | https://etherscan.io/verifySig/314204 | https://x.com/d_gusakov/status/2051579088884613258 |
