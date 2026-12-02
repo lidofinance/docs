@@ -9,7 +9,7 @@ This page explains how to report a vulnerability in Lido Lend and which emergenc
 
 ## Reporting a vulnerability
 
-Review the current scope and submit reports through the [Lido program page on Immunefi](https://immunefi.com/bug-bounty/lido/information/). Do not disclose a suspected vulnerability publicly before it is resolved and approved for disclosure. See [Bug bounty](/security/bugbounty#submit-a-report).
+Review the current scope and submit reports through the [Lido Lend program page on Immunefi](https://immunefi.com/bug-bounty/lido-lend/information/). Do not disclose a suspected vulnerability publicly before it is resolved and approved for disclosure. See [Bug bounty](/security/bugbounty#submit-a-report).
 
 ## Emergency controls
 
