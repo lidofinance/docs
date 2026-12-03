@@ -61,7 +61,7 @@ Approved applications are added to the on-chain ICS list in periodic updates, wh
 
 ## Apply for IDVTC
 
-IDVTC is for DVT clusters of four operators who each have an approved ICS application. An IDVTC cluster must:
+IDVTC is for DVT clusters of four independent operators, each of whom has an approved ICS application or is already an ICS operator. An IDVTC cluster must:
 
 - Run its validators with Obol or SSV. See [DVT Setup](/run-on-lido/csm/node-setup/DVT-setup/).
 - Generate its keys through a DKG ceremony.

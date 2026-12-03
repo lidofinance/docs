@@ -4,7 +4,7 @@ sidebar_position: 0
 
 # Run on Lido
 
-Run on Lido covers how to run validators on Lido, whether a Node Operator or Vault owner, with links to each product’s setup guide.
+Run on Lido covers how to run validators on Lido, whether you're a Node Operator or a Vault owner, with links to each product’s setup guide.
 
 :::tip Not looking to run validators?
 Stake via Lido Core at [stake.lido.fi](https://stake.lido.fi) and receive stETH 1:1. Your ETH is spread across Lido's Node Operators and earns from the next daily rebase, without having to run infrastructure.
@@ -27,7 +27,7 @@ Institutions can start with [Lido Institutional](https://lido.fi/institutional).
 - **You have larger capital to bond and a long horizon:** 0x02 CSM. Each 30–32 ETH of bond can back up to 2,048 ETH of stake. Allocation grows in steps, so plan to scale gradually.
 - **You want to run validators on your own ETH:** stVaults. No Lido allocation queue, full control over your setup, and stETH liquidity for your own strategies.
 - **You want your stake segregated, with a Node Operator you choose:** stVaults. Common for institutions and custodians. Your ETH stays in your own vault, and you can mint stETH when you need liquidity.
-- **You're a professional staking provider:** Curated Module v2. It is permissioned, operators can only join through onboarding rounds approved by the Lido DAO.
+- **You're a professional staking provider:** Curated Module v2. It is permissioned. Operators can only join through onboarding rounds approved by the Lido DAO.
 
 ## Useful links
 

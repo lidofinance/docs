@@ -27,7 +27,7 @@ Before creating a cluster:
 7. Each operator also needs a **full Ethereum node** and **MEV-Boost** configured with Lido-vetted relays. Please refer to [Node Setup](/run-on-lido/csm/node-setup/) to learn how.
 
 :::tip
-Clusters of four operators who each have an approved ICS application can apply for the **IDVTC** operator type, which has more favorable bond and capital efficiency than Default. See [Operator types and economics](/run-on-lido/csm/context-and-background#operator-profiles-and-economics) and [apply here](https://csm.lido.fi/type/idvtc-apply).
+Clusters of four independent operators who each have an approved ICS application or are already ICS operators can apply for the **IDVTC** operator type, which has more favorable bond and capital efficiency than Default. See [Operator types and economics](/run-on-lido/csm/context-and-background#operator-profiles-and-economics) and [apply here](https://csm.lido.fi/type/idvtc-apply).
 :::
 
 ## 1. Preparing Your Environment

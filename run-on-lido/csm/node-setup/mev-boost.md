@@ -51,7 +51,10 @@ See the [Lighthouse documentation](https://lighthouse-book.sigmaprime.io/help_vc
   </TabItem>
   <TabItem value="nimbus" label="Nimbus">
 
-On the beacon node, set `--local-block-value-boost=0`. The default is `10`, so you need to change it. This applies whether your validator keys are in the beacon node or in a separate validator client.
+The setting that applies depends on where your validator keys are.
+
+- **Keys in the beacon node:** set `--local-block-value-boost=0`. The default is `10`, so you need to change it.
+- **Keys in a separate validator client:** the beacon node uses the boost factor the validator client sends, not `--local-block-value-boost`. On the Nimbus validator client, set `--builder-boost-factor=100`.
 
 See the [Nimbus documentation](https://nimbus.guide/options.html).
 
@@ -128,9 +131,6 @@ ExecStart=/usr/local/bin/mev-boost \
 [Install]
 WantedBy=multi-user.target
 ```
-
-
-
 
 ## Stereum
 Whether through manual or 1-click setup, the Stereum launcher installs MEV Boost by default. Follow these steps if you want to change your relays or install MEV Boost, choosing relays that meet the [relay requirements](#relays).
