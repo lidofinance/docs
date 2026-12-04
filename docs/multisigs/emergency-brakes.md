@@ -6,6 +6,8 @@
 
 **Purpose of the multisig:** The CircuitBreaker Committee is a pauser registered on the [CircuitBreaker](/contracts/circuit-breaker), authorized to pause designated core protocol contracts for a bounded duration in an emergency, without waiting for a DAO vote. The pause right is single-use per contract: after a successful pause the committee is unregistered from that contract and must be re-assigned by a DAO vote. The committee must periodically send a heartbeat to remain authorized. The full list of contracts it can pause is provided under [CircuitBreaker covered pausables](/deployed-contracts/#circuit-breaker).
 
+**Related committee and signer rotations:** The [Dual Governance Reseal Committee](/multisigs/committees#2153-dual-governance-reseal-committee-ethereum) is intended to share the CircuitBreaker Committee's signer set, while maintaining a separate quorum and responsibilities, as outlined in [LIP-28](https://github.com/lidofinance/lido-improvement-proposals/blob/develop/LIPS/lip-28.md#organisational-structure-and-committees). Any signer additions, removals, or replacements should be coordinated and mirrored across both multisigs.
+
 **Quorum:** 3/6
 
 **Forum topics:**\
@@ -15,11 +17,13 @@
 **Snapshots:**\
 [Voting for approval of new withdrawals mechanism and new modular architecture for Node Operators set](https://snapshot.org/#/lido-snapshot.eth/proposal/0x629b547c688dea536a4a5c5b42274894ac068df0b0278d173b4d7a68c8c4281d)\
 [Voting for renewal GateSeal for the Withdrawal Queue and Validator Exit Bus Oracle](https://snapshot.org/#/lido-snapshot.eth/proposal/0xa8ae592b09200c70629f3c5f4363d06dae9d8afb00c8910272319fc7fdb4e10a)\
-[Extend On-Chain Voting Duration + GateSeal renewal and duration extension](https://snapshot.box/#/s:lido-snapshot.eth/proposal/0xa58da73cc4257837ae981d8ad861252f4cbbda7a173a577702f8f93561f57825)
+[Extend On-Chain Voting Duration + GateSeal renewal and duration extension](https://snapshot.box/#/s:lido-snapshot.eth/proposal/0xa58da73cc4257837ae981d8ad861252f4cbbda7a173a577702f8f93561f57825)\
+[CircuitBreaker: Programmable Panic Layer](https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x46d8df504c019be2be84a38c8705cd8bdbe4f5f4d2b141d4e8bd3e69af9ef5f3)
 
 **Aragon:**\
 [Vote #156](https://dao.lido.fi/vote/156)\
-[Vote #174](https://dao.lido.fi/vote/174)
+[Vote #174](https://dao.lido.fi/vote/174)\
+[Vote #202](https://dao.lido.fi/vote/202)
 
 **Contracts and Roles:**
 
@@ -35,7 +39,7 @@
 | Gusakov_dv | 0xC80C089d5151A7456aaeb116174CB5A8EcC94fF9 | Sig Hash: 0xe506dd1c3f15147af98ab343e20e3065e4db91cecb54953bdc8db1d52edc92a717415c5f05a5922c5efc38da8b50d22e4df036405cf6e2f5b9c33f4525416a1e1b | https://x.com/d_gusakov/status/2051579088884613258 |
 | thedzhon  | 0x59f8d74fe49d5ebeac069e3baf07eb4b614bd5a7 | https://etherscan.io/verifySig/40382 | https://x.com/e330acid/status/1778451429172080726 |
 | George | 0x912e21CdA3D7012146da4Df33309d860a9eb0bEb | https://etherscan.io/verifySig/17866 | https://x.com/george_avs/status/1655919930749976578 |
-| drdr_zz | 0xA4cddAB88F16eA33dA1b0851ee2Beb6d2f5C91e4 | Sig Hash: 0x45a254ae2b27c973390eea44ead4e19006a6c109deb67371da1fefd5d4a249b13dc96cbd5ce03526b17586bbdb1b845a636cc68d1a27793983a4384842a9970a1c | https://x.com/drdr_zz/status/2052332554032722249 |
+| drdr_zz | 0x2FDE5A00c293102Bb4d0C95744f8fA956f418ac3 | https://etherscan.io/verifySig/341448 | https://x.com/drdr_zz/status/2118692958052474891 |
 
 ## 1.2 Emergency Brakes: Ethereum
 
@@ -84,10 +88,10 @@
 
 | Name | Address | Verification | Public verification |
 | --- | --- | --- | --- |
-| [psirex](https://research.lido.fi/u/psirex) | 0x2a61d3ba5030Ef471C74f612962c7367ECa3a62d | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [psirex](https://research.lido.fi/u/psirex) | 0xeF83852FaBd22bda23857abF171e05Bae9463F95 | https://etherscan.io/verifySig/340865 | https://research.lido.fi/t/emergency-brakes-signer-rotation/5286/8 |
 | [TheDZhon](https://research.lido.fi/u/thedzhon/) | 0x59f8d74fe49d5ebeac069e3baf07eb4b614bd5a7 | https://etherscan.io/verifySig/23795 | https://research.lido.fi/t/emergency-brakes-signer-rotation/5286/2 |
-| [kadmil](https://research.lido.fi/u/kadmil) | 0x6f5c9B92DC47C89155930E708fBc305b55A5519A | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
-| [ujenjt](https://research.lido.fi/u/ujenjt) | 0xdd19274b614b5ecAcf493Bc43C380ef6B8dfB56c | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [dgusakov](https://research.lido.fi/u/dgusakov) | 0x989514afbf073ab4759e920729d93d1e4306d923 | https://etherscan.io/verifySig/340808 | https://x.com/d_gusakov/status/2116110433065349160 |
+| [tamtamchik](https://research.lido.fi/u/tamtamchik) | 0xcfc7834eb929e7E621F0Ba71d421A27Eddf6DDA1 | https://etherscan.io/verifySig/341038 | https://x.com/tamtamchik/status/2117179498231975954 |
 | [folkyatina](https://research.lido.fi/u/folkyatina) | 0xCFfE0F3B089e46D8212408Ba061c425776E64322| - | https://x.com/folkyatina/status/1550112058003169284?s=20&t=9RHqr47D6r_5Vin6SrU5Qw |
 
 ## 1.3 Emergency Brakes: Optimism
@@ -116,10 +120,10 @@
 
 | Name | Address | Verification | Public verification |
 | --- | --- | --- | --- |
-| [psirex](https://research.lido.fi/u/psirex) | 0x2a61d3ba5030Ef471C74f612962c7367ECa3a62d | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [psirex](https://research.lido.fi/u/psirex) | 0xeF83852FaBd22bda23857abF171e05Bae9463F95 | https://etherscan.io/verifySig/340865 | https://research.lido.fi/t/emergency-brakes-signer-rotation/5286/8 |
 | [TheDZhon](https://research.lido.fi/u/thedzhon/) | 0x59f8d74fe49d5ebeac069e3baf07eb4b614bd5a7 | https://etherscan.io/verifySig/23795 | https://research.lido.fi/t/emergency-brakes-signer-rotation/5286/2 |
-| [kadmil](https://research.lido.fi/u/kadmil) | 0x6f5c9B92DC47C89155930E708fBc305b55A5519A | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
-| [ujenjt](https://research.lido.fi/u/ujenjt) | 0xdd19274b614b5ecAcf493Bc43C380ef6B8dfB56c | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [dgusakov](https://research.lido.fi/u/dgusakov) | 0x989514afbf073ab4759e920729d93d1e4306d923 | https://etherscan.io/verifySig/340808 | https://x.com/d_gusakov/status/2116110433065349160 |
+| [tamtamchik](https://research.lido.fi/u/tamtamchik) | 0xcfc7834eb929e7E621F0Ba71d421A27Eddf6DDA1 | https://etherscan.io/verifySig/341038 | https://x.com/tamtamchik/status/2117179498231975954 |
 | [folkyatina](https://research.lido.fi/u/folkyatina) | 0xCFfE0F3B089e46D8212408Ba061c425776E64322| - | https://x.com/folkyatina/status/1550112058003169284?s=20&t=9RHqr47D6r_5Vin6SrU5Qw |
 
 ## 1.4 Emergency Brakes: Arbitrum
@@ -145,10 +149,10 @@
 
 | Name | Address | Verification | Public verification |
 | --- | --- | --- | --- |
-| [psirex](https://research.lido.fi/u/psirex) | 0x2a61d3ba5030Ef471C74f612962c7367ECa3a62d | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [psirex](https://research.lido.fi/u/psirex) | 0xeF83852FaBd22bda23857abF171e05Bae9463F95 | https://etherscan.io/verifySig/340865 | https://research.lido.fi/t/emergency-brakes-signer-rotation/5286/8 |
 | [TheDZhon](https://research.lido.fi/u/thedzhon/) | 0x59f8d74fe49d5ebeac069e3baf07eb4b614bd5a7 | https://etherscan.io/verifySig/23795 | https://research.lido.fi/t/emergency-brakes-signer-rotation/5286/2 |
-| [kadmil](https://research.lido.fi/u/kadmil) | 0x6f5c9B92DC47C89155930E708fBc305b55A5519A | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
-| [ujenjt](https://research.lido.fi/u/ujenjt) | 0xdd19274b614b5ecAcf493Bc43C380ef6B8dfB56c | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [dgusakov](https://research.lido.fi/u/dgusakov) | 0x989514afbf073ab4759e920729d93d1e4306d923 | https://etherscan.io/verifySig/340808 | https://x.com/d_gusakov/status/2116110433065349160 |
+| [tamtamchik](https://research.lido.fi/u/tamtamchik) | 0xcfc7834eb929e7E621F0Ba71d421A27Eddf6DDA1 | https://etherscan.io/verifySig/341038 | https://x.com/tamtamchik/status/2117179498231975954 |
 | [folkyatina](https://research.lido.fi/u/folkyatina) | 0xCFfE0F3B089e46D8212408Ba061c425776E64322| - | https://x.com/folkyatina/status/1550112058003169284?s=20&t=9RHqr47D6r_5Vin6SrU5Qw |
 
 ## 1.5 Emergency Brakes: Base
@@ -174,10 +178,10 @@
 
 | Name | Address | Verification | Public verification |
 | --- | --- | --- | --- |
-| [psirex](https://research.lido.fi/u/psirex) | 0x2a61d3ba5030Ef471C74f612962c7367ECa3a62d | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [psirex](https://research.lido.fi/u/psirex) | 0xeF83852FaBd22bda23857abF171e05Bae9463F95 | https://etherscan.io/verifySig/340865 | https://research.lido.fi/t/emergency-brakes-signer-rotation/5286/8 |
 | [TheDZhon](https://research.lido.fi/u/thedzhon/) | 0x59f8d74fe49d5ebeac069e3baf07eb4b614bd5a7 | https://etherscan.io/verifySig/23795 | https://research.lido.fi/t/emergency-brakes-signer-rotation/5286/2 |
-| [kadmil](https://research.lido.fi/u/kadmil) | 0x6f5c9B92DC47C89155930E708fBc305b55A5519A | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
-| [ujenjt](https://research.lido.fi/u/ujenjt) | 0xdd19274b614b5ecAcf493Bc43C380ef6B8dfB56c | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [dgusakov](https://research.lido.fi/u/dgusakov) | 0x989514afbf073ab4759e920729d93d1e4306d923 | https://etherscan.io/verifySig/340808 | https://x.com/d_gusakov/status/2116110433065349160 |
+| [tamtamchik](https://research.lido.fi/u/tamtamchik) | 0xcfc7834eb929e7E621F0Ba71d421A27Eddf6DDA1 | https://etherscan.io/verifySig/341038 | https://x.com/tamtamchik/status/2117179498231975954 |
 | [folkyatina](https://research.lido.fi/u/folkyatina) | 0xCFfE0F3B089e46D8212408Ba061c425776E64322| - | https://x.com/folkyatina/status/1550112058003169284?s=20&t=9RHqr47D6r_5Vin6SrU5Qw |
 
 ## 1.6 Emergency Brakes: Binance Smart Chain (BSC)
@@ -207,10 +211,10 @@
 
 | Name | Address | Verification | Public verification |
 | --- | --- | --- | --- |
-| [psirex](https://research.lido.fi/u/psirex) | 0x2a61d3ba5030Ef471C74f612962c7367ECa3a62d | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [psirex](https://research.lido.fi/u/psirex) | 0xeF83852FaBd22bda23857abF171e05Bae9463F95 | https://etherscan.io/verifySig/340865 | https://research.lido.fi/t/emergency-brakes-signer-rotation/5286/8 |
 | [TheDZhon](https://research.lido.fi/u/thedzhon/) | 0x59f8d74fe49d5ebeac069e3baf07eb4b614bd5a7 | https://etherscan.io/verifySig/23795 | https://research.lido.fi/t/emergency-brakes-signer-rotation/5286/2 |
-| [kadmil](https://research.lido.fi/u/kadmil) | 0x6f5c9B92DC47C89155930E708fBc305b55A5519A | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
-| [ujenjt](https://research.lido.fi/u/ujenjt) | 0xdd19274b614b5ecAcf493Bc43C380ef6B8dfB56c | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [dgusakov](https://research.lido.fi/u/dgusakov) | 0x989514afbf073ab4759e920729d93d1e4306d923 | https://etherscan.io/verifySig/340808 | https://x.com/d_gusakov/status/2116110433065349160 |
+| [tamtamchik](https://research.lido.fi/u/tamtamchik) | 0xcfc7834eb929e7E621F0Ba71d421A27Eddf6DDA1 | https://etherscan.io/verifySig/341038 | https://x.com/tamtamchik/status/2117179498231975954 |
 | [folkyatina](https://research.lido.fi/u/folkyatina) | 0xCFfE0F3B089e46D8212408Ba061c425776E64322| - | https://x.com/folkyatina/status/1550112058003169284?s=20&t=9RHqr47D6r_5Vin6SrU5Qw |
 
 ## Legacy emergency brakes
@@ -238,6 +242,21 @@
 * DEPOSITS_DISABLER_ROLE
 
 ###### Zircuit Token Bridge: [`0x912C7271a6A3622dfb8B218eb46a6122aB046C79`](https://etherscan.io/address/0x912C7271a6A3622dfb8B218eb46a6122aB046C79)
+
+* WITHDRAWALS_DISABLER_ROLE
+* DEPOSITS_DISABLER_ROLE
+
+###### Soneium L1 Lido Tokens Bridge [`0x2F543A7C9cc80Cc2427c892B96263098d23ee55a`](https://etherscan.io/address/0x2F543A7C9cc80Cc2427c892B96263098d23ee55a)
+
+* WITHDRAWALS_DISABLER_ROLE
+* DEPOSITS_DISABLER_ROLE
+
+###### Lisk L1 ERC20 Token Bridge [`0x9348AF23B01F2B517AFE8f29B3183d2Bb7d69Fcf`](https://etherscan.io/address/0x9348AF23B01F2B517AFE8f29B3183d2Bb7d69Fcf)
+
+* WITHDRAWALS_DISABLER_ROLE
+* DEPOSITS_DISABLER_ROLE
+
+###### Swellchain L1 ERC20 Token Bridge [`0xecf3376512EDAcA4FBB63d2c67d12a0397d24121`](https://etherscan.io/address/0xecf3376512EDAcA4FBB63d2c67d12a0397d24121)
 
 * WITHDRAWALS_DISABLER_ROLE
 * DEPOSITS_DISABLER_ROLE
@@ -301,7 +320,7 @@
 
 ### Emergency Brakes: Scroll
 
-**Address:** Scroll: [`0xF580753E334687C0d6b88EF563a258f048384Ee6`](https://safe.scroll.xyz/home?safe=scr:0xF580753E334687C0d6b88EF563a258f048384Ee6)
+**Address:** Scroll: [`0xF580753E334687C0d6b88EF563a258f048384Ee6`](https://app.safe.global/settings/setup?safe=scr:0xF580753E334687C0d6b88EF563a258f048384Ee6)
 
 **Purpose of the multisig:** The multisig is used to disable deposits and/or withdrawals for wstETH token bridge on Scroll side in case of an emergency.
 
@@ -384,3 +403,95 @@
 | [kadmil](https://research.lido.fi/u/kadmil) | 0x6f5c9B92DC47C89155930E708fBc305b55A5519A | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
 | [ujenjt](https://research.lido.fi/u/ujenjt) | 0xdd19274b614b5ecAcf493Bc43C380ef6B8dfB56c | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
 | [folkyatina](https://research.lido.fi/u/folkyatina) | 0xCFfE0F3B089e46D8212408Ba061c425776E64322| - | https://x.com/folkyatina/status/1550112058003169284?s=20&t=9RHqr47D6r_5Vin6SrU5Qw |
+
+### Emergency Brakes: Soneium
+
+**Address:** Soneium: [`0x993F92e031B86b229D639463325f9d6a51609b43`](https://app.safe.protofire.io/settings/setup?safe=soneium:0x993F92e031B86b229D639463325f9d6a51609b43)
+
+**Purpose of the multisig:** The multisig is used to disable deposits or withdrawals or both deposits and withdrawals for stETH and wstETH token bridge and disable token rate updates on Soneium side in case of an emergency.
+
+**Quorum:** 3/5
+
+**Forum topics:**\
+[stETH/wstETH deployment on Soneium](https://research.lido.fi/t/steth-wsteth-deployment-on-soneium/9389)\
+[NEC-2: Recognition of stETH and wstETH Bridge Endpoints on Soneium as Canonical](https://research.lido.fi/t/nec-2-recognition-of-steth-and-wsteth-bridge-endpoints-on-soneium-as-canonical/9427)
+
+**Contracts and Roles:**
+
+###### L2ERC20ExtendedTokensBridge: Soneium:[`0xb4a0Cc7bE277DC9F9CBB6fbE8574B6f5221018D8`](https://soneium.blockscout.com/address/0xb4a0Cc7bE277DC9F9CBB6fbE8574B6f5221018D8)
+
+* WITHDRAWALS_DISABLER_ROLE
+* DEPOSITS_DISABLER_ROLE
+
+###### TokenRateOracle: Soneium:[`0xDff6f372e8c16b2b9e95c55bDfe74C0bA3F90265`](https://soneium.blockscout.com/address/0xDff6f372e8c16b2b9e95c55bDfe74C0bA3F90265)
+
+* RATE_UPDATE_DISABLER_ROLE
+
+**List of signers:**
+
+| Name | Address | Verification | Public verification |
+| --- | --- | --- | --- |
+| [psirex](https://research.lido.fi/u/psirex) | 0x2a61d3ba5030Ef471C74f612962c7367ECa3a62d | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [TheDZhon](https://research.lido.fi/u/thedzhon/) | 0x59f8d74fe49d5ebeac069e3baf07eb4b614bd5a7 | https://etherscan.io/verifySig/23795 | https://research.lido.fi/t/emergency-brakes-signer-rotation/5286/2 |
+| [kadmil](https://research.lido.fi/u/kadmil) | 0x6f5c9B92DC47C89155930E708fBc305b55A5519A | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [ujenjt](https://research.lido.fi/u/ujenjt) | 0xdd19274b614b5ecAcf493Bc43C380ef6B8dfB56c | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [folkyatina](https://research.lido.fi/u/folkyatina) | 0xCFfE0F3B089e46D8212408Ba061c425776E64322 | - | https://x.com/folkyatina/status/1550112058003169284?s=20&t=9RHqr47D6r_5Vin6SrU5Qw |
+
+### Emergency Brakes: Lisk
+
+**Address:** Lisk: [`0x1356C0b19c2531bBf0Dd23E585b7C7f7096EeC39`](https://app.safe.protofire.io/settings/setup?safe=lisk:0x1356C0b19c2531bBf0Dd23E585b7C7f7096EeC39)
+
+**Purpose of the multisig:** The multisig is used to disable deposits or withdrawals or both deposits and withdrawals for wstETH token bridge on Lisk side in case of an emergency.
+
+**Quorum:** 3/5
+
+**Forum topics:**\
+[Temperature Check | wstETH Deployment to Lisk and Ownership Acceptance by Lido NEC](https://research.lido.fi/t/temperature-check-wsteth-deployment-to-lisk-and-ownership-acceptance-by-lido-nec/6669)\
+[NEC-4: Recognition of wstETH Bridge Endpoints on Lisk as Canonical](https://research.lido.fi/t/nec-4-recognition-of-wsteth-bridge-endpoints-on-lisk-as-canonical/9637)
+
+**Contracts and Roles:**
+
+###### L2ERC20TokenBridge: Lisk:[`0xca498Ee83eD3546321d4DC25e2789B0624F15f68`](https://blockscout.lisk.com/address/0xca498Ee83eD3546321d4DC25e2789B0624F15f68)
+
+* WITHDRAWALS_DISABLER_ROLE
+* DEPOSITS_DISABLER_ROLE
+
+**List of signers:**
+
+| Name | Address | Verification | Public verification |
+| --- | --- | --- | --- |
+| [psirex](https://research.lido.fi/u/psirex) | 0x2a61d3ba5030Ef471C74f612962c7367ECa3a62d | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [TheDZhon](https://research.lido.fi/u/thedzhon/) | 0x59f8d74fe49d5ebeac069e3baf07eb4b614bd5a7 | https://etherscan.io/verifySig/23795 | https://research.lido.fi/t/emergency-brakes-signer-rotation/5286/2 |
+| [kadmil](https://research.lido.fi/u/kadmil) | 0x6f5c9B92DC47C89155930E708fBc305b55A5519A | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [ujenjt](https://research.lido.fi/u/ujenjt) | 0xdd19274b614b5ecAcf493Bc43C380ef6B8dfB56c | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [folkyatina](https://research.lido.fi/u/folkyatina) | 0xCFfE0F3B089e46D8212408Ba061c425776E64322 | - | https://x.com/folkyatina/status/1550112058003169284?s=20&t=9RHqr47D6r_5Vin6SrU5Qw |
+
+### Emergency Brakes: Swellchain
+
+**Address:** Swellchain: `0xC2b778fCc3FF311Cf1abBF4E53880277bfD14C8f`
+
+**Purpose of the multisig:** The multisig is used to disable deposits or withdrawals or both deposits and withdrawals for wstETH token bridge on Swellchain side in case of an emergency.
+
+**Quorum:** 3/5
+
+**Forum topics:**\
+[wstETH deployment on Swellchain](https://research.lido.fi/t/wsteth-deployment-on-swellchain/9524)\
+[NEC-5: Recognition of wstETH Bridge Endpoints on Swellchain as Canonical](https://research.lido.fi/t/nec-5-recognition-of-wsteth-bridge-endpoints-on-swellchain-as-canonical/10026)
+
+**Contracts and Roles:**
+
+###### L2ERC20TokenBridge: Swellchain: `0x8311496799B8C2C7f13bC32c123ac4Eea068e6F0`
+
+* WITHDRAWALS_DISABLER_ROLE
+* DEPOSITS_DISABLER_ROLE
+
+**List of signers:**
+
+| Name | Address | Verification | Public verification |
+| --- | --- | --- | --- |
+| [psirex](https://research.lido.fi/u/psirex) | 0x2a61d3ba5030Ef471C74f612962c7367ECa3a62d | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [TheDZhon](https://research.lido.fi/u/thedzhon/) | 0x59f8d74fe49d5ebeac069e3baf07eb4b614bd5a7 | https://etherscan.io/verifySig/23795 | https://research.lido.fi/t/emergency-brakes-signer-rotation/5286/2 |
+| [kadmil](https://research.lido.fi/u/kadmil) | 0x6f5c9B92DC47C89155930E708fBc305b55A5519A | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [ujenjt](https://research.lido.fi/u/ujenjt) | 0xdd19274b614b5ecAcf493Bc43C380ef6B8dfB56c | - | https://research.lido.fi/t/emergency-brakes-multi-sig-upgrade/2608 |
+| [folkyatina](https://research.lido.fi/u/folkyatina) | 0xCFfE0F3B089e46D8212408Ba061c425776E64322 | - | https://x.com/folkyatina/status/1550112058003169284?s=20&t=9RHqr47D6r_5Vin6SrU5Qw |
+

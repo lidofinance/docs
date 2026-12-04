@@ -8,7 +8,7 @@ The integration might be implemented on the level of smart contracts (on-chain) 
 
 ## Lido
 
-Lido is a family of liquid staking protocols across multiple blockchains, with headquarters on Ethereum.
+Lido is a liquid staking protocol on Ethereum. Other networks get bridged wstETH, see the [cross-chain tokens guide](/token-guides/cross-chain-tokens-guide).
 Liquid refers to the ability of a user’s stake to become liquid. Upon the user's deposit Lido issues stToken, which represents the deposited tokens along with all the rewards & penalties accrued through the deposit's staking. Unlike the staked funds, this stToken is liquid — it can be freely transferred between parties, making it usable across different DeFi applications while still receiving daily staked rewards. It is paramount to preserve this property when integrating stTokens into any DeFi protocol.
 
 This guide refers to Lido on Ethereum (hereinafter referred to as Lido).
@@ -41,7 +41,6 @@ Lido's ERC-20 compatible stTokens are widely adopted across the Ethereum ecosyst
 - wstETH is [listed as a collateral token on Maker](https://daistats.com/#/collateral)
 - there are various [Mellow LRT](https://app.mellow.finance/restake) projects built on top of the (w)stETH
 - steCRV (the Curve stETH/ETH LP token) is [listed as a collateral token on Maker](https://daistats.com/#/collateral)
-- Blast L2 integrated [stETH](https://docs.blastfutures.com/get-started/introduction/what-is-blast#how-blast-works) as a rebasable ether (being staked implicitly as a part of the L1->L2 ether bridging flow)
 - there are multiple liquidity strategies built on top of Lido's stTokens, including [Yearn](https://yearn.fi/vaults/1/0xdCD90C7f6324cfa40d7169ef80b12031770B4325) and [Harvest Finance](https://harvest.finance/)
 
 #### Integration utilities: Rate and price feeds
@@ -202,7 +201,7 @@ Also, V2 upgrade introduced a `transferSharesFrom` to completely match ERC-20 se
 
 ### Fees
 
-Lido collects a percentage of the staking rewards as a protocol fee. The exact fee size is defined by the DAO and can be changed in the future via DAO voting. To collect the fee, the protocol mints new stETH token shares and assigns them to the fee recipients. Currently, the fee collected by Lido protocol is 10% of staking rewards with half of it going to the node operators and the other half going to the protocol treasury.
+Lido collects a percentage of the staking rewards as a protocol fee. The exact fee size is defined by the DAO and can be changed in the future via DAO voting. To collect the fee, the protocol mints new stETH token shares and assigns them to the fee recipients. For details on how protocol fees are distributed, see the [Staking Router fee distribution](/contracts/staking-router/#fee-distribution).
 
 Since the total amount of Lido pooled ether tends to increase, the combined value of all holders' shares denominated in stETH increases respectively. Thus, the rewards effectively spread between each token holder proportionally to their share in the protocol TVL. So Lido mints new shares to the fee recipient so that the total cost of the newly-minted shares exactly corresponds to the fee taken (calculated in basis points):
 
@@ -538,6 +537,6 @@ There exist a number of potential risks when staking using liquid staking protoc
   Validators risk staking penalties, with up to 100% of staked funds at risk if validators fail. To minimize this risk, Lido stakes across multiple professional and reputable node operators with heterogeneous setups, with additional mitigation in the form of self-coverage.
 
 ### stToken price risk
-Users risk an exchange price of stTokens which is lower than inherent value due to withdrawal restrictions on Lido, making arbitrage and risk-free market-making impossible. The Lido DAO is driven to mitigate the above risks to the extent possible. Despite this, they may still exist and, as such, it is our duty to communicate them.
+The market price of stTokens can fall below their underlying ether value. Holders can redeem stETH for ether at the protocol rate through the [withdrawal queue](#withdrawals-unsteth), but redemption is not instant: a request waits in the queue until finalization, and the wait grows when withdrawal demand is high. Arbitrage between the market and the queue therefore costs time and capital, and a discount can persist. The Lido DAO is driven to mitigate the above risks to the extent possible. Despite this, they may still exist and, as such, it is our duty to communicate them.
 
 You can find an extensive [Public Risk Disclosure](/prd) on a dedicated documentation page.

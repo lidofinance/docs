@@ -6,7 +6,7 @@ Hoodi is the primary operational and actively maintained Lido protocol testnet. 
 
 **Deployment Information:**
 
-- ⚓ Lido protocol version: [**`v4.0.1`**](https://github.com/lidofinance/core/releases/tag/v4.0.1)
+- ⚓ Lido protocol version: [**`v4.1.0`**](https://github.com/lidofinance/core/releases/tag/v4.1.0)
 - 🌐 Network: Ethereum Hoodi (Chain ID: `560048`)
 - ✅ Status: Active and maintained
 
@@ -60,8 +60,10 @@ Hoodi is the primary operational and actively maintained Lido protocol testnet. 
 
 ### 🔗 Consolidation Stack {#consolidation-stack}
 
-- Consolidation Migrator: [`0x747d357F5b6410B80Eb63406FaC5E2A91131B4f8`](https://hoodi.etherscan.io/address/0x747d357F5b6410B80Eb63406FaC5E2A91131B4f8) (proxy)
-- Consolidation Migrator: [`0x8BF11ead77fFe142AB27BE486Bc5aB22D9baF520`](https://hoodi.etherscan.io/address/0x8BF11ead77fFe142AB27BE486Bc5aB22D9baF520) (impl)
+- Consolidation Migrator (CMv1 → CMv2): [`0x747d357F5b6410B80Eb63406FaC5E2A91131B4f8`](https://hoodi.etherscan.io/address/0x747d357F5b6410B80Eb63406FaC5E2A91131B4f8) (proxy)
+- Consolidation Migrator (CMv1 → CMv2): [`0x8BF11ead77fFe142AB27BE486Bc5aB22D9baF520`](https://hoodi.etherscan.io/address/0x8BF11ead77fFe142AB27BE486Bc5aB22D9baF520) (impl)
+- Consolidation Migrator (CMv2 → CMv2): [`0xc8a7F4917cA03FDCD24a5E11A48Ab448318976e7`](https://hoodi.etherscan.io/address/0xc8a7F4917cA03FDCD24a5E11A48Ab448318976e7) (proxy)
+- Consolidation Migrator (CMv2 → CMv2): [`0x5D2DDD6817180c2135b4652503bD555c2d3Bb392`](https://hoodi.etherscan.io/address/0x5D2DDD6817180c2135b4652503bD555c2d3Bb392) (impl)
 - Consolidation Bus: [`0xe09fBcE63826468867eE66Eda491E444829E022A`](https://hoodi.etherscan.io/address/0xe09fBcE63826468867eE66Eda491E444829E022A) (proxy)
 - Consolidation Bus: [`0x2908c4B32548D8799fDc601C1a75E7d5C2FbC556`](https://hoodi.etherscan.io/address/0x2908c4B32548D8799fDc601C1a75E7d5C2FbC556) (impl)
 - Consolidation Gateway: [`0xC9991Bb865d025364BCbBd99f36e85889Fb68e69`](https://hoodi.etherscan.io/address/0xC9991Bb865d025364BCbBd99f36e85889Fb68e69)
@@ -152,7 +154,7 @@ Each pausable contract below is covered by the CircuitBreaker and has a designat
 | [CM v2 Module](https://hoodi.etherscan.io/address/0x87EB69Ae51317405FD285efD2326a4a11f6173b9) | [`0x84DffcfB232594975C608DE92544Ff239a24c9E9`](https://hoodi.etherscan.io/address/0x84DffcfB232594975C608DE92544Ff239a24c9E9) |
 | [CM v2 Accounting](https://hoodi.etherscan.io/address/0x7f7356D29aCd915F1934220956c3305808ceB235) | [`0x84DffcfB232594975C608DE92544Ff239a24c9E9`](https://hoodi.etherscan.io/address/0x84DffcfB232594975C608DE92544Ff239a24c9E9) |
 | [CM v2 FeeOracle](https://hoodi.etherscan.io/address/0x5D2F27000C80f6f7A03015Fd49dB7FEba3fBfa83) | [`0x84DffcfB232594975C608DE92544Ff239a24c9E9`](https://hoodi.etherscan.io/address/0x84DffcfB232594975C608DE92544Ff239a24c9E9) |
-| [CM v2 Verifier](https://hoodi.etherscan.io/address/0x209190Ebc2Be80367a15d05e626784Eb94d6A880) | [`0x84DffcfB232594975C608DE92544Ff239a24c9E9`](https://hoodi.etherscan.io/address/0x84DffcfB232594975C608DE92544Ff239a24c9E9) |
+| [CM v2 Verifier](https://hoodi.etherscan.io/address/0xd82f10880590dc6C67D1e84098357DBbc88058EA) | [`0x84DffcfB232594975C608DE92544Ff239a24c9E9`](https://hoodi.etherscan.io/address/0x84DffcfB232594975C608DE92544Ff239a24c9E9) |
 | [CM v2 Ejector](https://hoodi.etherscan.io/address/0xfDbde2B3554B69C84e0f8d7daB68D390Ff0f4394) | [`0x84DffcfB232594975C608DE92544Ff239a24c9E9`](https://hoodi.etherscan.io/address/0x84DffcfB232594975C608DE92544Ff239a24c9E9) |
 
 ## 📊 Data Bus {#data-bus}
@@ -245,7 +247,7 @@ Each pausable contract below is covered by the CircuitBreaker and has a designat
 - ExitPenalties: [`0x3A2a355a27478f4f043e4206b7e1301611642801`](https://hoodi.etherscan.io/address/0x3A2a355a27478f4f043e4206b7e1301611642801) (proxy)
 - ExitPenalties: [`0xa318a6bEBca9CD02aB3a298AA5ea8eB54746ae81`](https://hoodi.etherscan.io/address/0xa318a6bEBca9CD02aB3a298AA5ea8eB54746ae81) (impl)
 
-### 🛡️ Curated Module v2
+### 🛡️ Curated Module v2 {#curated-module-v2}
 
 - Entry Gates:
   - Professional Operator Gate: [`0xF1862d120831eBE31f7202378Ff3Ae63A5658ae3`](https://hoodi.etherscan.io/address/0xF1862d120831eBE31f7202378Ff3Ae63A5658ae3) (proxy)
@@ -257,7 +259,7 @@ Each pausable contract below is covered by the CircuitBreaker and has a designat
   - Intra-Operator DVT Cluster Plus Gate: [`0x28518be9894C20135F280a9539617783b08a04c7`](https://hoodi.etherscan.io/address/0x28518be9894C20135F280a9539617783b08a04c7) (proxy)
   - Gate: [`0xA8347dD3fe2f0c8d100B7e224E2B243dF99bA941`](https://hoodi.etherscan.io/address/0xA8347dD3fe2f0c8d100B7e224E2B243dF99bA941) (impl, shared)
 - CuratedModule: [`0x87EB69Ae51317405FD285efD2326a4a11f6173b9`](https://hoodi.etherscan.io/address/0x87EB69Ae51317405FD285efD2326a4a11f6173b9) (proxy)
-- CuratedModule: [`0xf01b6b3E27fD3A4c063E391A0714c770d9422CE8`](https://hoodi.etherscan.io/address/0xf01b6b3E27fD3A4c063E391A0714c770d9422CE8) (impl)
+- CuratedModule: [`0x0d7cBAf91cc6cbfB72ea70ec09c04855A06ac7Ee`](https://hoodi.etherscan.io/address/0x0d7cBAf91cc6cbfB72ea70ec09c04855A06ac7Ee) (impl)
 - Accounting: [`0x7f7356D29aCd915F1934220956c3305808ceB235`](https://hoodi.etherscan.io/address/0x7f7356D29aCd915F1934220956c3305808ceB235) (proxy)
 - Accounting: [`0x665eA8EFf296f67C59eda4F4130ba12De49c1cc3`](https://hoodi.etherscan.io/address/0x665eA8EFf296f67C59eda4F4130ba12De49c1cc3) (impl)
 - ParametersRegistry: [`0xefb8e4091A75C4828826bf64595F392f87A07b37`](https://hoodi.etherscan.io/address/0xefb8e4091A75C4828826bf64595F392f87A07b37) (proxy)
@@ -266,7 +268,7 @@ Each pausable contract below is covered by the CircuitBreaker and has a designat
 - MetaRegistry: [`0x55C22866805080b12A9876e9892180f1F66a5d6B`](https://hoodi.etherscan.io/address/0x55C22866805080b12A9876e9892180f1F66a5d6B) (impl)
 - FeeDistributor: [`0x0ced6de191E2A15f7BBAf9E32307626C9f6BD0Cd`](https://hoodi.etherscan.io/address/0x0ced6de191E2A15f7BBAf9E32307626C9f6BD0Cd) (proxy)
 - FeeDistributor: [`0x505113E2842726FF721634970EFE3f46dD239019`](https://hoodi.etherscan.io/address/0x505113E2842726FF721634970EFE3f46dD239019) (impl)
-- Verifier: [`0x209190Ebc2Be80367a15d05e626784Eb94d6A880`](https://hoodi.etherscan.io/address/0x209190Ebc2Be80367a15d05e626784Eb94d6A880)
+- CuratedVerifier: [`0xd82f10880590dc6C67D1e84098357DBbc88058EA`](https://hoodi.etherscan.io/address/0xd82f10880590dc6C67D1e84098357DBbc88058EA)
 - FeeOracle:
   - FeeOracle: [`0x5D2F27000C80f6f7A03015Fd49dB7FEba3fBfa83`](https://hoodi.etherscan.io/address/0x5D2F27000C80f6f7A03015Fd49dB7FEba3fBfa83) (proxy)
   - FeeOracle: [`0x5AE7D76050f57D3c42931B3c845ec09b42c3370d`](https://hoodi.etherscan.io/address/0x5AE7D76050f57D3c42931B3c845ec09b42c3370d) (impl)
@@ -281,7 +283,7 @@ Each pausable contract below is covered by the CircuitBreaker and has a designat
 - External libraries:
   - AssetRecovererLib: [`0x37aDa408AE3c3992953688e2CCb9eE7a3dfdA902`](https://hoodi.etherscan.io/address/0x37aDa408AE3c3992953688e2CCb9eE7a3dfdA902)
   - BondCurvesLib: [`0xC4511d09639e5E174506083443da230D39196323`](https://hoodi.etherscan.io/address/0xC4511d09639e5E174506083443da230D39196323)
-  - CuratedDepositAllocator: [`0xa4fCD4dDa0e4a847142E3592C97c77d8B9B3Cf5F`](https://hoodi.etherscan.io/address/0xa4fCD4dDa0e4a847142E3592C97c77d8B9B3Cf5F)
+  - CuratedDepositAllocator: [`0x691e8BA3DBf3E2E33a8C5641B15d4d24F3837F37`](https://hoodi.etherscan.io/address/0x691e8BA3DBf3E2E33a8C5641B15d4d24F3837F37)
   - GeneralPenaltyLib: [`0xF05545ED71c60bBba6E73B6B70B15D4f5F22C0f4`](https://hoodi.etherscan.io/address/0xF05545ED71c60bBba6E73B6B70B15D4f5F22C0f4)
   - NOAddresses: [`0x9D9c8799189c797f6e2dA74F71aDF84492adA7D3`](https://hoodi.etherscan.io/address/0x9D9c8799189c797f6e2dA74F71aDF84492adA7D3)
   - NodeOperatorOps: [`0xDD42EE5D54A1822021782F3F455bb99fBC19499A`](https://hoodi.etherscan.io/address/0xDD42EE5D54A1822021782F3F455bb99fBC19499A)

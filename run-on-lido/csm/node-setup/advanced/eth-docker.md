@@ -10,7 +10,7 @@ import TabItem from '@theme/TabItem';
 ## Full Node Setup
 
 ### Video Guide
-<iframe width="800" height="450" src="https://www.youtube.com/embed/PQ5qLfbBeTI" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
+<iframe style={{width: '100%', height: 'auto', aspectRatio: '16 / 9'}} src="https://www.youtube.com/embed/PQ5qLfbBeTI" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
 
 
 :::warning
@@ -62,6 +62,10 @@ ethd config
 3. Use default **Checkpoint Sync URL**, **yes** for MEV Boost, **select all** relays (Learn more about CSM relay requirements [here](/run-on-lido/csm/troubleshooting/mev-install#eth-docker)), **yes** for Grafana dashboards, and set optional graffiti
 4. **\[For Testnet only]** **yes** to generate validator keys: set quantity, password, save mnemonic, verify fee recipient on [CSM Operator Portal](https://operatorportal.lido.fi/modules/community-staking-module)
 5. **\[For Mainnet]** **no** to generate keys here (use secure workflow in [Key Generation for Mainnet guide](/run-on-lido/csm/generating-validator-keys/key-generation-for-mainnet/))
+
+:::note
+When generating keys, Eth Docker asks whether you want a **distributing** validator (Type 1, `0x01`) or an **accumulating** one (Type 2, `0x02`). Choose accumulating for 0x02 CSM, or distributing for 0x01 CSM. See [Key Generation for Testnet](/run-on-lido/csm/generating-validator-keys/key-generation-for-testnet).
+:::
 
 ## Address Tabs
 

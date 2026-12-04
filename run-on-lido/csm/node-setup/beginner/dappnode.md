@@ -9,7 +9,7 @@ Machines purchased from the [Dappnode store](https://dappnode.com/) are plug-and
 :::
 
 ### Video Guide
-<iframe width="800" height="450" src="https://www.youtube.com/embed/n31bSAn2IuM?si=RoLjNML8JArVVtGz" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
+<iframe style={{width: '100%', height: 'auto', aspectRatio: '16 / 9'}} src="https://www.youtube.com/embed/n31bSAn2IuM?si=RoLjNML8JArVVtGz" title="YouTube video player" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
 
 You can also follow complete playlists for:  
 - [Mainnet Playlist](https://youtube.com/playlist?list=PLS0yTNR46xvGJP1H09iRFxKK09vrNTqBp&si=wx75jG1VC6s_nLFM)  
@@ -44,17 +44,11 @@ Scroll down, click **Apply changes**, and wait for the chain to sync.
 
 ![Installation progress](/img/csm-guide/dappnode-2.png)
 
-### Installing the Lido CSM package
+### Uploading validator keys and managing your operator
 
-1. Go to **DAppStore** (`http://my.dappnode/installer/dnp`), find **Lido CSM** (Mainnet/Hoodi), and click **GET**.  
-2. Once installed, open the **Lido CSM** package under **Packages**.
+Import your validator keystores into the validator client from the **Stakers** tab in the Dappnode UI. See the [key generation guides](/run-on-lido/csm/generating-validator-keys/) for the exact steps for your network.
 
-![Lido CSM package UI](/img/csm-guide/dappnode-3.png)
-
-This gives you the local CSM widget plus extra features:
-- Upload keystores & deposit data.  
-- Monitor client status on Dashboard.  
-- Configure Telegram alerts in Notifications.
+Then use the CSM widget on [Mainnet](https://csm.lido.fi/) or [Hoodi](https://csm.testnet.fi/) to upload your keys to CSM, manage your bond, rewards, and roles.
 
 ### Keep your clients up to date
 To keep your clients and other packages up to date for network upgrades, security releases or minor improvements please follow [this guide](/run-on-lido/csm/updates-and-maintenance/client-updates).

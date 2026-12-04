@@ -4,11 +4,19 @@
 Lido APIs are strictly for read-only access
 :::
 
+:::warning
+In rare cases, for example during maintenance or in emergency situations, these APIs may be temporarily unavailable. We recommend caching API responses in your app so that it keeps working during such periods.
+:::
+
 Here you can find various Lido APIs which you can integrate in your app or website:
 
 ## Lido APR
 
 API provides Ethereum and Lido staking APR, which include:
+
+:::tip
+APR values change once a day, after the daily oracle report. The report usually arrives shortly after 12:00 UTC. We recommend caching the response and refreshing it about once an hour.
+:::
 
 ### Simple Moving Average Lido APR for 7 last days:
 
@@ -28,7 +36,7 @@ https://eth-api-hoodi.testnet.fi/v1/protocol/steth/apr/sma
 
 ### Last Lido APR for stETH
 
-The latest staking APR value. For legacy deployments, APR values were collected by periodically fetching oracle report events. For Lido V2+ the value is calculated based on [rebase events](https://github.com/lidofinance/core/blob/v4.0.0/contracts/0.4.24/Lido.sol#L210-L218) using the following algorithm:
+The latest staking APR value. For legacy deployments, APR values were collected by periodically fetching oracle report events. For Lido V2+ the value is calculated based on [rebase events](https://github.com/lidofinance/core/blob/v4.1.0/contracts/0.4.24/Lido.sol#L210-L218) using the following algorithm:
 
 ```solidity
 // Emits when token rebased (total supply and/or total shares were changed)
