@@ -64,7 +64,7 @@ CSM v3 includes an optional built-in rewards splitter. It lets a Node Operator r
 
 ![Configure rewards splitter](/img/csm-guide/bond-3.png)
 
-1. Open the CSM Widget settings on [Mainnet](https://csm.lido.fi/settings/splits) or [Hoodi](https://csm.testnet.fi/settings/splits).
+1. Connect the Rewards Address, or the Manager Address if your Node Operator uses [Extended mode](/run-on-lido/csm/lido-csm-widget/operator-roles#extended-mode), and open the CSM Widget settings on [Mainnet](https://csm.lido.fi/settings/splits) or [Hoodi](https://csm.testnet.fi/settings/splits).
 2. Select **Rewards splitter** and choose **Set up splits**.
 3. Add each recipient address and its percentage. The combined recipient share cannot exceed 100%.
 4. Review the remaining share assigned to the Node Operator's bond, then confirm the transaction.
@@ -77,5 +77,5 @@ Review every recipient address and percentage carefully before confirming. If yo
 
 | Category                                                                                          | Navigation                                     |
 | ------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
-| [Bond & Rewards](https://operatorportal.lido.fi/modules/community-staking-module#block-88e6d7eca6364a758541dc1ee66a278f) | CSM Operator Portal: "Economics" section      |
-| [Penalties](/run-on-lido/csm/penalties) | Penalty and charge types, amounts per operator profile, and what to do |
+| [Bond & Rewards](/run-on-lido/csm/context-and-background#operator-profiles-and-economics) | Bond, Node Operator reward, and DAO fee per operator type |
+| [Penalties](/run-on-lido/csm/penalties) | Penalty and charge types, amounts per operator type, and what to do |

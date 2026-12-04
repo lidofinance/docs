@@ -27,7 +27,7 @@ Before creating a cluster:
 7. Each operator also needs a **full Ethereum node** and **MEV-Boost** configured with Lido-vetted relays. Please refer to [Node Setup](/run-on-lido/csm/node-setup/) to learn how.
 
 :::tip
-Verified DVT clusters of independent community stakers can apply for the **IDVTC** operator type, which has more favorable bond and reward parameters than Default. See [Operator profiles and economics](/run-on-lido/csm/context-and-background#operator-profiles-and-economics) and [apply here](https://csm.lido.fi/type/idvtc-apply).
+Clusters of four independent operators who each have an approved ICS application or are already ICS operators can apply for the **IDVTC** operator type, which has more favorable bond and capital efficiency than Default. See [Operator types and economics](/run-on-lido/csm/context-and-background#operator-profiles-and-economics) and [apply here](https://csm.lido.fi/type/idvtc-apply).
 :::
 
 ## 1. Preparing Your Environment
@@ -105,7 +105,7 @@ MEV-Boost is **required** for all CSM operators.
 BUILDER_API_ENABLED=true # This is usually at the top of the .env file
 MEVBOOST_RELAYS=<vetted Lido relay URLs> # This is in the MEV-Boost section
 ```
-2. Use only [Lido-vetted relays](https://enchanted-direction-844.notion.site/6d369eb33f664487800b0dedfe32171e)
+2. Use only relays that meet the [Lido relay requirements](/run-on-lido/csm/node-setup/mev-boost#relays).
 3. All operators must use the same relay set.
 
 ## 7. Start the Node
@@ -145,4 +145,4 @@ docker exec -it charon-distributed-validator-node-charon-1 /bin/sh -c 'charon ex
 
 Once a validator has broadcasted an exit message, it must continue to validate for at least 27 hours or longer. Do not shut off your distributed validator nodes until your validator is fully exited.
 
-Note that this is a Consensus Layer requirement and is separate from CSM's own deadline. If the protocol requested the exit, you must initiate it within the allowed exit delay for your operator profile, or an exit delay charge is applied to your bond. See [Penalties](/run-on-lido/csm/penalties#parameters-by-operator-profile).
+Note that this is a Consensus Layer requirement and is separate from CSM's own deadline. If the protocol requested the exit, you must initiate it within the allowed exit delay for your operator type, or an exit delay charge is applied to your bond. See [Penalties](/run-on-lido/csm/penalties#parameters-by-operator-profile).
