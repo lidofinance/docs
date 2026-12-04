@@ -39,10 +39,13 @@ it goes into the report as a step for the developer, paired with the command tha
 - **`npm run format`** → `prettier --write docs/`, undone with `git checkout -- docs/`. Use
   `npx prettier --check docs/` instead. It is **already red** on dozens of content files, so it is
   only ever a diff against the baseline, never a pass/fail.
-- **`npm run fetch-external`, `fetch-audits`, `fetch-lips`, `fetch-msig-quorums`** → rewrite
+- **`npm run fetch`, `fetch-audits`, `fetch-lips`, `fetch-msig-quorums`** → rewrite
   `docs/security/audits.md`, `docs/lips.md` and multisig tables from external sources, undone with
-  `git checkout -- docs/`. There is no reason to run them during triage: they use Node builtins only
-  (`fs`, `path`, `https`, `child_process`) and pull in no dependency an advisory could land on.
+  `git checkout -- docs/ earn/ run-on-lido/`. There is no reason to run them during triage, but they are not
+  dependency-free: `scripts/fetch-lips.js` parses upstream LIP frontmatter with `gray-matter`, which
+  brings its own `js-yaml` 3.x. An advisory on either is reachable from a maintainer's shell on
+  third-party input, so do not dismiss it as unused. Check what the scripts load with
+  `grep -h "require(" scripts/*.js scripts/lib/*.js`.
 
 ---
 

@@ -93,4 +93,5 @@ test('documents the aggregate fetch command', () => {
   assert.match(readme, /public chain RPC endpoints/)
   assert.match(readme, /npm run fetch-msig-quorums/)
   assert.doesNotMatch(readme, /npm run fetch-external\b/)
+  assert.doesNotMatch(readme, /npm run deploy\b/)
 })
