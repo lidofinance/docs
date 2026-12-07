@@ -1105,8 +1105,8 @@ A Committee without multisig.
 
 | Name | Address | Verification | Public verification |
 | --- | --- | --- | --- |
-| tamtamchik | 0x9777af8c6727d57f74f7d381ad47eb4a65f042ff | https://etherscan.io/verifySig/344020 | https://research.lido.fi/t/lido-automation-owner-multisig-scope-and-signers/12250/2 |
-| TheDZhon | 0x59f8d74fe49d5ebeac069e3baf07eb4b614bd5a7 | https://etherscan.io/verifySig/344175 | https://research.lido.fi/t/lido-automation-owner-multisig-scope-and-signers/12250/6 |
-| folkyatina | 0xe26a7d308853b5efe3c9b668e73946d6c9b3cb14 | https://etherscan.io/verifySig/344124 | https://research.lido.fi/t/lido-automation-owner-multisig-scope-and-signers/12250/5 |
-| katamarinaki | 0x59d5b4b00885fdafe27ff904ea85e72795e91e31 | https://etherscan.io/verifySig/344022 | https://research.lido.fi/t/lido-automation-owner-multisig-scope-and-signers/12250/3 |
-| arwer13 | 0xadaa2f1db51c32ce96d332bd113fe1002c51939a | https://etherscan.io/verifySig/344321 | https://research.lido.fi/t/lido-automation-owner-multisig-scope-and-signers/12250/4 |
+| tamtamchik | 0x9777af8c6727d57f74f7d381ad47eb4a65f042ff | https://etherscan.io/verifySig/344020 | https://x.com/tamtamchik/status/2127747000829706665 |
+| TheDZhon | 0x59f8d74fe49d5ebeac069e3baf07eb4b614bd5a7 | https://etherscan.io/verifySig/344175 | https://x.com/e330acid/status/2128791968662925483 |
+| folkyatina | 0xe26a7d308853b5efe3c9b668e73946d6c9b3cb14 | https://etherscan.io/verifySig/344124 | https://x.com/folkyatina/status/2128526332883775732 |
+| katamarinaki | 0x59d5b4b00885fdafe27ff904ea85e72795e91e31 | https://etherscan.io/verifySig/344022 | https://x.com/PolyGrimbo/status/2127749031178744084 |
+| arwer13 | 0xadaa2f1db51c32ce96d332bd113fe1002c51939a | https://etherscan.io/verifySig/344321 | https://x.com/arwer13/status/2128491625508647155 |
