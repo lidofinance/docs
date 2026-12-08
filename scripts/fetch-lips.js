@@ -6,7 +6,7 @@ const matter = require('gray-matter')
 
 const { createLimiter } = require('./lib/async')
 const { fetchJson, fetchText } = require('./lib/http')
-const { parseMarkdownTable } = require('./lib/markdown')
+const { escapeMdxText, parseMarkdownTable, withMarkdownFormat } = require('./lib/markdown')
 const { printCounts } = require('./lib/output')
 const { runTask } = require('./lib/tasks')
 
@@ -73,17 +73,34 @@ function parseLipNumber(rawValue) {
 }
 
 function normalizeStatus(rawStatus = '') {
-  return STATUS_MAP[String(rawStatus).trim().toLowerCase()] || 'WIP'
+  return STATUS_MAP[String(rawStatus).trim().toLowerCase()] || null
 }
 
 function escapeTableCell(value = '') {
-  return String(value).replace(/\|/g, '&#124;').replace(/\r?\n/g, ' ')
+  return escapeMdxText(value).replace(/\|/g, '&#124;').replace(/\r?\n/g, ' ')
+}
+
+function toHttpUrl(value) {
+  let url
+  try {
+    url = new URL(value)
+  } catch {
+    return null
+  }
+  if (url.protocol !== 'http:' && url.protocol !== 'https:') return null
+
+  return value.replace(/[(){}<>|]/g, (character) => '%' + character.charCodeAt(0).toString(16).toUpperCase())
 }
 
 function renderDiscussionLinks(value) {
   if (!value || /^(none|null)$/i.test(value)) return 'None'
 
-  const urls = value.split(/[,\s]+/).filter(Boolean)
+  const urls = String(value)
+    .split(/[,\s]+/)
+    .map(toHttpUrl)
+    .filter(Boolean)
+  if (urls.length === 0) return 'None'
+
   return urls
     .map((url, index) => {
       const suffix = urls.length > 1 ? ` ${index + 1}` : ''
@@ -116,9 +133,15 @@ function parseLip(fileName, markdown) {
   const number = parseLipNumber(metadata.lip)
   if (number === null) return null
 
+  let status = normalizeStatus(metadata.status)
+  if (status === null) {
+    console.warn(`⚠️  unknown status ${JSON.stringify(metadata.status ?? '')}, listing under WIP:`, fileName)
+    status = 'WIP'
+  }
+
   return {
     number,
-    status: normalizeStatus(metadata.status),
+    status,
     title: metadata.title || '',
     author: metadata.author || '',
     discussion: metadata['discussions-to'] || metadata.discussion || '',
@@ -169,7 +192,7 @@ async function run() {
 
   const { content, counts } = buildLipDocument(lips)
   fs.mkdirSync(path.dirname(OUTPUT_PATH), { recursive: true })
-  fs.writeFileSync(OUTPUT_PATH, content, 'utf8')
+  fs.writeFileSync(OUTPUT_PATH, withMarkdownFormat(content), 'utf8')
 
   printCounts(counts)
   console.log('\n👌 Lido improvement proposals fetched and summary written →', OUTPUT_PATH)

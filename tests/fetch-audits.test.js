@@ -227,3 +227,11 @@ test('fails when the separately maintained audit section is missing', () => {
 
   assert.throws(() => sortAuditsAndCount(input), /required audit section not found: ## Lido Earn/)
 })
+
+test('escapes MDX-significant characters outside code', () => {
+  const input = 'A <script>x</script> and {1+1} and `<kept {in} code>`.\n\n```html\n<iframe src="x"></iframe>\n```\n'
+  const expected =
+    'A &lt;script>x&lt;/script> and &#123;1+1&#125; and `<kept {in} code>`.\n\n```html\n<iframe src="x"></iframe>\n```\n'
+
+  assert.equal(preprocessMarkdown(input), expected)
+})
