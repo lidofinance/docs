@@ -97,11 +97,11 @@ Cyfrin verified the deployment of the market contracts (see [Audits](../audits#d
 
 The market activation motions appoint the market steward and register the Circuit Breaker pauser. The owners and signing thresholds set on-chain follow the [Lido Lend Final Proposal](https://research.lido.fi/t/unveiling-lido-lend-security-first-lending/11987/62).
 
-| Role                                                                                               | Address                                                                                                                 | Signing threshold |
-| -------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| Lend Operational Committee Safe (Easy Track trusted caller)                                        | [`0x4f29aA4c299e17176b48c41D67ee97aE673d29bC`](https://etherscan.io/address/0x4f29aA4c299e17176b48c41D67ee97aE673d29bC) | 5 of 7            |
-| Lend Risk Steward Committee Safe (market steward appointed by the activation motions)              | [`0x1011E8a0668da8bbED925cB5A6DA5aa128C2BB5E`](https://etherscan.io/address/0x1011E8a0668da8bbED925cB5A6DA5aa128C2BB5E) | 3 of 7            |
-| Lend Emergency Brakes Committee Safe (Circuit Breaker pauser registered by the activation motions) | [`0x604B13eD638663AA0C1eEF0c3482e51f228BA2E1`](https://etherscan.io/address/0x604B13eD638663AA0C1eEF0c3482e51f228BA2E1) | 3 of 6            |
+| Role                                                                                               | Address                                                                                                                                    | Signing threshold |
+| -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | ----------------- |
+| Lend Operational Committee Safe (Easy Track trusted caller)                                        | [`0x4f29aA4c299e17176b48c41D67ee97aE673d29bC`](https://app.safe.global/settings/setup?safe=eth:0x4f29aA4c299e17176b48c41D67ee97aE673d29bC) | 5 of 7            |
+| Lend Risk Steward Committee Safe (market steward appointed by the activation motions)              | [`0x1011E8a0668da8bbED925cB5A6DA5aa128C2BB5E`](https://app.safe.global/settings/setup?safe=eth:0x1011E8a0668da8bbED925cB5A6DA5aa128C2BB5E) | 3 of 7            |
+| Lend Emergency Brakes Committee Safe (Circuit Breaker pauser registered by the activation motions) | [`0x604B13eD638663AA0C1eEF0c3482e51f228BA2E1`](https://app.safe.global/settings/setup?safe=eth:0x604B13eD638663AA0C1eEF0c3482e51f228BA2E1) | 3 of 6            |
 
 See [Committees](../committees) for the role of each committee.
 

@@ -37,11 +37,11 @@ For existing Lido Protocol contract addresses shared with Lido Lend, see the [ma
 
 The Hoodi deployment has one Guardian registry, `hoodi-shared`, with a quorum of `1`.
 
-| Contract                                          | Address                                                                                                                       |
-| ------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| `GuardianSignals` registry `hoodi-shared` (proxy) | [`0xF46eB3bf7783825B0ffb5f532C148A261Ec518a9`](https://hoodi.etherscan.io/address/0xF46eB3bf7783825B0ffb5f532C148A261Ec518a9) |
-| Guardian                                          | [`0xe9bFDBB915b734D10aA53B3838371F67a7704102`](https://hoodi.etherscan.io/address/0xe9bFDBB915b734D10aA53B3838371F67a7704102) |
-| Guardian                                          | [`0xA6b2dbCCE7895347A62b4409d29bA7ce29A74655`](https://hoodi.etherscan.io/address/0xA6b2dbCCE7895347A62b4409d29bA7ce29A74655) |
+| Contract                                          | Address                                                                                                                                |
+| ------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `GuardianSignals` registry `hoodi-shared` (proxy) | [`0xF46eB3bf7783825B0ffb5f532C148A261Ec518a9`](https://hoodi.etherscan.io/address/0xF46eB3bf7783825B0ffb5f532C148A261Ec518a9)          |
+| Guardian (EOA)                                    | [`0xe9bFDBB915b734D10aA53B3838371F67a7704102`](https://hoodi.etherscan.io/address/0xe9bFDBB915b734D10aA53B3838371F67a7704102)          |
+| Guardian (Safe)                                   | [`0xA6b2dbCCE7895347A62b4409d29bA7ce29A74655`](https://app.safe.protofire.io/home?safe=hoe:0xA6b2dbCCE7895347A62b4409d29bA7ce29A74655) |
 
 ## Bundler and adapters
 
@@ -130,11 +130,11 @@ The Exit Books and their Easy Track factory `LidoLendExitBookActions` are deploy
 
 These test multisigs are configured for the committee roles on Hoodi only. The market activation motions appoint the market steward and register the Circuit Breaker pauser.
 
-| Role                                                                                  | Address                                                                                                                       |
-| ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Lend Risk Steward Committee Safe (market steward appointed by the activation motions) | [`0xe65b86bB03Bd1B11BF39C6d87060c7A52236988D`](https://hoodi.etherscan.io/address/0xe65b86bB03Bd1B11BF39C6d87060c7A52236988D) |
-| Circuit Breaker pauser committee Safe (registered by the activation motions)          | [`0x8223d372898CA8f185F24b5EDA373FDaea16B1c6`](https://hoodi.etherscan.io/address/0x8223d372898CA8f185F24b5EDA373FDaea16B1c6) |
-| Easy Track trusted caller Safe (Lend Operational Committee motions)                   | [`0x4D8448CF02B84b6D3555e3667b3Ad259C75d8102`](https://hoodi.etherscan.io/address/0x4D8448CF02B84b6D3555e3667b3Ad259C75d8102) |
+| Role                                                                                  | Address                                                                                                                                |
+| ------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Lend Risk Steward Committee Safe (market steward appointed by the activation motions) | [`0xe65b86bB03Bd1B11BF39C6d87060c7A52236988D`](https://app.safe.protofire.io/home?safe=hoe:0xe65b86bB03Bd1B11BF39C6d87060c7A52236988D) |
+| Circuit Breaker pauser committee Safe (registered by the activation motions)          | [`0x8223d372898CA8f185F24b5EDA373FDaea16B1c6`](https://app.safe.protofire.io/home?safe=hoe:0x8223d372898CA8f185F24b5EDA373FDaea16B1c6) |
+| Easy Track trusted caller Safe (Lend Operational Committee motions)                   | [`0x4D8448CF02B84b6D3555e3667b3Ad259C75d8102`](https://app.safe.protofire.io/home?safe=hoe:0x4D8448CF02B84b6D3555e3667b3Ad259C75d8102) |
 
 ## External tokens
 
