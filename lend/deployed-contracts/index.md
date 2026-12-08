@@ -78,22 +78,20 @@ The factories, except `LidoLendExitBookActions`, are registered in Easy Track. `
 
 ## WETH / wstETH market
 
-:::info[Not activated]
-The market contracts are deployed. The market is created when the Lend Operational Committee's activation motion is enacted. Cyfrin verified the deployment of the market contracts (see [Audits](../audits#deployment-verification)). The market parameters are on the [WETH / wstETH market](../markets/weth-wsteth) page.
-:::
+Cyfrin verified the deployment of the market contracts (see [Audits](../audits#deployment-verification)). The market parameters are on the [WETH / wstETH market](../markets/weth-wsteth) page.
 
-| Contract                                    | Address                                                                                                                                                                                                                |
-| ------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Market ID                                   | `0xe4af8961b4e5a779b85d8c461be1007e4b78a7933976e0a5f23121682020de29` \[[proposed](https://research.lido.fi/t/unveiling-lido-lend-security-first-lending/11987/78)\]                                                    |
-| `LidoLendMarketController` (proxy)          | [`0xCF1B266d320CA9c0d4e13eF2C46465962F040e88`](https://etherscan.io/address/0xCF1B266d320CA9c0d4e13eF2C46465962F040e88) \[[proposed](https://research.lido.fi/t/unveiling-lido-lend-security-first-lending/11987/78)\] |
-| `LidoLendMarketController` (implementation) | [`0x69136Ab2be05194C0b2773f6E2Cb944bCeb1D6b8`](https://etherscan.io/address/0x69136Ab2be05194C0b2773f6E2Cb944bCeb1D6b8)                                                                                                |
-| `LidoLendERC4626` (proxy)                   | [`0xd8765FA896be3D30A49B9a7d95453E34E2c7A056`](https://etherscan.io/address/0xd8765FA896be3D30A49B9a7d95453E34E2c7A056) \[[proposed](https://research.lido.fi/t/unveiling-lido-lend-security-first-lending/11987/78)\] |
-| `LidoLendERC4626` (implementation)          | [`0x8549736900BF3e643D7660E6DfDd09B0FBa2E286`](https://etherscan.io/address/0x8549736900BF3e643D7660E6DfDd09B0FBa2E286)                                                                                                |
-| `GuardianSignals` (proxy)                   | [`0xc8a8CBBF4c55980F85332fD8470DF0fC52d690aC`](https://etherscan.io/address/0xc8a8CBBF4c55980F85332fD8470DF0fC52d690aC) \[[proposed](https://research.lido.fi/t/unveiling-lido-lend-security-first-lending/11987/78)\] |
-| `GuardianSignals` (implementation)          | [`0x66aFC8Bb3aB2f01127fDdEb05425bAD77923091f`](https://etherscan.io/address/0x66aFC8Bb3aB2f01127fDdEb05425bAD77923091f)                                                                                                |
-| `WstEthRateOracle` (proxy)                  | [`0x20a078F9940dC05C46De4153D1bCbd54D2b5b151`](https://etherscan.io/address/0x20a078F9940dC05C46De4153D1bCbd54D2b5b151) \[[proposed](https://research.lido.fi/t/unveiling-lido-lend-security-first-lending/11987/78)\] |
-| `WstEthRateOracle` (implementation)         | [`0xEA67847D37069bF385983c6f58e59dD6011A59a0`](https://etherscan.io/address/0xEA67847D37069bF385983c6f58e59dD6011A59a0) \[[proposed](https://research.lido.fi/t/unveiling-lido-lend-security-first-lending/11987/78)\] |
-| `AdaptiveCurveConfig`                       | [`0x6076f89f5Cd68c526C73eA1F730d9ce8f05301a6`](https://etherscan.io/address/0x6076f89f5Cd68c526C73eA1F730d9ce8f05301a6) \[[proposed](https://research.lido.fi/t/unveiling-lido-lend-security-first-lending/11987/78)\] |
+| Contract                                    | Address                                                                                                                 |
+| ------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Market ID                                   | `0xe4af8961b4e5a779b85d8c461be1007e4b78a7933976e0a5f23121682020de29`                                                    |
+| `LidoLendMarketController` (proxy)          | [`0xCF1B266d320CA9c0d4e13eF2C46465962F040e88`](https://etherscan.io/address/0xCF1B266d320CA9c0d4e13eF2C46465962F040e88) |
+| `LidoLendMarketController` (implementation) | [`0x69136Ab2be05194C0b2773f6E2Cb944bCeb1D6b8`](https://etherscan.io/address/0x69136Ab2be05194C0b2773f6E2Cb944bCeb1D6b8) |
+| `LidoLendERC4626` (proxy)                   | [`0xd8765FA896be3D30A49B9a7d95453E34E2c7A056`](https://etherscan.io/address/0xd8765FA896be3D30A49B9a7d95453E34E2c7A056) |
+| `LidoLendERC4626` (implementation)          | [`0x8549736900BF3e643D7660E6DfDd09B0FBa2E286`](https://etherscan.io/address/0x8549736900BF3e643D7660E6DfDd09B0FBa2E286) |
+| `GuardianSignals` (proxy)                   | [`0xc8a8CBBF4c55980F85332fD8470DF0fC52d690aC`](https://etherscan.io/address/0xc8a8CBBF4c55980F85332fD8470DF0fC52d690aC) |
+| `GuardianSignals` (implementation)          | [`0x66aFC8Bb3aB2f01127fDdEb05425bAD77923091f`](https://etherscan.io/address/0x66aFC8Bb3aB2f01127fDdEb05425bAD77923091f) |
+| `WstEthRateOracle` (proxy)                  | [`0x20a078F9940dC05C46De4153D1bCbd54D2b5b151`](https://etherscan.io/address/0x20a078F9940dC05C46De4153D1bCbd54D2b5b151) |
+| `WstEthRateOracle` (implementation)         | [`0xEA67847D37069bF385983c6f58e59dD6011A59a0`](https://etherscan.io/address/0xEA67847D37069bF385983c6f58e59dD6011A59a0) |
+| `AdaptiveCurveConfig`                       | [`0x6076f89f5Cd68c526C73eA1F730d9ce8f05301a6`](https://etherscan.io/address/0x6076f89f5Cd68c526C73eA1F730d9ce8f05301a6) |
 
 ## Committees and multisigs
 

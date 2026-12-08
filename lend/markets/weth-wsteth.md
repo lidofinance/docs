@@ -8,10 +8,6 @@ description: Parameters of the Lido Lend WETH / wstETH market on Ethereum mainne
 
 In this market, lenders supply WETH and borrowers borrow WETH against wstETH on Ethereum mainnet. This page lists the market's parameters and who can change each of them. The reasons behind the values are in the [WETH / wstETH market parameters](https://research.lido.fi/t/unveiling-lido-lend-security-first-lending/11987/78) post on the Lido Research Forum.
 
-:::info[Not activated]
-The market contracts are deployed with the values on this page. The market is created when the Lend Operational Committee's activation motion is enacted. The motion also enables settlement and sets the market fee.
-:::
-
 ## Market
 
 | Parameter              | Value                                                                                                                          |
