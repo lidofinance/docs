@@ -37,6 +37,8 @@ description: Deployment addresses for Lido Earn vaults and their supporting cont
 | Timelock Controller        | [`0x363Ba8843d06BA5968f55C26aB055162eDd62189`](https://etherscan.io/address/0x363Ba8843d06BA5968f55C26aB055162eDd62189) |
 | OracleSubmitter            | [`0xFbD83f7C531D35D99392a5A20bb5F1e75E97076e`](https://etherscan.io/address/0xFbD83f7C531D35D99392a5A20bb5F1e75E97076e) |
 
+The GG queues are deployed, but the vault has not connected them, so earnETH takes no GG deposits.
+
 ### earnUSD
 
 | Contract                | Address                                                                                                                 |
