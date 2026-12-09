@@ -187,7 +187,7 @@ description: Deployment addresses for Lido Earn vaults and their supporting cont
 
 ### earnUSDe – Base
 
-Deployed, not in operation.
+No deposit or withdrawal queues are configured on this network.
 
 | Contract            | Address                                                                                                                 |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------- |
@@ -203,7 +203,7 @@ Deployed, not in operation.
 
 ### earnUSDe – Arbitrum
 
-Deployed, not in operation.
+No deposit or withdrawal queues are configured on this network.
 
 | Contract            | Address                                                                                                                |
 | ------------------- | ---------------------------------------------------------------------------------------------------------------------- |
@@ -219,7 +219,7 @@ Deployed, not in operation.
 
 ### earnUSDe – Arc
 
-Deployed, not in operation.
+No deposit or withdrawal queues are configured on this network.
 
 | Contract            | Address                                                                                                                    |
 | ------------------- | -------------------------------------------------------------------------------------------------------------------------- |
