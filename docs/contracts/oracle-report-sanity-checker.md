@@ -74,6 +74,10 @@ struct LimitsList {
 - **`consolidationEthAmountPerDayLimit` ∈ [0, type(uint32).max]** — the max possible _**consolidated**_ ETH amount
   that might be reported per single day, denominated in whole ETH. Extends the per-module validators balance increase
   budget and the exited ETH amount per day limit to account for validator consolidations.
+  On Ethereum mainnet the limit is 93,375 ETH per day: the Consensus Layer consolidation churn at 44M ETH of total
+  active stake, (floor(44,000,000 / 65,536) − 256) ETH per epoch × 225 epochs.
+  \[[proposed](https://research.lido.fi/t/raising-the-consolidation-sanity-limit/12260)\] A DAO vote would raise it
+  to 148,275 ETH per day, the same churn at 60M ETH.
 - **`exitedValidatorEthAmountLimit` ∈ [1, 65535]** — the effective ETH amount attributed to a single exited validator
   in the exited ETH amount per day check, denominated in whole ETH.
 - **`externalPendingBalanceCapEth` ∈ [0, 65535]** — the extra protocol-level pending balance cap to tolerate bounded

@@ -182,7 +182,7 @@ Rollup examples:
 
 Non-rollup examples:
 
-- [CrossChainExecutor](https://bscscan.com/address/0x8E5175D17f74d1D512de59b2f5d5A5d8177A123d) from a.DI (see R-6)
+- [CrossChainExecutor](https://bscscan.com/address/0x8E5175D17f74d1D512de59b2f5d5A5d8177A123d) from a.DI on BNB Chain (see its [adapters and required confirmations](/deployed-contracts/#adi-governance-forwarding-bsc))
 
 [a.DI (Aave Delivery Infrastructure)](https://github.com/lidofinance/aave-delivery-infrastructure). It was used to bridge governance to Binance Smart Chain (BSC).
 See forum post [Wormhole x Axelar | Lido Bridge: Implementation for wstETH on BNB Chain](https://research.lido.fi/t/wormhole-x-axelar-lido-bridge-implementation-for-wsteth-on-bnb-chain/6012/3) for more details.
@@ -249,6 +249,9 @@ Which option to choose is up to the user of this guide.
 The goal is not to let the rate get outdated for longer than 2 days.
 The last updated timestamp is retrievable from the `TokenRateOracle` contract by call of `latestRoundData` function (see field `updatedAt_`).
 
+For Optimism, the mechanism is part of the protocol: `OpStackTokenRatePusher` is an observer of [`TokenRateNotifier`](/deployed-contracts/#ethereum-part-optimism) \[[proposed to remove](https://research.lido.fi/t/decouple-optimism-steth-rate-updates-from-accounting-oracle-report-execution/12257)\], so every Accounting Oracle report pushes the rate.
+After the removal, a separate workflow supported by the NEC would call the permissionless `pushTokenRate` independently of the reports. Bridging stETH or wstETH to Optimism would keep updating the rate.
+
 ### R-10: No same contract addresses
 
 Please avoid deploying contracts to the same addresses on L1 and L2 and/or testnets, as this might occur when deploying from a single EOA to multiple networks. Following this recommendation helps to avoid potential confusion in the future.
@@ -297,7 +300,7 @@ please fill out the list, providing the details if needed.
 - [ ] Dedicated governance contract on target network for bridging L1 Lido DAO decisions (see R-6)
 - [ ] Governance bridging (one of) (see R-6)
   - [ ] Canonical bridge
-  - [ ] Aggregation with a.DI with 2/3, 3/4 or 3/5
+  - [ ] Aggregation with a.DI with 2/3, 3/4 or 3/5 (the [BNB Chain setup](/deployed-contracts/#adi-governance-forwarding-bsc) uses 3/4; \[[proposed](https://research.lido.fi/t/reconfigure-bsc-governance-forwarding-after-wormhole-auto-delivery-shutdown/11980/6)\] 2/4)
 - [ ] Dedicated upgradable L1 bridge instance (see R-4)
 - [ ] Dedicated upgradable target network bridge instance (see R-4)
 - [ ] L2 wstETH token upgradable (see R-3)
