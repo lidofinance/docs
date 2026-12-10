@@ -225,6 +225,8 @@
 
 **Quorum:** 3/5
 
+**Forum topic:** [NEC-3: Recognition of stETH and wstETH Bridge Endpoints on Unichain as Canonical](https://research.lido.fi/t/nec-3-recognition-of-steth-and-wsteth-bridge-endpoints-on-unichain-as-canonical/9584)
+
 **List of signers:**
 
 | Name | Address | Verification | Public verification |
