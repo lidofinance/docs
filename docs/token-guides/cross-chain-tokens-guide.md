@@ -182,7 +182,7 @@ Rollup examples:
 
 Non-rollup examples:
 
-- [CrossChainExecutor](https://bscscan.com/address/0x8E5175D17f74d1D512de59b2f5d5A5d8177A123d) from a.DI on BNB Chain (see its [adapters and required confirmations](/deployed-contracts/#adi-governance-forwarding-bsc))
+- [CrossChainExecutor](https://bscscan.com/address/0x8E5175D17f74d1D512de59b2f5d5A5d8177A123d) from a.DI on BNB Chain (see its [adapters](/deployed-contracts/#adi-governance-forwarding-bsc))
 
 [a.DI (Aave Delivery Infrastructure)](https://github.com/lidofinance/aave-delivery-infrastructure). It was used to bridge governance to Binance Smart Chain (BSC).
 See forum post [Wormhole x Axelar | Lido Bridge: Implementation for wstETH on BNB Chain](https://research.lido.fi/t/wormhole-x-axelar-lido-bridge-implementation-for-wsteth-on-bnb-chain/6012/3) for more details.

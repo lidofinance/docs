@@ -614,7 +614,7 @@ The Aave V2 market is being deprecated. Do not use these contracts for new integ
 
 #### 🧱 Ethereum part {#ethereum-part-optimism}
 
-`OpStackTokenRatePusher` is an observer of `TokenRateNotifier` \[[proposed to remove](https://research.lido.fi/t/decouple-optimism-steth-rate-updates-from-accounting-oracle-report-execution/12257)\], so every Accounting Oracle report sends the stETH rate to Optimism. The pusher itself would stay deployed: anyone can call its `pushTokenRate()` to send the latest rate.
+`OpStackTokenRatePusher` is an observer of `TokenRateNotifier` \[[proposed to remove](https://research.lido.fi/t/decouple-optimism-steth-rate-updates-from-accounting-oracle-report-execution/12257)\].
 
 - TokenRateNotifier: [`0xbe05d12Fd10919F1881125006523452F6aFF791b`](https://etherscan.io/address/0xbe05d12Fd10919F1881125006523452F6aFF791b)
 - OpStackTokenRatePusher: [`0xd54c1c6413caac3477AC14b2a80D5398E3c32FfE`](https://etherscan.io/address/0xd54c1c6413caac3477AC14b2a80D5398E3c32FfE)
@@ -696,8 +696,6 @@ Note: Some addresses in the BSC lists repeat across Ethereum and BSC (the Axelar
 ##### 🟡 BSC part {#bsc-part}
 
 ###### 📡 a.DI governance forwarding {#adi-governance-forwarding-bsc}
-
-`CrossChainController` requires three of the four adapters below to confirm a governance message from Ethereum. \[[proposed](https://research.lido.fi/t/reconfigure-bsc-governance-forwarding-after-wormhole-auto-delivery-shutdown/11980/6)\] A DAO vote would lower the requirement to any two of the four. The change would apply only after the message carrying it is confirmed on BNB Chain under the current requirement and executed by `CrossChainExecutor`.
 
 - CrossChainController: [`0x40C4464fCa8caCd550C33B39d674fC257966022F`](https://bscscan.com/address/0x40C4464fCa8caCd550C33B39d674fC257966022F) (proxy)
 - CrossChainController: [`0xB7Ba81dd07885ae7BFD18452B36D3404d7EDD8Ee`](https://bscscan.com/address/0xB7Ba81dd07885ae7BFD18452B36D3404d7EDD8Ee) (impl)
