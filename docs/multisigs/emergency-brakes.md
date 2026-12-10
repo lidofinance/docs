@@ -217,6 +217,35 @@
 | [tamtamchik](https://research.lido.fi/u/tamtamchik) | 0xcfc7834eb929e7E621F0Ba71d421A27Eddf6DDA1 | https://etherscan.io/verifySig/341038 | https://x.com/tamtamchik/status/2117179498231975954 |
 | [folkyatina](https://research.lido.fi/u/folkyatina) | 0xCFfE0F3B089e46D8212408Ba061c425776E64322| - | https://x.com/folkyatina/status/1550112058003169284?s=20&t=9RHqr47D6r_5Vin6SrU5Qw |
 
+## 1.7 Emergency Brakes: Unichain
+
+**Address:** Unichain: [`0xac8bc65814Dd0501674f6940aff1a4Ea78Fc20eF`](https://app.safe.global/settings/setup?safe=unichain:0xac8bc65814Dd0501674f6940aff1a4Ea78Fc20eF)
+
+**Purpose of the multisig:** The multisig can disable bridge deposits and withdrawals for stETH and wstETH and pause token rate updates on Unichain in an emergency.
+
+**Quorum:** 3/5
+
+**Contracts and Roles:**
+
+###### L2ERC20ExtendedTokensBridge: Unichain:[`0x1A513e9B6434a12C7bB5B9AF3B21963308DEE372`](https://uniscan.xyz/address/0x1A513e9B6434a12C7bB5B9AF3B21963308DEE372)
+
+* WITHDRAWALS_DISABLER_ROLE
+* DEPOSITS_DISABLER_ROLE
+
+###### TokenRateOracle: Unichain:[`0xD835fAC9080396CCE95bDf9EcC7cc27Bab12c9f8`](https://uniscan.xyz/address/0xD835fAC9080396CCE95bDf9EcC7cc27Bab12c9f8)
+
+* RATE_UPDATE_DISABLER_ROLE
+
+**List of signers:**
+
+| Name | Address | Verification | Public verification |
+| --- | --- | --- | --- |
+| [psirex](https://research.lido.fi/u/psirex) | 0xeF83852FaBd22bda23857abF171e05Bae9463F95 | https://etherscan.io/verifySig/340865 | https://research.lido.fi/t/emergency-brakes-signer-rotation/5286/8 |
+| [TheDZhon](https://research.lido.fi/u/thedzhon/) | 0x59f8d74fe49d5ebeac069e3baf07eb4b614bd5a7 | https://etherscan.io/verifySig/23795 | https://research.lido.fi/t/emergency-brakes-signer-rotation/5286/2 |
+| [dgusakov](https://research.lido.fi/u/dgusakov) | 0x989514afbf073ab4759e920729d93d1e4306d923 | https://etherscan.io/verifySig/340808 | https://x.com/d_gusakov/status/2116110433065349160 |
+| [tamtamchik](https://research.lido.fi/u/tamtamchik) | 0xcfc7834eb929e7E621F0Ba71d421A27Eddf6DDA1 | https://etherscan.io/verifySig/341038 | https://x.com/tamtamchik/status/2117179498231975954 |
+| [folkyatina](https://research.lido.fi/u/folkyatina) | 0xCFfE0F3B089e46D8212408Ba061c425776E64322 | - | https://x.com/folkyatina/status/1550112058003169284?s=20&t=9RHqr47D6r_5Vin6SrU5Qw |
+
 ## Legacy emergency brakes
 
 ### Ethereum legacy bridge roles
