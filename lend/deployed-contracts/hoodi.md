@@ -35,13 +35,10 @@ For existing Lido Protocol contract addresses shared with Lido Lend, see the [ma
 
 ## Guardians
 
-The Hoodi deployment has one Guardian registry, `hoodi-shared`, with a quorum of `1`.
-
-| Contract                                          | Address                                                                                                                                |
-| ------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| `GuardianSignals` registry `hoodi-shared` (proxy) | [`0xF46eB3bf7783825B0ffb5f532C148A261Ec518a9`](https://hoodi.etherscan.io/address/0xF46eB3bf7783825B0ffb5f532C148A261Ec518a9)          |
-| Guardian (EOA)                                    | [`0xe9bFDBB915b734D10aA53B3838371F67a7704102`](https://hoodi.etherscan.io/address/0xe9bFDBB915b734D10aA53B3838371F67a7704102)          |
-| Guardian (Safe)                                   | [`0xA6b2dbCCE7895347A62b4409d29bA7ce29A74655`](https://app.safe.protofire.io/home?safe=hoe:0xA6b2dbCCE7895347A62b4409d29bA7ce29A74655) |
+| Contract        | Address                                                                                                                                |
+| --------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Guardian (EOA)  | [`0xe9bFDBB915b734D10aA53B3838371F67a7704102`](https://hoodi.etherscan.io/address/0xe9bFDBB915b734D10aA53B3838371F67a7704102)          |
+| Guardian (Safe) | [`0xA6b2dbCCE7895347A62b4409d29bA7ce29A74655`](https://app.safe.protofire.io/home?safe=hoe:0xA6b2dbCCE7895347A62b4409d29bA7ce29A74655) |
 
 ## Bundler and adapters
 
@@ -105,7 +102,7 @@ The Exit Books and their Easy Track factory `LidoLendExitBookActions` are deploy
 | `LidoLendMarketController` (implementation) | [`0x115C265127A60e32b8EBF235caE88289D4315156`](https://hoodi.etherscan.io/address/0x115C265127A60e32b8EBF235caE88289D4315156) |
 | `LidoLendERC4626` (proxy)                   | [`0x939AD2d08985E4Ba3D089897d0694740973Fb0A9`](https://hoodi.etherscan.io/address/0x939AD2d08985E4Ba3D089897d0694740973Fb0A9) |
 | `LidoLendERC4626` (implementation)          | [`0x236a99c185C7F1edB1FfB0efD2AaD20050A20eD7`](https://hoodi.etherscan.io/address/0x236a99c185C7F1edB1FfB0efD2AaD20050A20eD7) |
-| `GuardianSignals` (proxy)                   | [`0xF46eB3bf7783825B0ffb5f532C148A261Ec518a9`](https://hoodi.etherscan.io/address/0xF46eB3bf7783825B0ffb5f532C148A261Ec518a9) |
+| `GuardianSignals` (proxy)                   | [`0x576d79cCBe808Ff0d3DA94D1dCb6bf7b24b7B97f`](https://hoodi.etherscan.io/address/0x576d79cCBe808Ff0d3DA94D1dCb6bf7b24b7B97f) |
 | `GuardianSignals` (implementation)          | [`0x57Fc097F8235Fd17343f66e1855AF2Ae96452553`](https://hoodi.etherscan.io/address/0x57Fc097F8235Fd17343f66e1855AF2Ae96452553) |
 | `CentrifugeNavOracle` (proxy)               | [`0xc6F2a2b48187167058D85cF8782Db8449c603eEe`](https://hoodi.etherscan.io/address/0xc6F2a2b48187167058D85cF8782Db8449c603eEe) |
 | `CentrifugeNavOracle` (implementation)      | [`0x3B91FF67fDC6cb27CfF8ef0a7e47EfFE82b44136`](https://hoodi.etherscan.io/address/0x3B91FF67fDC6cb27CfF8ef0a7e47EfFE82b44136) |
@@ -120,7 +117,7 @@ The Exit Books and their Easy Track factory `LidoLendExitBookActions` are deploy
 | `LidoLendMarketController` (implementation) | [`0x115C265127A60e32b8EBF235caE88289D4315156`](https://hoodi.etherscan.io/address/0x115C265127A60e32b8EBF235caE88289D4315156) |
 | `LidoLendERC4626` (proxy)                   | [`0x83e7517160E7Af0e9AA1728D1b863268Eb16d8A1`](https://hoodi.etherscan.io/address/0x83e7517160E7Af0e9AA1728D1b863268Eb16d8A1) |
 | `LidoLendERC4626` (implementation)          | [`0x236a99c185C7F1edB1FfB0efD2AaD20050A20eD7`](https://hoodi.etherscan.io/address/0x236a99c185C7F1edB1FfB0efD2AaD20050A20eD7) |
-| `GuardianSignals` (proxy)                   | [`0xF46eB3bf7783825B0ffb5f532C148A261Ec518a9`](https://hoodi.etherscan.io/address/0xF46eB3bf7783825B0ffb5f532C148A261Ec518a9) |
+| `GuardianSignals` (proxy)                   | [`0x576d79cCBe808Ff0d3DA94D1dCb6bf7b24b7B97f`](https://hoodi.etherscan.io/address/0x576d79cCBe808Ff0d3DA94D1dCb6bf7b24b7B97f) |
 | `GuardianSignals` (implementation)          | [`0x57Fc097F8235Fd17343f66e1855AF2Ae96452553`](https://hoodi.etherscan.io/address/0x57Fc097F8235Fd17343f66e1855AF2Ae96452553) |
 | `CentrifugeNavOracle` (proxy)               | [`0x0E72534C88AdE58a8B7f238776FFCa58976d5257`](https://hoodi.etherscan.io/address/0x0E72534C88AdE58a8B7f238776FFCa58976d5257) |
 | `CentrifugeNavOracle` (implementation)      | [`0x837E1DA7c0AbAb8601cc53057DfD7833090cbdbC`](https://hoodi.etherscan.io/address/0x837E1DA7c0AbAb8601cc53057DfD7833090cbdbC) |
