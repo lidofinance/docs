@@ -225,6 +225,17 @@
 
 **Quorum:** 3/5
 
+**Contracts and Roles:**
+
+###### L2ERC20ExtendedTokensBridge: Unichain:[`0x1A513e9B6434a12C7bB5B9AF3B21963308DEE372`](https://uniscan.xyz/address/0x1A513e9B6434a12C7bB5B9AF3B21963308DEE372)
+
+* WITHDRAWALS_DISABLER_ROLE
+* DEPOSITS_DISABLER_ROLE
+
+###### TokenRateOracle: Unichain:[`0xD835fAC9080396CCE95bDf9EcC7cc27Bab12c9f8`](https://uniscan.xyz/address/0xD835fAC9080396CCE95bDf9EcC7cc27Bab12c9f8)
+
+* RATE_UPDATE_DISABLER_ROLE
+
 **List of signers:**
 
 | Name | Address | Verification | Public verification |
