@@ -392,6 +392,7 @@ Each pausable contract below is covered by the CircuitBreaker and has a designat
 - Simple DVT committee ms [`0xbB958292042c604855d23F8db458855d20e16996`](https://app.safe.protofire.io/home?safe=hoe:0xbB958292042c604855d23F8db458855d20e16996)
 - Testnet stVaults Committee ms [`0xeBe5948787Bb3a565F67ccD93cb85A91960c472a`](https://app.safe.protofire.io/home?safe=hoe:0xeBe5948787Bb3a565F67ccD93cb85A91960c472a)
 - CSM admin (Staking Modules team EOA) [`0x4af43ee34a6fcd1feca1e1f832124c763561da53`](https://hoodi.etherscan.io/address/0x4af43ee34a6fcd1feca1e1f832124c763561da53)
+- Staking Modules Dev MS [`0x39eA5eB5671E8629654659cf5fac094C91CEa8c1`](https://app.safe.protofire.io/home?safe=hoe:0x39eA5eB5671E8629654659cf5fac094C91CEa8c1)
 
 ---
 
