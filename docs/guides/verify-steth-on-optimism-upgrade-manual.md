@@ -25,7 +25,7 @@ A standalone (non-proxy) contract proposed to plug to the protocol as a new [tok
 
 The contract maintains token rate observers that needs to be notified about token rate changes.
 
-At the original deployment, `OpStackTokenRatePusher` was the only registered observer \[[proposed to remove](https://research.lido.fi/t/decouple-optimism-steth-rate-updates-from-accounting-oracle-report-execution/12257)\]. `observersLength` and `observers[0]` below describe that deployment.
+The `OpStackTokenRatePusher` contract instance was connected upfront as an observer for pushing the token rate to Optimism \[[proposed to remove](https://research.lido.fi/t/decouple-optimism-steth-rate-updates-from-accounting-oracle-report-execution/12257)\].
 :::
 
 ```bash
