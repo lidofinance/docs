@@ -119,7 +119,7 @@ the recipient's address and burning the withdrawal NFT.
 
 To see if the request is claimable, one can get its status using `getWithdrawalStatus()` or subscribe to
 the event `WithdrawalsFinalized(uint256 from, uint256 to, ...)`, which is emitted once the batch of requests
-with ids in the range `(from, to]` is finalized.
+with ids in the range `[from, to]` is finalized.
 
 ## Standards
 
