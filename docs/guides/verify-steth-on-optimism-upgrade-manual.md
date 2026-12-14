@@ -45,17 +45,15 @@ observersLength=1
 
 # The initially added `OpStackTokenRatePusher` observer for Optimism
 # see https://docs.lido.fi/deployed-contracts/#optimism
-# Proposed to remove from the observers, see
-# https://research.lido.fi/t/decouple-optimism-steth-rate-updates-from-accounting-oracle-report-execution/12257
 observers[0]=0xd54c1c6413caac3477AC14b2a80D5398E3c32FfE
 ```
 
 ### OpStackTokenRatePusher
 
 :::info
-A standalone (non-proxy) contract that sends the latest wstETH/stETH [token rate](/contracts/wsteth/#stethpertoken) to the `TokenRateOracle` instance on Optimism whenever anyone calls `pushTokenRate()`.
+A standalone (non-proxy) contract to be a receiver for the `TokenRateNotifier` contract above, and allowing to push an up-to-date wstETH/stETH [token rate](/contracts/wsteth/#stethpertoken) as a part of the `AccountingOracle` report [processing](/contracts/accounting-oracle/#report-processing).
 
-As an observer of the `TokenRateNotifier` contract above \[[proposed to remove](https://research.lido.fi/t/decouple-optimism-steth-rate-updates-from-accounting-oracle-report-execution/12257)\], it also sends the rate during [Accounting Oracle report processing](/contracts/accounting-oracle/#report-processing).
+The rate gets pushed to an `TokenRateOracle` instance on Optimism.
 :::
 
 ```bash
