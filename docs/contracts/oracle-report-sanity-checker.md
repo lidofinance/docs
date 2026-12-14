@@ -74,6 +74,8 @@ struct LimitsList {
 - **`consolidationEthAmountPerDayLimit` ∈ [0, type(uint32).max]** — the max possible _**consolidated**_ ETH amount
   that might be reported per single day, denominated in whole ETH. Extends the per-module validators balance increase
   budget and the exited ETH amount per day limit to account for validator consolidations.
+  \[[proposed](https://research.lido.fi/t/raising-the-consolidation-sanity-limit/12260)\] Raise the limit on Ethereum
+  mainnet from 93,375 to 148,275 ETH per day.
 - **`exitedValidatorEthAmountLimit` ∈ [1, 65535]** — the effective ETH amount attributed to a single exited validator
   in the exited ETH amount per day check, denominated in whole ETH.
 - **`externalPendingBalanceCapEth` ∈ [0, 65535]** — the extra protocol-level pending balance cap to tolerate bounded

@@ -25,8 +25,7 @@ A standalone (non-proxy) contract proposed to plug to the protocol as a new [tok
 
 The contract maintains token rate observers that needs to be notified about token rate changes.
 
-With the current setup the only single observer is connected upfront: the `OpStackTokenRatePusher` contract instance
-for pushing the token rate to Optimism.
+The `OpStackTokenRatePusher` contract instance was connected upfront as an observer for pushing the token rate to Optimism \[[proposed to remove](https://research.lido.fi/t/decouple-optimism-steth-rate-updates-from-accounting-oracle-report-execution/12257)\].
 :::
 
 ```bash
@@ -41,7 +40,7 @@ LIDO=0xae7ab96520DE3A18E5e111B5EaAb095312D7fE84
 # Max amount of token rate observers that can be added inside this pusher
 MAX_OBSERVERS_COUNT=32
 
-# Current length of observers
+# Observer count at the original deployment
 observersLength=1
 
 # The initially added `OpStackTokenRatePusher` observer for Optimism
