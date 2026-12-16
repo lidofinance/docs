@@ -12,7 +12,19 @@ More details on the contribution process and LIPs statuses can be found [here](h
 
 | LIP&nbsp;# | Title | Author | Discussions&#8209;to |
 |------------|-------|--------|----------------|
+| [48](https://github.com/lidofinance/lido-improvement-proposals/blob/develop/LIPS/lip-48.md) | Meta: Lido Core + Staking Modules Phase 2 | Dmitry Gusakov (@dgusakov) | None |
+| [45](https://github.com/lidofinance/lido-improvement-proposals/blob/develop/LIPS/lip-45.md) | Core and Oracle Hardening | Raman Siamionau (@F4ever) | [Link](https://research.lido.fi/) |
+| [44](https://github.com/lidofinance/lido-improvement-proposals/blob/develop/LIPS/lip-44.md) | Optimistic Top-Ups for 0x02 Validators | Raman Siamionau (@F4ever) | [Link](https://research.lido.fi/) |
+| [42](https://github.com/lidofinance/lido-improvement-proposals/blob/develop/LIPS/lip-42.md) | Curated Module v2 Phase 2. ValMart | Dmitry Gusakov (@dgusakov), Sergey Khomutinin (@skhomuti), Dmitry Chernukhin (@madlabman), Vladimir Gorkavenko (@vgorkavenko) | None |
+| [39](https://github.com/lidofinance/lido-improvement-proposals/blob/develop/LIPS/lip-39.md) | Lean Oracle Rebase Sanity Check | George Avsetsin, Dmitry Gusakov, Eugene Mamin, Raman Siamionau, Alexandr Kolesnikov | None |
+| [38](https://github.com/lidofinance/lido-improvement-proposals/blob/develop/LIPS/lip-38.md) | Withdrawals Oracle and Active Rebalancing | Raman Siamionau (@F4ever), Dmitry Gusakov (@dgusakov), Maksim Kuraian (@mkurayan) | [Link](https://research.lido.fi/) |
 | [0](https://github.com/lidofinance/lido-improvement-proposals/blob/develop/LIPS/lip-0.md) | LIP Purpose and Guidelines | Lidos Community | [Link](https://research.lido.fi/t/lido-improvement-proposal-process/16) |
+
+## Proposed
+
+| LIP&nbsp;# | Title | Author | Discussions&#8209;to |
+|------------|-------|--------|----------------|
+| [43](https://github.com/lidofinance/lido-improvement-proposals/blob/develop/LIPS/lip-43.md) | Ensuring Compatibility with Ethereum’s Glamsterdam Upgrade | Dmitry Gusakov (@dgusakov), Dmitry Chernukhin (@madlabman), Raman Siamionau (@F4ever), Alexander H (@hweawer) | [Link](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277) |
 
 ## Implemented
 

@@ -1738,7 +1738,7 @@ See [full report](https://github.com/lidofinance/audits/blob/main/lend/2026-11-9
 
 Verified at deployment commit [`9c0ba34`](https://github.com/lidofinance/lend-markets/tree/9c0ba34580ab5cff4354be8cb701419fb02b65d5) (lend-markets).
 
-Verification of the Lido Lend contracts deployed on Ethereum mainnet, in two stages. Stage 1 covers 14 Lido Lend core contracts: runtime bytecode, constructor arguments and immutables against the deployment commit, and alignment of the in-scope sources with [the audited commits](#10-2026-cyfrin-lido-lend-security-audit). It also covers supplementary bytecode verification of two dependency deployments outside the audit scope, Bundler3 and CircuitBreaker. Stage 2 covers the six contracts of the WETH / wstETH market: runtime bytecode, proxy implementations and admins, initialization values and market wiring.
+Stage 1 verification of 14 Lido Lend core contracts deployed on Ethereum mainnet: runtime bytecode, constructor arguments and immutables against the deployment commit, and alignment of the in-scope sources with [the audited commits](#10-2026-cyfrin-lido-lend-security-audit). The report also covers supplementary bytecode verification of two dependency deployments outside the audit scope, Bundler3 and CircuitBreaker. Stage 2 verifies the six WETH/wstETH market deployments (the oracle, GuardianSignals, market controller and ERC-4626 vault proxies, the WstEthRateOracle implementation and AdaptiveCurveConfig), their proxy implementation pointers and market wiring; at the verification block the market was not yet registered on the Lido Lend core.
 
 See [full report](https://github.com/lidofinance/audits/blob/main/lend/2026-11-16-cyfrin-lido-lend-deployment-verification.pdf) for more details.
 
@@ -1803,3 +1803,26 @@ Audited at commit `1d8e4696d9a225f9079bcaff1cb8a60c8eff8131` of the Shard-Labs/P
 - Info Issues: 9 (4 Fixed, 1 Acknowledged, 1 No Issue)
 
 See [full report](https://github.com/lidofinance/audits/blob/main/polygon/Oxorio%20Lido%20on%20Polygon%20pr69%20report%2004-2022.pdf) for more details.
+
+## Lido omnibus contract audit reports (2 reports)
+
+### 12-2026 MixBytes Lido Vote 2026-12-16 Security Audit
+
+Audited at commit [`6ef5a01`](https://github.com/lidofinance/depot/tree/6ef5a01cb77abe0cf245dd33f52e69eb7739d57f).
+
+MixBytes reviewed `Omnibus_2026_12_16.sol`, which builds the payload for Lido DAO's December 16, 2026 vote.
+
+- Total Issues: 0
+- Critical Issues: 0
+- High Issues: 0
+- Medium Issues: 0
+- Low Issues: 0
+
+See [full report](https://github.com/lidofinance/audits/blob/main/votes/lido-vote-2026-12-16-mixbytes.pdf) for more details.
+
+### Earlier voting script reviews
+
+- [06-2025 Statemind Dual Governance](#06-2025-statemind-dual-governance-deployment-and-voting-script-review) — `DGLaunchOmnibusMainnet.sol`
+- [08-2025 Statemind Dual Governance Escrow Fix](#08-2025-statemind-dual-governance-escrow-fix-review-and-deployment-validation) — `DGUpgradeOmnibusMainnet.sol`
+- [12-2025 MixBytes Lido V3](#12-2025-mixbytes-lido-v3-security-audit) — `V3VoteScript.sol` (reviewed for consistency with the governance proposal, outside the formal audit scope)
+- [07-2026 MixBytes Staking Router v3 Upgrade](#07-2026-mixbytes-staking-router-v3-upgrade-audit) — `UpgradeVoteScript.sol`
