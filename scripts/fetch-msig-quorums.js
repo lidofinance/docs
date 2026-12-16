@@ -37,7 +37,6 @@ const CHAIN_RPCS = {
   mantle: ['https://mantle.drpc.org', 'https://rpc.mantle.xyz'],
   unichain: ['https://unichain.drpc.org', 'https://mainnet.unichain.org'],
   ink: ['https://ink.drpc.org', 'https://rpc-gel.inkonchain.com'],
-  lisk: ['https://lisk.drpc.org', 'https://rpc.api.lisk.com'],
   mode: ['https://mode.drpc.org', 'https://mainnet.mode.network'],
   soneium: ['https://soneium.drpc.org', 'https://rpc.soneium.org'],
   plasma: ['https://plasma.drpc.org', 'https://rpc.plasma.to'],
