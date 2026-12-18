@@ -11,10 +11,6 @@ Late Prover Bot monitors the beacon chain for validator exit requests that have 
 - 1-core CPU
 - 8GB RAM
 
-### Software
-
-- Node.js 20 or later and Yarn 1, to run from the source code
-
 ### Nodes
 
 - Ethereum EL RPC service
