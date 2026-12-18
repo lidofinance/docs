@@ -92,9 +92,9 @@ Bot that automates triggering exits for Lido validators that have missed their e
 
 Bot that monitors the beacon chain for validators that missed their exit deadline and submits Merkle proofs of the delay to the `ValidatorExitDelayVerifier` contract.
 
-- **Version**: 1.0.5
-- **Docker image**: sha256:eb23b4fb757dcdc9d2c418941a2a29ce3513a3800d20e3fa162a594519b7f52c, [lidofinance/late-prover-bot@sha256-eb23b4fb757dcdc9d2c418941a2a29ce3513a3800d20e3fa162a594519b7f52c](https://hub.docker.com/layers/lidofinance/late-prover-bot/1.0.5/images/sha256-eb23b4fb757dcdc9d2c418941a2a29ce3513a3800d20e3fa162a594519b7f52c)
-- **Commit hash**: [lidofinance/late-prover-bot@59d102a](https://github.com/lidofinance/late-prover-bot/commit/59d102a25c096e21c76798d0bdae7cae0ba65f56)
-- **Last update date**: 28 April, 2026
-- [**Repository**](https://github.com/lidofinance/late-prover-bot/tree/1.0.5)
+- **Version**: 1.1.1
+- **Docker image**: sha256:e314db4fc3d5e48127454b58900a837515626f9ec9352036cb954de2c7a646f4, [lidofinance/late-prover-bot@sha256-e314db4fc3d5e48127454b58900a837515626f9ec9352036cb954de2c7a646f4](https://hub.docker.com/layers/lidofinance/late-prover-bot/1.1.1/images/sha256-e314db4fc3d5e48127454b58900a837515626f9ec9352036cb954de2c7a646f4)
+- **Commit hash**: [lidofinance/late-prover-bot@cb3269a](https://github.com/lidofinance/late-prover-bot/commit/cb3269ab5022e9ec9f720a5d04e0d788d3c1ecef)
+- **Last update date**: 18 December, 2026
+- [**Repository**](https://github.com/lidofinance/late-prover-bot/tree/1.1.1)
 - [**Documentation**](/guides/late-prover-bot)
