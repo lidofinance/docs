@@ -31,6 +31,8 @@ To run using docker-compose:
 docker-compose up
 ```
 
+The compose file builds the image from the repository sources. The base image comes from Docker Hardened Images, so run `docker login dhi.io` once before the first build. To skip the build, use the released image by its hash from the [tooling page](/guides/tooling/#keys-api).
+
 Now you can access the API on `http://localhost:${PORT}/api`.
 
 ## Monitoring

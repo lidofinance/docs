@@ -27,11 +27,13 @@ Required variables are (mainnet):
 | Variable | Default | Description |
 |---|---|---|
 | `CHAIN_ID` | - | Ethereum chain ID. `1` for mainnet, `560048` for Hoodi |
-| `EL_RPC_URLS` | - | Comma-separated list of EL RPC endpoints |
-| `CL_API_URLS` | - | Comma-separated list of CL Beacon API endpoints |
+| `EL_RPC_URLS` | - | Comma-separated list of EL RPC endpoints. When an endpoint fails, the bot uses the next one |
+| `CL_API_URLS` | - | Comma-separated list of CL Beacon API endpoints. When an endpoint fails, the bot uses the next one |
 | `LIDO_LOCATOR_ADDRESS` | - | Lido Locator contract address. Addresses for each network can be found [here](/deployed-contracts/) |
 | `TX_SIGNER_PRIVATE_KEY` | - | Private key used to sign and submit transactions. Not required when `DRY_RUN=true` |
 | `DRY_RUN` | `false` | If `true`, proofs are generated but transactions are not sent |
+
+`TX_SIGNER_PRIVATE_KEY`, `EL_RPC_URLS` and `CL_API_URLS` can be read from files: set `<NAME>_FILE` (for example `TX_SIGNER_PRIVATE_KEY_FILE`) to the path of a file with the value. The file takes priority over the variable.
 
 Optional variables can be found [here](https://github.com/lidofinance/late-prover-bot#readme).
 
@@ -50,7 +52,11 @@ Optional variables can be found [here](https://github.com/lidofinance/late-prove
     yarn run typechain
     yarn build
     ```
-3. Run the bot:
+3. Create the config file and fill in the variables:
+    ```bash
+    cp .env.example .env
+    ```
+4. Run the bot:
     ```bash
     yarn run start:prod
     ```
@@ -61,6 +67,6 @@ Docker image can be found [here](/guides/tooling/#late-prover-bot).
 
 ## Monitoring
 
-Prometheus metrics and health check are available on the same port:
+Prometheus metrics and health check are available on the same port (default `8080`):
 - `http://localhost:${HTTP_PORT}/metrics`
 - `http://localhost:${HTTP_PORT}/health`

@@ -18,7 +18,7 @@ After the [Accounting Oracle](/guides/oracle-spec/accounting-oracle/) completes 
 
 ## How to use
 
-Every epoch daemon checks the staking modules provided in environment. If a module has a non-distributed rewards, the bot pulls the trigger and distributes rewards between Node Operators inside this module.
+The daemon checks the staking modules provided in environment every `BLOCKS_BETWEEN_EXECUTION` blocks (default `1`, so on every new block). If a module has a non-distributed rewards, the bot pulls the trigger and distributes rewards between Node Operators inside this module.
 
 Basically bot is watching [RewardDistributionState](/contracts/node-operators-registry/#getrewarddistributionstate) of module. 
 If module has `ReadyForDistribution` state, bot triggers [distributeReward](/contracts/node-operators-registry/#distributereward) method to distribute rewards.
@@ -28,7 +28,10 @@ If module has `ReadyForDistribution` state, bot triggers [distributeReward](/con
 Required variables are:
 - WEB3_RPC_ENDPOINTS - list of EL rpc endpoints separated by `,`. All except the first rpc will serve as fallback options.
 - NODE_OPERATOR_REGISTRY_ADDRESSES - List of staking modules that can accept rewards distribution. All addresses could be found [here](/deployed-contracts/).
+- STETH_ADDRESS - stETH token address. It could be found [here](/deployed-contracts/).
 - WALLET_PRIVATE_KEY - Wallet private key that will send such transactions. Do not provide to run bot in DRY mode (do not send transaction).
+
+`WEB3_RPC_ENDPOINTS` and `WALLET_PRIVATE_KEY` can be read from files: set `WEB3_RPC_ENDPOINTS_FILE` or `WALLET_PRIVATE_KEY_FILE` to the path of a file with the value. The file takes priority over the variable.
 
 Optional variables can be found [here](https://github.com/lidofinance/nor-reward-distribution-bot?tab=readme-ov-file#optional).
 
@@ -59,6 +62,8 @@ Docker image could be found [here](/guides/tooling/#reward-distribution-bot).
 
 ## Monitoring
 
-Prometheus metrics will be available on endpoint `http://localhost:${PROMETHEUS_PORT}/metrics`.
+Prometheus metrics will be available on endpoint `http://localhost:${PROMETHEUS_PORT}/metrics` (default port `9000`).
+
+Health check endpoint: `http://localhost:${HEALTHCHECK_SERVER_PORT}/healthcheck` (default port `9010`).
 
 Alerts [source code](https://github.com/lidofinance/nor-reward-distribution-bot/blob/main/alerts/alerts.yml) for AlertManager.
