@@ -31,7 +31,7 @@ Required variables are:
 - STETH_ADDRESS - stETH token address. It could be found [here](/deployed-contracts/).
 - WALLET_PRIVATE_KEY - Wallet private key that will send such transactions. Do not provide to run bot in DRY mode (do not send transaction).
 
-`WEB3_RPC_ENDPOINTS` and `WALLET_PRIVATE_KEY` can be read from files: set `WEB3_RPC_ENDPOINTS_FILE` or `WALLET_PRIVATE_KEY_FILE` to the path of a file with the value. The file takes priority over the variable. The bot reads the files once at startup, so restart it after you change a file. An empty key file also runs the bot in DRY mode, even if `WALLET_PRIVATE_KEY` is set.
+`WEB3_RPC_ENDPOINTS` and `WALLET_PRIVATE_KEY` can be read from files: set `WEB3_RPC_ENDPOINTS_FILE` or `WALLET_PRIVATE_KEY_FILE` to the path of a file with the value. The file takes priority over the variable.
 
 Optional variables can be found [here](https://github.com/lidofinance/nor-reward-distribution-bot?tab=readme-ov-file#optional).
 
@@ -60,14 +60,10 @@ poetry run python src/main.py
 
 Docker image could be found [here](/guides/tooling/#reward-distribution-bot).
 
-The image has no shell. Pass the variables with `docker run -e`. For `WALLET_PRIVATE_KEY` and `WEB3_RPC_ENDPOINTS`, prefer read-only mounted files with the `*_FILE` variables, because `docker inspect` shows the values passed with `-e`. The image runs as user `65532`, and this user must be able to read the files. The image has a built-in Docker health check.
-
 ## Monitoring
 
 Prometheus metrics will be available on endpoint `http://localhost:${PROMETHEUS_PORT}/metrics` (default port `9000`).
 
-Health check endpoint: `http://localhost:${HEALTHCHECK_SERVER_PORT}/healthcheck` (default port `9010`). It returns `200` while the main loop of the bot runs and `503` if the loop has not started a new iteration for 10 minutes. It does not show whether the iterations succeed: errors are in the logs and in the metrics.
-
-Both servers listen on all network interfaces and have no authentication. Keep these ports inside your private network and do not open them to the internet.
+Health check endpoint: `http://localhost:${HEALTHCHECK_SERVER_PORT}/healthcheck` (default port `9010`).
 
 Alerts [source code](https://github.com/lidofinance/nor-reward-distribution-bot/blob/main/alerts/alerts.yml) for AlertManager.
