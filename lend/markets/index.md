@@ -10,8 +10,8 @@ Each Lido Lend market lends one token against one collateral token and has its o
 
 ## Ethereum mainnet
 
-| Market                         | Loan token | Collateral | Liquidation LTV | Settlement | Status        | Forum post                                                                                                        |
-| ------------------------------ | ---------- | ---------- | --------------- | ---------- | ------------- | ----------------------------------------------------------------------------------------------------------------- |
-| [WETH / wstETH](./weth-wsteth) | WETH       | wstETH     | 98%             | Enabled    | Not activated | [WETH / wstETH market parameters](https://research.lido.fi/t/unveiling-lido-lend-security-first-lending/11987/78) |
+| Market                         | Loan token | Collateral | Liquidation LTV | Settlement | Status | Forum post                                                                                                        |
+| ------------------------------ | ---------- | ---------- | --------------- | ---------- | ------ | ----------------------------------------------------------------------------------------------------------------- |
+| [WETH / wstETH](./weth-wsteth) | WETH       | wstETH     | 98%             | Enabled    | Active | [WETH / wstETH market parameters](https://research.lido.fi/t/unveiling-lido-lend-security-first-lending/11987/78) |
 
 The contract addresses of each market are on [Deployed contracts](../deployed-contracts).
