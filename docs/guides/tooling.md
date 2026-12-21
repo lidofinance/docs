@@ -59,42 +59,42 @@ Bot that submits deposit transactions to the Lido protocol once the Deposit Secu
 
 Bot that distributes node-operator rewards in the Curated and Simple DVT staking modules.
 
-- **Version**: 1.1.0
-- **Docker image**: sha256:610609ad79a31bd4973299f3744170199732ad8456a18dccd19a9a5b5798977e, [lidofinance/nor-reward-distribution-bot@sha256-610609ad79a31bd4973299f3744170199732ad8456a18dccd19a9a5b5798977e](https://hub.docker.com/layers/lidofinance/nor-reward-distribution-bot/1.1.0/images/sha256-610609ad79a31bd4973299f3744170199732ad8456a18dccd19a9a5b5798977e)
-- **Commit hash**: [lidofinance/nor-reward-distribution-bot@1e37b0a](https://github.com/lidofinance/nor-reward-distribution-bot/commit/1e37b0abb72200cbfed6590704e0bdab3da789dc)
-- **Last update date**: 21 April, 2026
-- [**Repository**](https://github.com/lidofinance/nor-reward-distribution-bot/tree/1.1.0)
+- **Version**: 1.3.0
+- **Docker image**: sha256:5cee9cd16677f6db491d95550db46c38c47c0437a9ea400ecfb47fdd09c5030c, [lidofinance/nor-reward-distribution-bot@sha256-5cee9cd16677f6db491d95550db46c38c47c0437a9ea400ecfb47fdd09c5030c](https://hub.docker.com/layers/lidofinance/nor-reward-distribution-bot/1.3.0/images/sha256-5cee9cd16677f6db491d95550db46c38c47c0437a9ea400ecfb47fdd09c5030c)
+- **Commit hash**: [lidofinance/nor-reward-distribution-bot@5030933](https://github.com/lidofinance/nor-reward-distribution-bot/commit/50309334c83d6f6a855ab26d67e3942c8fadf5c0)
+- **Last update date**: 23 November, 2026
+- [**Repository**](https://github.com/lidofinance/nor-reward-distribution-bot/tree/1.3.0)
 - [**Documentation**](/guides/reward-distributor-bot)
 
 ## Keys API
 
 Lido keys HTTP API.
 
-- **Version**: 4.0.1
-- **Docker image**: sha256:7ea121b25b1b68f805cf2a7dd5094052be4a53c8dabdc7f3aa728c0318a90a1e, [lidofinance/lido-keys-api@sha256-7ea121b25b1b68f805cf2a7dd5094052be4a53c8dabdc7f3aa728c0318a90a1e](https://hub.docker.com/layers/lidofinance/lido-keys-api/4.0.1/images/sha256-7ea121b25b1b68f805cf2a7dd5094052be4a53c8dabdc7f3aa728c0318a90a1e)
-- **Commit hash**: [lidofinance/lido-keys-api@f347ed5](https://github.com/lidofinance/lido-keys-api/commit/f347ed570c74a90456c6302a8f3e2168ae900675)
-- **Last update date**: 8 July, 2026
-- [**Repository**](https://github.com/lidofinance/lido-keys-api/tree/4.0.1)
+- **Version**: 6.0.2
+- **Docker image**: sha256:8d6c833a6534354d9571f737a9ddc57ea888aa2aad1e3bb1a4039d706d7066f2, [lidofinance/lido-keys-api@sha256-8d6c833a6534354d9571f737a9ddc57ea888aa2aad1e3bb1a4039d706d7066f2](https://hub.docker.com/layers/lidofinance/lido-keys-api/6.0.2/images/sha256-8d6c833a6534354d9571f737a9ddc57ea888aa2aad1e3bb1a4039d706d7066f2)
+- **Commit hash**: [lidofinance/lido-keys-api@b467ad5](https://github.com/lidofinance/lido-keys-api/commit/b467ad520fc32ed5fe8e2c94a21ae9262cd98070)
+- **Last update date**: 10 December, 2026
+- [**Repository**](https://github.com/lidofinance/lido-keys-api/tree/6.0.2)
 - [**Documentation**](/guides/kapi-guide)
 
 ## Validator Exit Bot
 
 Bot that automates triggering exits for Lido validators that have missed their exit deadline using [EIP-7002](https://eips.ethereum.org/EIPS/eip-7002) triggerable exits.
 
-- **Version**: 1.0.1
-- **Docker image**: sha256:0a649a5eff41a9c05ee82bc974ba4b40943ea2225c37568d52a9f3416f75f31c, [lidofinance/validator-exit-bot@sha256-0a649a5eff41a9c05ee82bc974ba4b40943ea2225c37568d52a9f3416f75f31c](https://hub.docker.com/layers/lidofinance/validator-exit-bot/1.0.1/images/sha256-0a649a5eff41a9c05ee82bc974ba4b40943ea2225c37568d52a9f3416f75f31c)
-- **Commit hash**: [lidofinance/validator-exit-bot@edf5daf](https://github.com/lidofinance/validator-exit-bot/commit/edf5daf684f48f8a2b989e49dde0f2afc72565f8)
-- **Last update date**: 9 February, 2026
-- [**Repository**](https://github.com/lidofinance/validator-exit-bot/tree/1.0.1)
+- **Version**: 1.2.0
+- **Docker image**: sha256:c9236d5f6f2ff6a0bbc6721ffeb9f6c14c02fb20b4199c85c8700ad8d21831a0, [lidofinance/validator-exit-bot@sha256-c9236d5f6f2ff6a0bbc6721ffeb9f6c14c02fb20b4199c85c8700ad8d21831a0](https://hub.docker.com/layers/lidofinance/validator-exit-bot/1.2.0/images/sha256-c9236d5f6f2ff6a0bbc6721ffeb9f6c14c02fb20b4199c85c8700ad8d21831a0)
+- **Commit hash**: [lidofinance/validator-exit-bot@8e96ac0](https://github.com/lidofinance/validator-exit-bot/commit/8e96ac003eac422bc30f2d11ecbcffd1a5f31a3f)
+- **Last update date**: 27 November, 2026
+- [**Repository**](https://github.com/lidofinance/validator-exit-bot/tree/1.2.0)
 - [**Documentation**](/guides/validator-exit-bot)
 
 ## Late Prover Bot
 
 Bot that monitors the beacon chain for validators that missed their exit deadline and submits Merkle proofs of the delay to the `ValidatorExitDelayVerifier` contract.
 
-- **Version**: 1.0.5
-- **Docker image**: sha256:eb23b4fb757dcdc9d2c418941a2a29ce3513a3800d20e3fa162a594519b7f52c, [lidofinance/late-prover-bot@sha256-eb23b4fb757dcdc9d2c418941a2a29ce3513a3800d20e3fa162a594519b7f52c](https://hub.docker.com/layers/lidofinance/late-prover-bot/1.0.5/images/sha256-eb23b4fb757dcdc9d2c418941a2a29ce3513a3800d20e3fa162a594519b7f52c)
-- **Commit hash**: [lidofinance/late-prover-bot@59d102a](https://github.com/lidofinance/late-prover-bot/commit/59d102a25c096e21c76798d0bdae7cae0ba65f56)
-- **Last update date**: 28 April, 2026
-- [**Repository**](https://github.com/lidofinance/late-prover-bot/tree/1.0.5)
+- **Version**: 1.1.1
+- **Docker image**: sha256:e314db4fc3d5e48127454b58900a837515626f9ec9352036cb954de2c7a646f4, [lidofinance/late-prover-bot@sha256-e314db4fc3d5e48127454b58900a837515626f9ec9352036cb954de2c7a646f4](https://hub.docker.com/layers/lidofinance/late-prover-bot/1.1.1/images/sha256-e314db4fc3d5e48127454b58900a837515626f9ec9352036cb954de2c7a646f4)
+- **Commit hash**: [lidofinance/late-prover-bot@cb3269a](https://github.com/lidofinance/late-prover-bot/commit/cb3269ab5022e9ec9f720a5d04e0d788d3c1ecef)
+- **Last update date**: 18 December, 2026
+- [**Repository**](https://github.com/lidofinance/late-prover-bot/tree/1.1.1)
 - [**Documentation**](/guides/late-prover-bot)
