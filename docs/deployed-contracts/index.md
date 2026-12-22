@@ -525,6 +525,11 @@ The Aave V2 market is being deprecated. Do not use these contracts for new integ
   - Socialize Bad Debt: [`0xaf35A63a4114B7481589fDD9FDB3e35Fd65fAed7`](https://etherscan.io/address/0xaf35A63a4114B7481589fDD9FDB3e35Fd65fAed7)
 - VaultsAdapter: [`0x28F9Ac198C4E0FA6A9Ad2c2f97CB38F1A3120f27`](https://etherscan.io/address/0x28F9Ac198C4E0FA6A9Ad2c2f97CB38F1A3120f27)
 
+## 🌯 Wrapgate {#wrapgate}
+
+- WrapgateFactory: [`0xDDBA0243f1e46283A67EAAa50f08672e739D363B`](https://etherscan.io/address/0xDDBA0243f1e46283A67EAAa50f08672e739D363B) (trusted caller is Rewards Share Committee ms [`0xe2A682A9722354D825d1BbDF372cC86B2ea82c8C`](https://app.safe.global/settings/setup?safe=eth:0xe2A682A9722354D825d1BbDF372cC86B2ea82c8C))
+- Wrapgate: [`0x8Afc7b4611a1b50055c7FBaAEd6336655618DDe9`](https://etherscan.io/address/0x8Afc7b4611a1b50055c7FBaAEd6336655618DDe9)
+
 ## 🔐 Lido DAO Multisigs {#lido-dao-multisigs}
 
 ### 🧑‍🤝‍🧑 Committees {#committees}
