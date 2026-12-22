@@ -382,8 +382,9 @@ Each pausable contract below is covered by the CircuitBreaker and has a designat
 
 ## 🌯 Wrapgate {#wrapgate}
 
-- WrapgateFactory: [`0x8F85aE8708d82603E3876e52A5bCdf8A2e4257eA`](https://hoodi.etherscan.io/address/0x8F85aE8708d82603E3876e52A5bCdf8A2e4257eA) (trusted caller is QA & DAO Ops ms [`0x418B816A7c3ecA151A31d98e30aa7DAa33aBf83A`](https://app.safe.protofire.io/home?safe=hoe:0x418B816A7c3ecA151A31d98e30aa7DAa33aBf83A))
-- Wrapgate: [`0xb94F5b478f44102ad7C5FBCABaCD8Ed2f4cAD8d9`](https://hoodi.etherscan.io/address/0xb94F5b478f44102ad7C5FBCABaCD8Ed2f4cAD8d9)
+- **QA & DAO Ops** (trusted caller ms [`0x418B816A7c3ecA151A31d98e30aa7DAa33aBf83A`](https://app.safe.protofire.io/home?safe=hoe:0x418B816A7c3ecA151A31d98e30aa7DAa33aBf83A))
+  - WrapgateFactory: [`0x8F85aE8708d82603E3876e52A5bCdf8A2e4257eA`](https://hoodi.etherscan.io/address/0x8F85aE8708d82603E3876e52A5bCdf8A2e4257eA)
+  - Wrapgate: [`0xb94F5b478f44102ad7C5FBCABaCD8Ed2f4cAD8d9`](https://hoodi.etherscan.io/address/0xb94F5b478f44102ad7C5FBCABaCD8Ed2f4cAD8d9)
 
 ## 💵 Testnet Stablecoins {#testnet-stablecoins}
 
