@@ -108,7 +108,7 @@ This committee operates as part of the [Growth Committee](https://research.lido.
 
 | Contract name           | Contract address | Multisig role |
 |-------------------------|-----------------|---------------|
-| MEVBoostRelayAllowedList  | [`0xF95f069F9AD107938F6ba802a3da87892298610E`](https://etherscan.io/address/0xF95f069F9AD107938F6ba802a3da87892298610E) | manager |
+| MEVBoostRelayAllowedList  | [`0xF95f069F9AD107938F6ba802a3da87892298610E`](https://etherscan.io/address/0xF95f069F9AD107938F6ba802a3da87892298610E) | \[[proposed to remove](https://research.lido.fi/t/proposal-updated-mev-policy-for-lido/12183/7)\] manager |
 
 **List of signers:**
 

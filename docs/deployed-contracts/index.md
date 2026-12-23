@@ -521,9 +521,9 @@ The Aave V2 market is being deprecated. Do not use these contracts for new integ
 ### 🤖 Easy Track Factories for MEV-Boost Relay Allowed List management {#easy-track-factories-for-mev-boost-relay-allowed-list-management}
 
 - **MEV-Boost Relay Allowed List** (committee ms [`0x98be4a407Bff0c125e25fBE9Eb1165504349c37d`](https://app.safe.global/settings/setup?safe=eth:0x98be4a407Bff0c125e25fBE9Eb1165504349c37d))
-  - AddMEVBoostRelays: [`0x00A3D6260f70b1660c8646Ef25D0820EFFd7bE60`](https://etherscan.io/address/0x00A3D6260f70b1660c8646Ef25D0820EFFd7bE60)
-  - RemoveMEVBoostRelays: [`0x9721c0f77E3Ea40eD592B9DCf3032DaF269c0306`](https://etherscan.io/address/0x9721c0f77E3Ea40eD592B9DCf3032DaF269c0306)
-  - EditMEVBoostRelay: [`0x6b7863f2c7dEE99D3b744fDAEDbEB1aeCC025535`](https://etherscan.io/address/0x6b7863f2c7dEE99D3b744fDAEDbEB1aeCC025535)
+  - \[[proposed to remove](https://research.lido.fi/t/proposal-updated-mev-policy-for-lido/12183/7)\] AddMEVBoostRelays: [`0x00A3D6260f70b1660c8646Ef25D0820EFFd7bE60`](https://etherscan.io/address/0x00A3D6260f70b1660c8646Ef25D0820EFFd7bE60)
+  - \[[proposed to remove](https://research.lido.fi/t/proposal-updated-mev-policy-for-lido/12183/7)\] RemoveMEVBoostRelays: [`0x9721c0f77E3Ea40eD592B9DCf3032DaF269c0306`](https://etherscan.io/address/0x9721c0f77E3Ea40eD592B9DCf3032DaF269c0306)
+  - \[[proposed to remove](https://research.lido.fi/t/proposal-updated-mev-policy-for-lido/12183/7)\] EditMEVBoostRelay: [`0x6b7863f2c7dEE99D3b744fDAEDbEB1aeCC025535`](https://etherscan.io/address/0x6b7863f2c7dEE99D3b744fDAEDbEB1aeCC025535)
 
 ### 🔨 Easy Track Factories for stVaults Management {#easy-track-factories-for-stvaults-management}
 
