@@ -90,7 +90,7 @@ This committee operates as part of the [Growth Committee](https://research.lido.
 | Samuel_C | 0x0fb6215099f48d723cfb89434c2cb887357bc871 | https://etherscan.io/verifySig/304805 | https://x.com/stakesaurus/status/2036845084491342196 |
 
 
-## 2.3 Relay Maintenance Committee
+## 2.3 \[[proposed to sunset](https://research.lido.fi/t/proposal-updated-mev-policy-for-lido/12183/7)\] Relay Maintenance Committee {#23-relay-maintenance-committee}
 
 **Address:** [`0x98be4a407Bff0c125e25fBE9Eb1165504349c37d`](https://app.safe.global/settings/setup?safe=eth:0x98be4a407Bff0c125e25fBE9Eb1165504349c37d)
 
@@ -108,7 +108,7 @@ This committee operates as part of the [Growth Committee](https://research.lido.
 
 | Contract name           | Contract address | Multisig role |
 |-------------------------|-----------------|---------------|
-| MEVBoostRelayAllowedList  | [`0xF95f069F9AD107938F6ba802a3da87892298610E`](https://etherscan.io/address/0xF95f069F9AD107938F6ba802a3da87892298610E) | \[[proposed to remove](https://research.lido.fi/t/proposal-updated-mev-policy-for-lido/12183/7)\] manager |
+| MEVBoostRelayAllowedList  | [`0xF95f069F9AD107938F6ba802a3da87892298610E`](https://etherscan.io/address/0xF95f069F9AD107938F6ba802a3da87892298610E) | trustedcaller of the Easy Track factories |
 
 **List of signers:**
 
