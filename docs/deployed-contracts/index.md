@@ -18,7 +18,8 @@ This page lists production contract addresses on mainnets, including Ethereum an
 ## 🏛️ Core Protocol {#core-protocol}
 
 - Lido Locator: [`0xC1d0b3DE6792Bf6b4b37EccdcC24e45978Cfd2Eb`](https://etherscan.io/address/0xC1d0b3DE6792Bf6b4b37EccdcC24e45978Cfd2Eb) (proxy)
-  - Lido Locator: [`0x60E09F1791F1168d0450E4F100616B4a3F95119C`](https://etherscan.io/address/0x60E09F1791F1168d0450E4F100616B4a3F95119C) (impl)
+  - \[[proposed to remove](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Lido Locator: [`0x60E09F1791F1168d0450E4F100616B4a3F95119C`](https://etherscan.io/address/0x60E09F1791F1168d0450E4F100616B4a3F95119C) (impl)
+  - \[[proposed](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Lido Locator: [`0x9bDF9DaDcB30F603a7AAbc9Da94B00E1274c69D1`](https://etherscan.io/address/0x9bDF9DaDcB30F603a7AAbc9Da94B00E1274c69D1) (impl)
 - Lido and stETH token: [`0xae7ab96520DE3A18E5e111B5EaAb095312D7fE84`](https://etherscan.io/address/0xae7ab96520DE3A18E5e111B5EaAb095312D7fE84) (proxy)
   - Lido: [`0x028271E30a695c0527A0C50cA30603feD004cDb0`](https://etherscan.io/address/0x028271E30a695c0527A0C50cA30603feD004cDb0) (impl)
 - Accounting: [`0x23ED611be0e1a820978875C0122F92260804cdDf`](https://etherscan.io/address/0x23ED611be0e1a820978875C0122F92260804cdDf) (proxy)
@@ -34,19 +35,23 @@ This page lists production contract addresses on mainnets, including Ethereum an
 - Execution Layer Rewards Vault: [`0x388C818CA8B9251b393131C08a736A67ccB19297`](https://etherscan.io/address/0x388C818CA8B9251b393131C08a736A67ccB19297)
 - Withdrawal Queue ERC721: [`0x889edC2eDab5f40e902b864aD4d7AdE8E412F9B1`](https://etherscan.io/address/0x889edC2eDab5f40e902b864aD4d7AdE8E412F9B1) (proxy)
 - Withdrawal Vault: [`0xb9d7934878b5fb9610b3fe8a5e441e8fad7e293f`](https://etherscan.io/address/0xb9d7934878b5fb9610b3fe8a5e441e8fad7e293f) (proxy)
-  - Withdrawal Vault: [`0xfB4521BD151BFB45DB6045D2d07e58e0f597e340`](https://etherscan.io/address/0xfB4521BD151BFB45DB6045D2d07e58e0f597e340) (impl)
+  - \[[proposed to remove](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Withdrawal Vault: [`0xfB4521BD151BFB45DB6045D2d07e58e0f597e340`](https://etherscan.io/address/0xfB4521BD151BFB45DB6045D2d07e58e0f597e340) (impl)
+  - \[[proposed](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Withdrawal Vault: [`0xe5Ed3396671d895EE4885F221d86d58b4Bedb10E`](https://etherscan.io/address/0xe5Ed3396671d895EE4885F221d86d58b4Bedb10E) (impl)
 - Burner: [`0xE76c52750019b80B43E36DF30bf4060EB73F573a`](https://etherscan.io/address/0xE76c52750019b80B43E36DF30bf4060EB73F573a) (proxy)
   - Burner: [`0xEe1E3B4f047122650086985f794f0dB5f10Ae49D`](https://etherscan.io/address/0xEe1E3B4f047122650086985f794f0dB5f10Ae49D) (impl)
 - MEV Boost Relay Allowed List: [`0xF95f069F9AD107938F6ba802a3da87892298610E`](https://etherscan.io/address/0xf95f069f9ad107938f6ba802a3da87892298610e)
 - Min First Allocation Strategy: [`0x98F1da239a199574A4F7f371fD8fc0a872022c73`](https://etherscan.io/address/0x98F1da239a199574A4F7f371fD8fc0a872022c73) (external lib)
 - Triggerable Withdrawals Gateway: [`0xDC00116a0D3E064427dA2600449cfD2566B3037B`](https://etherscan.io/address/0xDC00116a0D3E064427dA2600449cfD2566B3037B)
 - Top Up Gateway: [`0x3FC2C71579D80790Aaa3fc7Be8B66ac39dC57374`](https://etherscan.io/address/0x3FC2C71579D80790Aaa3fc7Be8B66ac39dC57374) (proxy)
-  - Top Up Gateway: [`0xb08dBc68C521cD7A4318dc4C807a42bEB20f1106`](https://etherscan.io/address/0xb08dBc68C521cD7A4318dc4C807a42bEB20f1106) (impl)
-- Validator Exit Delay Verifier: [`0xbDb567672c867DB533119C2dcD4FB9d8b44EC82f`](https://etherscan.io/address/0xbDb567672c867DB533119C2dcD4FB9d8b44EC82f)
+  - \[[proposed to remove](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Top Up Gateway: [`0xb08dBc68C521cD7A4318dc4C807a42bEB20f1106`](https://etherscan.io/address/0xb08dBc68C521cD7A4318dc4C807a42bEB20f1106) (impl)
+  - \[[proposed](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Top Up Gateway: [`0xD306d1139ADd7f695C78472b9a6cefd9C09E6840`](https://etherscan.io/address/0xD306d1139ADd7f695C78472b9a6cefd9C09E6840) (impl)
+- \[[proposed to remove](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Validator Exit Delay Verifier: [`0xbDb567672c867DB533119C2dcD4FB9d8b44EC82f`](https://etherscan.io/address/0xbDb567672c867DB533119C2dcD4FB9d8b44EC82f)
+- \[[proposed](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Validator Exit Delay Verifier: [`0xAd928b8753B35357907C092f21d27aCC0709045E`](https://etherscan.io/address/0xAd928b8753B35357907C092f21d27aCC0709045E)
 - Vault Hub: [`0x1d201BE093d847f6446530Efb0E8Fb426d176709`](https://etherscan.io/address/0x1d201BE093d847f6446530Efb0E8Fb426d176709) (proxy)
   - Vault Hub: [`0x6330fE7756FBE8649adfb9A541d61C5edB8B4D70`](https://etherscan.io/address/0x6330fE7756FBE8649adfb9A541d61C5edB8B4D70) (impl)
 - Predeposit Guarantee: [`0xF4bF42c6D6A0E38825785048124DBAD6c9eaaac3`](https://etherscan.io/address/0xF4bF42c6D6A0E38825785048124DBAD6c9eaaac3) (proxy)
-  - Predeposit Guarantee: [`0xE78717192C45736DF0E4be55c0219Ee7f9aDdd0D`](https://etherscan.io/address/0xE78717192C45736DF0E4be55c0219Ee7f9aDdd0D) (impl)
+  - \[[proposed to remove](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Predeposit Guarantee: [`0xE78717192C45736DF0E4be55c0219Ee7f9aDdd0D`](https://etherscan.io/address/0xE78717192C45736DF0E4be55c0219Ee7f9aDdd0D) (impl)
+  - \[[proposed](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Predeposit Guarantee: [`0x8F35bE9658D4c1cfa3DcA3FE5A1A4531E82d2bb7`](https://etherscan.io/address/0x8F35bE9658D4c1cfa3DcA3FE5A1A4531E82d2bb7) (impl)
 - Operator Grid: [`0xC69685E89Cefc327b43B7234AC646451B27c544d`](https://etherscan.io/address/0xC69685E89Cefc327b43B7234AC646451B27c544d) (proxy)
   - Operator Grid: [`0xA612E30D71d7D54aEaf4e5A21023F3F270932C2C`](https://etherscan.io/address/0xA612E30D71d7D54aEaf4e5A21023F3F270932C2C) (impl)
 
@@ -70,8 +75,10 @@ This page lists production contract addresses on mainnets, including Ethereum an
 - Consolidation Migrator (CMv2 → CMv2): [`0xc8a7F4917cA03FDCD24a5E11A48Ab448318976e7`](https://etherscan.io/address/0xc8a7F4917cA03FDCD24a5E11A48Ab448318976e7) (proxy)
   - Consolidation Migrator (CMv2 → CMv2): [`0x5D2DDD6817180c2135b4652503bD555c2d3Bb392`](https://etherscan.io/address/0x5D2DDD6817180c2135b4652503bD555c2d3Bb392) (impl)
 - Consolidation Bus: [`0xd907CE33B4Be423823d1CFFe80BD147E8b8554C8`](https://etherscan.io/address/0xd907CE33B4Be423823d1CFFe80BD147E8b8554C8) (proxy)
-  - Consolidation Bus: [`0xFfDe8Acab9D7037f29198Ad03ad6d05bac8B0a2E`](https://etherscan.io/address/0xFfDe8Acab9D7037f29198Ad03ad6d05bac8B0a2E) (impl)
-- Consolidation Gateway: [`0x17be979344f2c2cC806229a532D92f8742C10462`](https://etherscan.io/address/0x17be979344f2c2cC806229a532D92f8742C10462)
+  - \[[proposed to remove](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Consolidation Bus: [`0xFfDe8Acab9D7037f29198Ad03ad6d05bac8B0a2E`](https://etherscan.io/address/0xFfDe8Acab9D7037f29198Ad03ad6d05bac8B0a2E) (impl)
+  - \[[proposed](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Consolidation Bus: [`0xC614398F65F5e6cB6f2751DEf9070Fc3fda2227F`](https://etherscan.io/address/0xC614398F65F5e6cB6f2751DEf9070Fc3fda2227F) (impl)
+- \[[proposed to remove](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Consolidation Gateway: [`0x17be979344f2c2cC806229a532D92f8742C10462`](https://etherscan.io/address/0x17be979344f2c2cC806229a532D92f8742C10462)
+- \[[proposed](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Consolidation Gateway: [`0xD6f4F8877d5166f8E41213D9Bc4fA9de45e3c5ba`](https://etherscan.io/address/0xD6f4F8877d5166f8E41213D9Bc4fA9de45e3c5ba)
 
 ## 🔮 Oracle Contracts {#oracle-contracts}
 
@@ -144,24 +151,28 @@ Each pausable contract below is covered by the CircuitBreaker, with a designated
 | [Triggerable Withdrawals Gateway](https://etherscan.io/address/0xDC00116a0D3E064427dA2600449cfD2566B3037B) | [CircuitBreaker Committee](https://etherscan.io/address/0x8772E3a2D86B9347A2688f9bc1808A6d8917760C) |
 | [Vault Hub](https://etherscan.io/address/0x1d201BE093d847f6446530Efb0E8Fb426d176709) | [CircuitBreaker Committee](https://etherscan.io/address/0x8772E3a2D86B9347A2688f9bc1808A6d8917760C) |
 | [Predeposit Guarantee](https://etherscan.io/address/0xF4bF42c6D6A0E38825785048124DBAD6c9eaaac3) | [CircuitBreaker Committee](https://etherscan.io/address/0x8772E3a2D86B9347A2688f9bc1808A6d8917760C) |
-| [Consolidation Gateway](https://etherscan.io/address/0x17be979344f2c2cC806229a532D92f8742C10462) | [CircuitBreaker Committee](https://etherscan.io/address/0x8772E3a2D86B9347A2688f9bc1808A6d8917760C) |
+| \[[proposed to remove](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] [Consolidation Gateway](https://etherscan.io/address/0x17be979344f2c2cC806229a532D92f8742C10462) | [CircuitBreaker Committee](https://etherscan.io/address/0x8772E3a2D86B9347A2688f9bc1808A6d8917760C) |
+| \[[proposed](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] [Consolidation Gateway](https://etherscan.io/address/0xD6f4F8877d5166f8E41213D9Bc4fA9de45e3c5ba) | [CircuitBreaker Committee](https://etherscan.io/address/0x8772E3a2D86B9347A2688f9bc1808A6d8917760C) |
 | [Top Up Gateway](https://etherscan.io/address/0x3FC2C71579D80790Aaa3fc7Be8B66ac39dC57374) | [CircuitBreaker Committee](https://etherscan.io/address/0x8772E3a2D86B9347A2688f9bc1808A6d8917760C) |
 | [CSModule](https://etherscan.io/address/0xdA7dE2ECdDfccC6c3AF10108Db212ACBBf9EA83F) | [CSM Committee](https://etherscan.io/address/0xC52fC3081123073078698F1EAc2f1Dc7Bd71880f) |
 | [CSM Accounting](https://etherscan.io/address/0x4d72BFF1BeaC69925F8Bd12526a39BAAb069e5Da) | [CSM Committee](https://etherscan.io/address/0xC52fC3081123073078698F1EAc2f1Dc7Bd71880f) |
 | [CSM FeeOracle](https://etherscan.io/address/0x4D4074628678Bd302921c20573EEa1ed38DdF7FB) | [CSM Committee](https://etherscan.io/address/0xC52fC3081123073078698F1EAc2f1Dc7Bd71880f) |
-| [CSM Verifier](https://etherscan.io/address/0xfce7aB839e55de77730716D05b3553e45ab3A5Ba) | [CSM Committee](https://etherscan.io/address/0xC52fC3081123073078698F1EAc2f1Dc7Bd71880f) |
+| \[[proposed to remove](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] [CSM Verifier](https://etherscan.io/address/0xfce7aB839e55de77730716D05b3553e45ab3A5Ba) | [CSM Committee](https://etherscan.io/address/0xC52fC3081123073078698F1EAc2f1Dc7Bd71880f) |
+| \[[proposed](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] [CSM Verifier](https://etherscan.io/address/0x8F54FaEEc3801c20Dc04ab8380E9dfd01f68c96F) | [CSM Committee](https://etherscan.io/address/0xC52fC3081123073078698F1EAc2f1Dc7Bd71880f) |
 | [CSM Ejector](https://etherscan.io/address/0x610B517D380f287c239C93F8eF6FfBd567AA4bA5) | [CSM Committee](https://etherscan.io/address/0xC52fC3081123073078698F1EAc2f1Dc7Bd71880f) |
 | [VettedGate (Identified Community Stakers Gate)](https://etherscan.io/address/0xB314D4A76C457c93150d308787939063F4Cc67E0) | [CSM Committee](https://etherscan.io/address/0xC52fC3081123073078698F1EAc2f1Dc7Bd71880f) |
 | [VettedGate (Identified DVT Cluster Gate)](https://etherscan.io/address/0xa12760721A72A7199aB38059DA6690b9Cd4ed7B8) | [CSM Committee](https://etherscan.io/address/0xC52fC3081123073078698F1EAc2f1Dc7Bd71880f) |
 | [CSM 0x02 CSModule](https://etherscan.io/address/0x792Cd25e4aE3578375031FB55e048E163A804F7B) | [CSM Committee](https://etherscan.io/address/0xC52fC3081123073078698F1EAc2f1Dc7Bd71880f) |
 | [CSM 0x02 Accounting](https://etherscan.io/address/0x3696dDd942A9e156F5D4728505D1b9a32dCef900) | [CSM Committee](https://etherscan.io/address/0xC52fC3081123073078698F1EAc2f1Dc7Bd71880f) |
 | [CSM 0x02 FeeOracle](https://etherscan.io/address/0x0fB5EC09Cc975d8E1aF43063e51882798814f311) | [CSM Committee](https://etherscan.io/address/0xC52fC3081123073078698F1EAc2f1Dc7Bd71880f) |
-| [CSM 0x02 Verifier](https://etherscan.io/address/0x69b4C32a43565e768794D41b4A265F86dE61b861) | [CSM Committee](https://etherscan.io/address/0xC52fC3081123073078698F1EAc2f1Dc7Bd71880f) |
+| \[[proposed to remove](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] [CSM 0x02 Verifier](https://etherscan.io/address/0x69b4C32a43565e768794D41b4A265F86dE61b861) | [CSM Committee](https://etherscan.io/address/0xC52fC3081123073078698F1EAc2f1Dc7Bd71880f) |
+| \[[proposed](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] [CSM 0x02 Verifier](https://etherscan.io/address/0x2C76710BF900286623e4FcA9eAE6cA585Bd4CF54) | [CSM Committee](https://etherscan.io/address/0xC52fC3081123073078698F1EAc2f1Dc7Bd71880f) |
 | [CSM 0x02 Ejector](https://etherscan.io/address/0x2EE500885870b020e84E86a09A5d26D1EEec3E5E) | [CSM Committee](https://etherscan.io/address/0xC52fC3081123073078698F1EAc2f1Dc7Bd71880f) |
 | [CuratedModule](https://etherscan.io/address/0xDa5F930cE326EB5205085D66c72A4E79d60cB8C1) | [CMC Committee](https://etherscan.io/address/0x2570e0b22AD904501dfB0d49575991ACB801dD91) |
 | [Curated Accounting](https://etherscan.io/address/0x2F91e3A8C5d6593bf4F8403fCfeCcd62dF59f6F6) | [CMC Committee](https://etherscan.io/address/0x2570e0b22AD904501dfB0d49575991ACB801dD91) |
 | [Curated FeeOracle](https://etherscan.io/address/0x8EeFCdbD984c30E472BcbF545783D051CB5114e5) | [CMC Committee](https://etherscan.io/address/0x2570e0b22AD904501dfB0d49575991ACB801dD91) |
-| [Curated Verifier](https://etherscan.io/address/0x8c9C8c8C91D6de09D256264B33E7C54794feb033) | [CMC Committee](https://etherscan.io/address/0x2570e0b22AD904501dfB0d49575991ACB801dD91) |
+| \[[proposed to remove](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] [Curated Verifier](https://etherscan.io/address/0x8c9C8c8C91D6de09D256264B33E7C54794feb033) | [CMC Committee](https://etherscan.io/address/0x2570e0b22AD904501dfB0d49575991ACB801dD91) |
+| \[[proposed](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] [Curated Verifier](https://etherscan.io/address/0x3eBBbab64306dea773d430A2934edeb1B353b203) | [CMC Committee](https://etherscan.io/address/0x2570e0b22AD904501dfB0d49575991ACB801dD91) |
 | [Curated Ejector](https://etherscan.io/address/0xe181A377A2d2BDE9A83f1474BC3DB7A412de091E) | [CMC Committee](https://etherscan.io/address/0x2570e0b22AD904501dfB0d49575991ACB801dD91) |
 
 ## 📊 Data Bus {#data-bus}
@@ -204,7 +215,8 @@ Each pausable contract below is covered by the CircuitBreaker, with a designated
   - ParametersRegistry: [`0x107d287F178cD54792614d7D63C47D8242240BeD`](https://etherscan.io/address/0x107d287F178cD54792614d7D63C47D8242240BeD) (impl)
 - FeeDistributor: [`0xD99CC66fEC647E68294C6477B40fC7E0F6F618D0`](https://etherscan.io/address/0xD99CC66fEC647E68294C6477B40fC7E0F6F618D0) (proxy)
   - FeeDistributor: [`0x936da7cDB7eed1084d294E23eA1d7Ad72DCcfE0E`](https://etherscan.io/address/0x936da7cDB7eed1084d294E23eA1d7Ad72DCcfE0E) (impl)
-- Verifier: [`0xfce7aB839e55de77730716D05b3553e45ab3A5Ba`](https://etherscan.io/address/0xfce7aB839e55de77730716D05b3553e45ab3A5Ba)
+- \[[proposed to remove](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Verifier: [`0xfce7aB839e55de77730716D05b3553e45ab3A5Ba`](https://etherscan.io/address/0xfce7aB839e55de77730716D05b3553e45ab3A5Ba)
+- \[[proposed](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Verifier: [`0x8F54FaEEc3801c20Dc04ab8380E9dfd01f68c96F`](https://etherscan.io/address/0x8F54FaEEc3801c20Dc04ab8380E9dfd01f68c96F)
 - FeeOracle:
   - FeeOracle: [`0x4D4074628678Bd302921c20573EEa1ed38DdF7FB`](https://etherscan.io/address/0x4D4074628678Bd302921c20573EEa1ed38DdF7FB) (proxy)
     - FeeOracle: [`0xecE6e0Cde61078F76b66Ef0C338a6875E5D01F79`](https://etherscan.io/address/0xecE6e0Cde61078F76b66Ef0C338a6875E5D01F79) (impl)
@@ -243,7 +255,8 @@ Each pausable contract below is covered by the CircuitBreaker, with a designated
   - ParametersRegistry: [`0x122E385434Eb5dD0a2a1EdF7b3b13e369C730E6e`](https://etherscan.io/address/0x122E385434Eb5dD0a2a1EdF7b3b13e369C730E6e) (impl)
 - FeeDistributor: [`0x122CdeDD0da630B555050976052C262EA25f8335`](https://etherscan.io/address/0x122CdeDD0da630B555050976052C262EA25f8335) (proxy)
   - FeeDistributor: [`0x4e939B8c69e53900b2330A8C68e29953118Ca1C7`](https://etherscan.io/address/0x4e939B8c69e53900b2330A8C68e29953118Ca1C7) (impl)
-- Verifier: [`0x69b4C32a43565e768794D41b4A265F86dE61b861`](https://etherscan.io/address/0x69b4C32a43565e768794D41b4A265F86dE61b861)
+- \[[proposed to remove](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Verifier: [`0x69b4C32a43565e768794D41b4A265F86dE61b861`](https://etherscan.io/address/0x69b4C32a43565e768794D41b4A265F86dE61b861)
+- \[[proposed](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Verifier: [`0x2C76710BF900286623e4FcA9eAE6cA585Bd4CF54`](https://etherscan.io/address/0x2C76710BF900286623e4FcA9eAE6cA585Bd4CF54)
 - FeeOracle:
   - FeeOracle: [`0x0fB5EC09Cc975d8E1aF43063e51882798814f311`](https://etherscan.io/address/0x0fB5EC09Cc975d8E1aF43063e51882798814f311) (proxy)
     - FeeOracle: [`0x607cBd562f83736BB258FC50b6d0ceB323471Ff9`](https://etherscan.io/address/0x607cBd562f83736BB258FC50b6d0ceB323471Ff9) (impl)
@@ -285,7 +298,8 @@ Each pausable contract below is covered by the CircuitBreaker, with a designated
   - ParametersRegistry: [`0xfF419BbBC5f44d46547079922a88d691886d192a`](https://etherscan.io/address/0xfF419BbBC5f44d46547079922a88d691886d192a) (impl)
 - FeeDistributor: [`0x367d23c756599c20DCc8D6943F4976E8F88D60d7`](https://etherscan.io/address/0x367d23c756599c20DCc8D6943F4976E8F88D60d7) (proxy)
   - FeeDistributor: [`0x7C8FEE1dcC95Df60fC9b5BE7603c28Eb3af16753`](https://etherscan.io/address/0x7C8FEE1dcC95Df60fC9b5BE7603c28Eb3af16753) (impl)
-- CuratedVerifier: [`0x8c9C8c8C91D6de09D256264B33E7C54794feb033`](https://etherscan.io/address/0x8c9C8c8C91D6de09D256264B33E7C54794feb033)
+- \[[proposed to remove](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] CuratedVerifier: [`0x8c9C8c8C91D6de09D256264B33E7C54794feb033`](https://etherscan.io/address/0x8c9C8c8C91D6de09D256264B33E7C54794feb033)
+- \[[proposed](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] CuratedVerifier: [`0x3eBBbab64306dea773d430A2934edeb1B353b203`](https://etherscan.io/address/0x3eBBbab64306dea773d430A2934edeb1B353b203)
 - FeeOracle:
   - FeeOracle: [`0x8EeFCdbD984c30E472BcbF545783D051CB5114e5`](https://etherscan.io/address/0x8EeFCdbD984c30E472BcbF545783D051CB5114e5) (proxy)
     - FeeOracle: [`0x16804084408B6Caad10046F49aD421cBA56C0b5e`](https://etherscan.io/address/0x16804084408B6Caad10046F49aD421cBA56C0b5e) (impl)
