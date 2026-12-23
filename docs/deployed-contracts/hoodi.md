@@ -380,6 +380,12 @@ Each pausable contract below is covered by the CircuitBreaker and has a designat
   - Set Liability Shares Target: [`0xaccaE3755d63EeaAF2e525E780aEeA8D58700Ab9`](https://hoodi.etherscan.io/address/0xaccaE3755d63EeaAF2e525E780aEeA8D58700Ab9)
 - VaultsAdapter: [`0x854CF0D7446Faa7AdDFE557cc8aa9FA9b7017910`](https://hoodi.etherscan.io/address/0x854CF0D7446Faa7AdDFE557cc8aa9FA9b7017910)
 
+## 🌯 Wrapgate {#wrapgate}
+
+- **QA & DAO Ops** (trusted caller ms [`0x418B816A7c3ecA151A31d98e30aa7DAa33aBf83A`](https://app.safe.protofire.io/home?safe=hoe:0x418B816A7c3ecA151A31d98e30aa7DAa33aBf83A))
+  - WrapgateFactory: [`0x8F85aE8708d82603E3876e52A5bCdf8A2e4257eA`](https://hoodi.etherscan.io/address/0x8F85aE8708d82603E3876e52A5bCdf8A2e4257eA)
+  - Wrapgate: [`0xb94F5b478f44102ad7C5FBCABaCD8Ed2f4cAD8d9`](https://hoodi.etherscan.io/address/0xb94F5b478f44102ad7C5FBCABaCD8Ed2f4cAD8d9)
+
 ## 💵 Testnet Stablecoins {#testnet-stablecoins}
 
 - USDC: [`0x97bb030B93faF4684eAC76bA0bf3be5ec7140F36`](https://hoodi.etherscan.io/address/0x97bb030B93faF4684eAC76bA0bf3be5ec7140F36)
