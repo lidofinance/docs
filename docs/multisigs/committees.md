@@ -1112,7 +1112,7 @@ A Committee without multisig.
 | arwer13 | 0xadaa2f1db51c32ce96d332bd113fe1002c51939a | https://etherscan.io/verifySig/344321 | https://x.com/arwer13/status/2128491625508647155 |
 
 
-## 2.22 Foundations Optimistic Governance Committee
+## 2.22 No Drama DAO Foundations Optimistic Governance Committee
 
 **Address:** [`0x23D24796C97f6d5a12127b83b6e3135e2E7656AF`](https://app.safe.global/home?safe=eth:0x23D24796C97f6d5a12127b83b6e3135e2E7656AF)
 
