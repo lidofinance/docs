@@ -835,7 +835,7 @@ Requirements:
 
 Atomically increases the allowance granted to `_spender` by the caller by `_addedValue`.
 
-This is an alternative to `approve()` that can be used as a mitigation for problems described [here](https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/contracts/token/ERC20/IERC20.sol#L42).
+This is an alternative to `approve()` that can be used as a mitigation for problems described [here](https://github.com/OpenZeppelin/openzeppelin-contracts/blob/v5.4.0/contracts/token/ERC20/IERC20.sol#L58).
 
 ```sol
 function increaseAllowance(address _spender, uint256 _addedValue) returns (bool)
@@ -861,7 +861,7 @@ Requirements:
 Atomically decreases the allowance granted to `_spender` by the caller by `_subtractedValue`.
 
 This is an alternative to `approve()` that can be used as a mitigation for
-problems described [here](https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/contracts/token/ERC20/IERC20.sol#L42).
+problems described [here](https://github.com/OpenZeppelin/openzeppelin-contracts/blob/v5.4.0/contracts/token/ERC20/IERC20.sol#L58).
 
 ```sol
 function decreaseAllowance(address _spender, uint256 _subtractedValue) returns (bool)

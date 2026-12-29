@@ -168,7 +168,7 @@ Although user-friendly, stETH rebases add a whole level of complexity to integra
 
 To figure out the shares balance, `getSharesByPooledEth(uint256)` function can be used. It returns the value not affected by future rebases and it can be converted back into stETH by calling `getPooledEthByShares` function.
 
-> See all available stETH methods [here](https://github.com/lidofinance/docs/blob/main/docs/contracts/lido.md#view-methods).
+> See all available stETH methods [here](/contracts/lido).
 
 Any operation on stETH can be performed on shares directly, with no difference between share and stETH.
 
