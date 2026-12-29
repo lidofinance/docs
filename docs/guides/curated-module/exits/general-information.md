@@ -27,7 +27,7 @@ On the endpoint, JSON will be POSTed with the following structure:
 
 ```json
 {
-		"validatorIndex": "123"
+		"validatorIndex": "123",
 		"validatorPubkey": "0x123"
 }
 ```
@@ -56,8 +56,8 @@ Returns data:
 
 ```json
 [{
-	"validatorIndex": 123;
-	"key": "0x123";
+	"validatorIndex": 123,
+	"key": "0x123"
 }]
 ```
 
@@ -74,8 +74,8 @@ Returns data:
 
 ```json
 [{
-	"validator_index": "123";
-	"epoch": "123";
+	"validator_index": "123",
+	"epoch": "123"
 }]
 ```
 
