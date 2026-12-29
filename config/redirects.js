@@ -149,6 +149,10 @@ const redirects = [
     from: '/contracts/gate-seal',
   },
   {
+    to: '/deployed-contracts',
+    from: '/guides/verify-steth-on-optimism-upgrade-manual',
+  },
+  {
     to: '/staking-modules/contracts/Accounting',
     from: '/staking-modules/csm/contracts/CSAccounting',
   },
