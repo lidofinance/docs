@@ -1,6 +1,6 @@
 # wstETHReferralStaker
 
-- [Source code](https://github.com/lidofinance/si-lidity/blob/develop/si-contracts/0.8.25/WstETHReferralStaker.sol)
+- [Source code](https://github.com/lidofinance/si-lidity/blob/develop/si-contracts/0.8.25/wsteth-staker/WstethStaker.sol)
 - [Deployed Contract](https://etherscan.io/address/0xa88f0329C2c4ce51ba3fc619BBf44efE7120Dd0d)
 
 ## What is wstETH Referral Staker

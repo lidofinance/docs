@@ -159,9 +159,9 @@ To get events in past, addressing the cases where there can be slots with missed
 
 ##### Average sweep prediction
 
-Predicts the average epochs of the sweep cycle. In the spec: [get expected withdrawals](https://github.com/ethereum/consensus-specs/blob/dev/specs/electra/beacon-chain.md#modified-get_expected_withdrawals), [process withdrawals](https://github.com/ethereum/consensus-specs/blob/dev/specs/electra/beacon-chain.md#modified-process_withdrawals)
+Predicts the average epochs of the sweep cycle. In the spec: [get expected withdrawals](https://github.com/ethereum/consensus-specs/blob/master/specs/electra/beacon-chain.md#modified-get_expected_withdrawals), [process withdrawals](https://github.com/ethereum/consensus-specs/blob/master/specs/electra/beacon-chain.md#modified-process_withdrawals)
 
-[source](https://github.com/lidofinance/lido-oracle/blob/master/src/modules/ejector/sweep.py#L40)
+[source](https://github.com/lidofinance/lido-oracle/blob/8.3.0/src/modules/oracles/ejector/sweep.py#L28)
 
 ##### Withdrawable validators
 
@@ -169,7 +169,7 @@ Predicts the average epochs of the sweep cycle. In the spec: [get expected withd
 - Check if `validator` is partially withdrawable, *or*
 - Check if `validator` is fully withdrawable
 
-[source](https://github.com/lidofinance/lido-oracle/blob/master/src/modules/ejector/ejector.py#L342)
+[source](https://github.com/lidofinance/lido-oracle/blob/8.3.0/src/modules/oracles/ejector/sweep.py#L132)
 
 #### Predict available ether before next withdrawn
 
@@ -181,11 +181,11 @@ In order to estimate the amount is needed to fully cover the non-finalized withd
 - **Validators to eject cumulative amount**
 - **Going to withdrawn balance**
 
-To calculate **future rewards**, it's needed to [predict](https://github.com/lidofinance/lido-oracle/blob/master/src/modules/ejector/ejector.py#L244) an epoch when all validators in queue and `validators_to_eject` will be withdrawn:
+To calculate **future rewards**, it's needed to [predict](https://github.com/lidofinance/lido-oracle/blob/8.3.0/src/modules/oracles/ejector/ejector.py#L302) an epoch when all validators in queue and `validators_to_eject` will be withdrawn:
 
 1. Calculate latest exit epoch number and amount of validators that are exiting in this epoch
 2. If queue is empty - exit epoch will be calculated as `current epoch + MAX_SEED_LOOK AHEAD + 1`. **MAX_SEED_LOOKAHEAD** constant needs to mitigate some attacks, more details [here](https://eth2book.info/bellatrix/part3/config/preset/#max_seed_lookahead)
-3. Calculate **churn limit** - like a rate-limit on a balance change in the validator set. Minimum rate is 128 ETH per epoch. The churn limit changes in increments of `EFFECTIVE_BALANCE_INCREMENT = 1 eth`. [spec](https://github.com/ethereum/consensus-specs/blob/dev/specs/electra/beacon-chain.md#new-get_balance_churn_limit)
+3. Calculate **churn limit** - like a rate-limit on a balance change in the validator set. Minimum rate is 128 ETH per epoch. The churn limit changes in increments of `EFFECTIVE_BALANCE_INCREMENT = 1 eth`. [spec](https://github.com/ethereum/consensus-specs/blob/master/specs/electra/beacon-chain.md#new-get_balance_churn_limit)
 4. Calculate slots capacity for exit:
 
 ```!

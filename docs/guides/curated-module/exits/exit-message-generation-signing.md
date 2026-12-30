@@ -145,4 +145,4 @@ const signedMessage = {
 It's advised to prepare all the necessary parameters (forks, epoch, etc) ahead of time and communicate with Web3Signer securely, for example via a secure network with no other internet access.
 :::
 
-[Web3Signer API Docs](https://consensys.github.io/web3signer/web3signer-eth2.html#tag/Signing)
+[Web3Signer API Docs](https://docs.web3signer.consensys.com/reference/api/eth2)
