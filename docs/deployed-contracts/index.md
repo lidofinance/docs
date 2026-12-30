@@ -36,7 +36,7 @@ This page lists production contract addresses on mainnets, including Ethereum an
 - Withdrawal Queue ERC721: [`0x889edC2eDab5f40e902b864aD4d7AdE8E412F9B1`](https://etherscan.io/address/0x889edC2eDab5f40e902b864aD4d7AdE8E412F9B1) (proxy)
 - Withdrawal Vault: [`0xb9d7934878b5fb9610b3fe8a5e441e8fad7e293f`](https://etherscan.io/address/0xb9d7934878b5fb9610b3fe8a5e441e8fad7e293f) (proxy)
   - \[[proposed to remove](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Withdrawal Vault: [`0xfB4521BD151BFB45DB6045D2d07e58e0f597e340`](https://etherscan.io/address/0xfB4521BD151BFB45DB6045D2d07e58e0f597e340) (impl)
-  - \[[proposed](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Withdrawal Vault: [`0xe5Ed3396671d895EE4885F221d86d58b4Bedb10E`](https://etherscan.io/address/0xe5Ed3396671d895EE4885F221d86d58b4Bedb10E) (impl)
+  - \[[proposed](https://research.lido.fi/t/lido-core-staking-pqai-plan/12348)\] Withdrawal Vault: [`0x0FdaA49fa1EE9718B37f0573BA37c90B0b2bEE2f`](https://etherscan.io/address/0x0FdaA49fa1EE9718B37f0573BA37c90B0b2bEE2f) (impl)
 - Burner: [`0xE76c52750019b80B43E36DF30bf4060EB73F573a`](https://etherscan.io/address/0xE76c52750019b80B43E36DF30bf4060EB73F573a) (proxy)
   - Burner: [`0xEe1E3B4f047122650086985f794f0dB5f10Ae49D`](https://etherscan.io/address/0xEe1E3B4f047122650086985f794f0dB5f10Ae49D) (impl)
 - MEV Boost Relay Allowed List: [`0xF95f069F9AD107938F6ba802a3da87892298610E`](https://etherscan.io/address/0xf95f069f9ad107938f6ba802a3da87892298610e)
@@ -79,6 +79,14 @@ This page lists production contract addresses on mainnets, including Ethereum an
   - \[[proposed](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Consolidation Bus: [`0xC614398F65F5e6cB6f2751DEf9070Fc3fda2227F`](https://etherscan.io/address/0xC614398F65F5e6cB6f2751DEf9070Fc3fda2227F) (impl)
 - \[[proposed to remove](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Consolidation Gateway: [`0x17be979344f2c2cC806229a532D92f8742C10462`](https://etherscan.io/address/0x17be979344f2c2cC806229a532D92f8742C10462)
 - \[[proposed](https://research.lido.fi/t/lip-43-ensuring-compatibility-with-ethereums-glamsterdam-upgrade/12277)\] Consolidation Gateway: [`0xD6f4F8877d5166f8E41213D9Bc4fA9de45e3c5ba`](https://etherscan.io/address/0xD6f4F8877d5166f8E41213D9Bc4fA9de45e3c5ba)
+
+### 🔏 PQ Registration Stack {#pq-registration-stack}
+
+- \[[proposed](https://research.lido.fi/t/lido-core-staking-pqai-plan/12348)\] PQ Request Gateway: [`0x27e10d20847755C5e36f3f61bA49eb60614091E1`](https://etherscan.io/address/0x27e10d20847755C5e36f3f61bA49eb60614091E1)
+- \[[proposed](https://research.lido.fi/t/lido-core-staking-pqai-plan/12348)\] PQ Registration Adapter (CSM): [`0xa1694871bD8A3CbA418f49BB87E3036612d25790`](https://etherscan.io/address/0xa1694871bD8A3CbA418f49BB87E3036612d25790)
+- \[[proposed](https://research.lido.fi/t/lido-core-staking-pqai-plan/12348)\] PQ Registration Adapter (CSM 0x02): [`0x9487e67f33F72B153A8b0093D85C0B34b04d4804`](https://etherscan.io/address/0x9487e67f33F72B153A8b0093D85C0B34b04d4804)
+- \[[proposed](https://research.lido.fi/t/lido-core-staking-pqai-plan/12348)\] PQ Registration Adapter (CMv2): [`0xdDECFD30E40D44Eceb2F12049a0d9B724B541F0A`](https://etherscan.io/address/0xdDECFD30E40D44Eceb2F12049a0d9B724B541F0A)
+- \[[proposed](https://research.lido.fi/t/lido-core-staking-pqai-plan/12348)\] PQ Consolidation Adapter (CMv2): [`0x9440c96AB3336E1eFff876E91a875065501C2F40`](https://etherscan.io/address/0x9440c96AB3336E1eFff876E91a875065501C2F40)
 
 ## 🔮 Oracle Contracts {#oracle-contracts}
 
