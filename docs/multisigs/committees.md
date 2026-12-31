@@ -1110,3 +1110,28 @@ A Committee without multisig.
 | folkyatina | 0xe26a7d308853b5efe3c9b668e73946d6c9b3cb14 | https://etherscan.io/verifySig/344124 | https://x.com/folkyatina/status/2128526332883775732 |
 | katamarinaki | 0x59d5b4b00885fdafe27ff904ea85e72795e91e31 | https://etherscan.io/verifySig/344022 | https://x.com/PolyGrimbo/status/2127749031178744084 |
 | arwer13 | 0xadaa2f1db51c32ce96d332bd113fe1002c51939a | https://etherscan.io/verifySig/344321 | https://x.com/arwer13/status/2128491625508647155 |
+
+
+## 2.22 No Drama DAO Foundations Optimistic Governance Committee
+
+**Address:** [`0x23D24796C97f6d5a12127b83b6e3135e2E7656AF`](https://app.safe.global/home?safe=eth:0x23D24796C97f6d5a12127b83b6e3135e2E7656AF)
+
+**Purpose of the multisig:** The committee uses this multisig to submit eligible off-chain corporate proposals concerning Lido Labs Foundation, Lido Ecosystem Foundation and Lido Alliance BORG Foundation through the Optimistic Off-Chain Governance Framework. Eligible proposals undergo public forum discussion followed by a Snapshot objection vote. The committee does not replace any required Foundation Board or other approvals.
+
+**Quorum:** 2/3
+
+**Forum topics:**
+- [No Drama DAO: Foundations Optimistic Governance Committee](https://research.lido.fi/t/no-drama-dao-foundations-optimistic-governance-committee/12261)
+- [No Drama DAO: Optimistic Off-Chain Governance Framework](https://research.lido.fi/t/no-drama-dao-optimistic-off-chain-governance-framework/12255)
+
+**Snapshot:**
+- [No Drama DAO: Foundations Optimistic Governance Committee](https://snapshot.box/#/s:lido-snapshot.eth/proposal/0x8ea459c50752d1df6302603f15033bfac4eaf084e5c70cf7c697d5c7c631cccf)
+
+**List of signers:**
+
+| Name | Address | Verification | Public verification |
+| --- | --- | --- | --- |
+| Miguel_DL | [`0x8A6967C5007824FFaAd76eBfb33F101a7613206F`](https://etherscan.io/address/0x8A6967C5007824FFaAd76eBfb33F101a7613206F) | https://etherscan.io/verifySig/344463 | https://x.com/Miguel_DL_Lido/status/2130975690027680063 |
+| dgusakov | [`0xf392553227b73a1a6da679fd054094b1b810b823`](https://etherscan.io/address/0xf392553227b73a1a6da679fd054094b1b810b823) | https://etherscan.io/verifySig/344427 | https://x.com/d_gusakov/status/2130676789584519331 |
+| nikolaj.p | [`0x2c1444892059c28b87b27228359d07eac64cf07a`](https://etherscan.io/address/0x2c1444892059c28b87b27228359d07eac64cf07a) | https://etherscan.io/verifySig/344502 | https://x.com/Nik_P__/status/2131311130253447292 |
+
