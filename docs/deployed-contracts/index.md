@@ -544,6 +544,7 @@ The Aave V2 market is being deprecated. Do not use these contracts for new integ
 - **Vault Hub:** (trusted caller is stVaults Committee ms [`0x18A1065c81b0Cc356F1b1C843ddd5E14e4AefffF`](https://app.safe.global/settings/setup?safe=eth:0x18A1065c81b0Cc356F1b1C843ddd5E14e4AefffF))
   - Force Validator Exits: [`0x6F5c0A5a824773E8f8285bC5aA59ea0Aab2A6400`](https://etherscan.io/address/0x6F5c0A5a824773E8f8285bC5aA59ea0Aab2A6400)
   - Socialize Bad Debt: [`0xaf35A63a4114B7481589fDD9FDB3e35Fd65fAed7`](https://etherscan.io/address/0xaf35A63a4114B7481589fDD9FDB3e35Fd65fAed7)
+  - \[[proposed](https://research.lido.fi/t/wind-down-stvaults/12360)\] Set Liability Shares Target: [`0x647DeE7bF33e44829e6430F7A08F63b3319694f0`](https://etherscan.io/address/0x647DeE7bF33e44829e6430F7A08F63b3319694f0)
 - VaultsAdapter: [`0x28F9Ac198C4E0FA6A9Ad2c2f97CB38F1A3120f27`](https://etherscan.io/address/0x28F9Ac198C4E0FA6A9Ad2c2f97CB38F1A3120f27)
 
 ## 🔐 Lido DAO Multisigs {#lido-dao-multisigs}
